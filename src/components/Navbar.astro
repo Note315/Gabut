@@ -1,0 +1,135 @@
+---
+interface Props {
+  waNumber: string;
+}
+const { waNumber } = Astro.props;
+const waLink = `https://wa.me/${waNumber}`;
+---
+
+<nav>
+  <a href="/" class="nav-logo">grow<span>.</span></a>
+
+  <ul class="nav-links">
+    <li class="nav-item">
+      <a href="#services">Services</a>
+      <div class="dropdown">
+        <div class="dropdown-cols">
+
+          <div class="dropdown-col">
+            <p class="dd-head">Website</p>
+            <ul class="dd-items">
+              <li><a href="#services"><strong>Landing Page & Company Site</strong>Personal, store, or company profile</a></li>
+              <li><a href="#services"><strong>SEO · AEO · GEO · AIO</strong>Rank on Google and AI tools</a></li>
+              <li><a href="#services"><strong>Redesign & Speed Fix</strong>Faster load, better UX</a></li>
+              <li><a href="#services"><strong>Tracking Setup</strong>Google Analytics, Meta Pixel</a></li>
+              <li><a href="#services"><strong>Blog & SEO Articles</strong>Content that drives organic traffic</a></li>
+              <li><a href="#services"><strong>Google Business Profile</strong>Local search optimization</a></li>
+            </ul>
+          </div>
+
+          <div class="dropdown-col">
+            <p class="dd-head">Ads</p>
+            <ul class="dd-items">
+              <li><a href="#services"><strong>Google Ads</strong>Search, Display, Shopping</a></li>
+              <li><a href="#services"><strong>Meta Ads</strong>Facebook & Instagram</a></li>
+              <li><a href="#services"><strong>TikTok Ads</strong>In-feed, TopView, Spark</a></li>
+              <li><a href="#services"><strong>LinkedIn Ads</strong>B2B lead generation</a></li>
+              <li><a href="#services"><strong>ChatGPT Ads</strong>AI-native advertising</a></li>
+              <li><a href="#services"><strong>Marketplace Ads</strong>Tokopedia, Shopee, Lazada</a></li>
+            </ul>
+          </div>
+
+          <div class="dropdown-col">
+            <p class="dd-head">Social Media</p>
+            <ul class="dd-items">
+              <li><a href="#services"><strong>Graphic Design</strong>Feed, story, thumbnail, banner</a></li>
+              <li><a href="#services"><strong>Video Editing</strong>Reels, Shorts, TikTok</a></li>
+              <li><a href="#services"><strong>Animated Reels</strong>Motion graphics & animation</a></li>
+              <li><a href="#services"><strong>Podcast Clipping</strong>Ready-to-publish short clips</a></li>
+              <li><a href="#services"><strong>KOL Marketing</strong>Influencer partnerships</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#order">How it Works</a></li>
+  </ul>
+
+  <a href={waLink} class="nav-cta">Chat on WhatsApp</a>
+</nav>
+
+<style>
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 48px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(1,1,1,0.88);
+    backdrop-filter: blur(16px);
+  }
+  .nav-logo {
+    font-family: var(--font-mono); font-size: 18px; font-weight: 700;
+    color: var(--text); text-decoration: none;
+  }
+  .nav-logo span { color: var(--cyan); }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links > li > a {
+    color: var(--muted); text-decoration: none; font-size: 14px;
+    font-weight: 500; transition: color .2s;
+    display: flex; align-items: center; gap: 5px;
+  }
+  .nav-links > li > a:hover { color: var(--text); }
+  .nav-cta {
+    background: var(--pink); color: #fff;
+    padding: 10px 22px; font-family: var(--font-sans);
+    font-size: 14px; font-weight: 700;
+    text-decoration: none; transition: opacity .2s;
+  }
+  .nav-cta:hover { opacity: .85; }
+
+  /* dropdown */
+  .nav-item { position: relative; }
+  .nav-item > a::after {
+    content: ''; display: inline-block; width: 6px; height: 6px;
+    border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted);
+    transform: rotate(45deg) translateY(-2px); transition: transform .2s, border-color .2s;
+  }
+  .nav-item:hover > a::after { transform: rotate(-135deg) translateY(-2px); border-color: var(--cyan); }
+  .nav-item:hover > a { color: var(--text); }
+  .dropdown {
+    position: absolute; top: calc(100% + 20px); left: 50%;
+    transform: translateX(-50%); background: var(--surface);
+    border: 1px solid var(--border); min-width: 580px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .18s, top .18s; z-index: 200;
+  }
+  .dropdown::before {
+    content: ''; display: block; height: 2px;
+    background: linear-gradient(90deg, var(--cyan), var(--pink));
+  }
+  .nav-item:hover .dropdown { opacity: 1; pointer-events: auto; top: calc(100% + 12px); }
+  .dropdown-cols { display: grid; grid-template-columns: repeat(3,1fr); }
+  .dropdown-col { padding: 20px 22px; }
+  .dropdown-col + .dropdown-col { border-left: 1px solid var(--border); }
+  .dd-head {
+    font-family: var(--font-mono); font-size: 10px; color: var(--cyan);
+    letter-spacing: 1.5px; text-transform: uppercase;
+    margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+  }
+  .dd-items { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+  .dd-items a {
+    display: flex; flex-direction: column; padding: 7px 8px;
+    color: var(--muted); text-decoration: none; font-size: 12.5px;
+    transition: background .15s, color .15s;
+  }
+  .dd-items a strong { color: var(--text); font-weight: 500; font-size: 13px; }
+  .dd-items a:hover { background: rgba(255,255,255,0.04); color: var(--cyan); }
+  .dd-items a:hover strong { color: var(--cyan); }
+
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links, .nav-cta { display: none; }
+  }
+</style>

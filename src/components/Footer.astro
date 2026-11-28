@@ -1,0 +1,107 @@
+
+---
+interface Props {
+  waNumber?: string;
+}
+
+const { waNumber = "62xxxxxxxxxx" } = Astro.props;
+const waLink = `https://wa.me/${waNumber}`;
+---
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="logo" aria-label="grow home">
+      grow<span>.</span>
+    </a>
+
+    <p class="copyright">
+      © 2026 grow. · Digital Marketing Agency
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#order">How it Works</a>
+      <a href={waLink} target="_blank" rel="noopener noreferrer">WhatsApp <span>↗</span></a>
+    </nav>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    padding: 32px 48px;
+    background: #010101;
+  }
+
+  .footer-inner {
+    width: min(100%, 1200px);
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  .logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    flex-shrink: 0;
+  }
+
+  .logo span {
+    color: #25f4ee;
+  }
+
+  .copyright {
+    color: #a7a7a7;
+    font-size: 12px;
+  }
+
+  .footer-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .footer-nav a {
+    color: #a7a7a7;
+    font-size: 12px;
+    transition: color 0.2s ease;
+  }
+
+  .footer-nav a:hover {
+    color: #25f4ee;
+  }
+
+  .footer-nav span {
+    color: #25f4ee;
+  }
+
+  @media (max-width: 900px) {
+    .footer {
+      padding: 32px 24px;
+    }
+
+    .footer-inner {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .footer-nav {
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .footer {
+      padding: 32px 16px;
+    }
+
+    .footer-nav {
+      gap: 16px;
+    }
+  }
+</style>

@@ -1,0 +1,105 @@
+
+---
+interface Props {
+  waNumber?: string;
+}
+
+const { waNumber = "62xxxxxxxxxx" } = Astro.props;
+---
+
+<section class="cta-section" id="cta">
+  <p class="eyebrow">Ready?</p>
+
+  <h2>
+    Ready to get your<br />
+    <span class="glitch">business seen?</span>
+  </h2>
+
+  <p class="cta-description">
+    Tell us what you need. We'll reply fast with the best plan for you.
+  </p>
+
+  <a
+    href={`https://wa.me/${waNumber}`}
+    class="btn-pink"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Chat on WhatsApp
+  </a>
+</section>
+
+<style>
+  .cta-section {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    padding: 96px 48px;
+    background: #121212;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #25f4ee;
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .cta-section h2 {
+    font-size: clamp(32px, 4vw, 56px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .glitch {
+    text-shadow: 2px 0 #25f4ee, -2px 0 #fe2c55;
+  }
+
+  .cta-description {
+    color: #a7a7a7;
+    font-size: 16px;
+    max-width: 440px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+
+  .btn-pink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #fe2c55;
+    color: #fff;
+    font-size: 16px;
+    padding: 16px 36px;
+    transition: 0.25s ease;
+  }
+
+  .btn-pink:hover {
+    background: #25f4ee;
+    color: #010101;
+  }
+
+  @media (max-width: 900px) {
+    .cta-section {
+      padding: 80px 24px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .cta-section {
+      padding: 80px 16px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch {
+      text-shadow: none;
+    }
+  }
+</style>

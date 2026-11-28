@@ -1,0 +1,165 @@
+---
+interface Props {
+  waNumber: string;
+}
+const { waNumber } = Astro.props;
+const waLink = `https://wa.me/${waNumber}`;
+---
+
+<section id="hero">
+  <div class="hero-left">
+    <p class="eyebrow">Digital Marketing Agency</p>
+    <h1 class="hero-title">
+      Websites, Ads,<br />
+      <span class="glitch">and Social Media.</span><br />
+      Fast and Affordable.
+    </h1>
+    <p class="hero-sub">
+      We help your business get found on Google, in ads, and on social media.
+      We use <strong>AI to work faster</strong>, and our team polishes everything
+      so it sounds natural.
+    </p>
+    <div class="hero-actions">
+      <a href={waLink} class="btn-pink">Chat on WhatsApp</a>
+      <a href="#pricing" class="btn-outline">See Packages</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="stat-card">
+      <div class="stat-num">500<span class="unit">+</span></div>
+      <div class="stat-label">
+        <strong>Active clients</strong>
+        From local SMEs to enterprise brands.
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">3<span class="unit">×</span></div>
+      <div class="stat-label">
+        <strong>Average engagement growth</strong>
+        Within the first 90 days.
+      </div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">7<span class="unit">d</span></div>
+      <div class="stat-label">
+        <strong>Average delivery time</strong>
+        No endless back-and-forth.
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<style>
+  #hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 120px 48px 80px;
+    gap: 56px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+  #hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 80px 80px;
+    pointer-events: none;
+    mask-image: radial-gradient(ellipse 60% 70% at 40% 50%, black, transparent);
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--cyan); letter-spacing: 1.5px;
+    text-transform: uppercase; margin-bottom: 20px;
+  }
+  .eyebrow::before {
+    content: ''; display: block; width: 20px; height: 1px; background: var(--cyan);
+  }
+  .hero-title {
+    font-size: clamp(40px, 5vw, 72px);
+    font-weight: 700; line-height: 1.05;
+    letter-spacing: -2px; margin-bottom: 24px;
+  }
+  .glitch {
+    display: block;
+    text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink);
+  }
+  .hero-sub {
+    font-size: 16px; color: var(--muted);
+    max-width: 420px; line-height: 1.75; margin-bottom: 36px;
+  }
+  .hero-sub strong { color: var(--text); font-weight: 500; }
+  .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .btn-pink {
+    background: var(--pink); color: #fff;
+    padding: 14px 28px; font-family: var(--font-sans);
+    font-size: 15px; font-weight: 700;
+    text-decoration: none; transition: opacity .2s;
+  }
+  .btn-pink:hover { opacity: .85; }
+  .btn-outline {
+    border: 1px solid var(--border); color: var(--muted);
+    padding: 13px 28px; font-size: 15px; font-weight: 500;
+    text-decoration: none; transition: border-color .2s, color .2s;
+  }
+  .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+
+  .hero-right { display: flex; flex-direction: column; gap: 2px; position: relative; z-index: 1; }
+  .stat-card {
+    background: var(--surface); border: 1px solid var(--border);
+    padding: 22px 26px; display: flex; align-items: flex-start;
+    gap: 18px; transition: border-color .2s;
+  }
+  .stat-card:hover { border-color: rgba(37,244,238,0.25); }
+  .stat-card:nth-child(1) { border-left: 3px solid var(--cyan); }
+  .stat-card:nth-child(2) { border-left: 3px solid var(--pink); }
+  .stat-card:nth-child(3) { border-left: 3px solid var(--cyan); }
+  .stat-num {
+    font-family: var(--font-mono); font-size: 34px;
+    font-weight: 700; line-height: 1; white-space: nowrap;
+  }
+  .unit { font-size: 16px; color: var(--cyan); }
+  .stat-label { font-size: 13px; color: var(--muted); line-height: 1.5; padding-top: 2px; }
+  .stat-label strong { color: var(--text); display: block; font-size: 13.5px; margin-bottom: 2px; }
+
+  .scroll-hint {
+    position: absolute; bottom: 32px; left: 50%;
+    transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+  }
+  .scroll-hint span {
+    font-size: 10px; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 2px;
+    font-family: var(--font-mono);
+  }
+  .scroll-line {
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, var(--cyan), transparent);
+    animation: scrollPulse 1.8s ease-in-out infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.3; } 50% { opacity: 1; }
+  }
+
+  @media (max-width: 900px) {
+    #hero { grid-template-columns: 1fr; padding: 100px 24px 60px; min-height: auto; }
+    .hero-right, .scroll-hint { display: none; }
+    .hero-title { font-size: 38px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-line { animation: none; }
+    .glitch { text-shadow: none; }
+  }
+</style>

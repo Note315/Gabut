@@ -1,0 +1,207 @@
+
+<section class="services-section" id="services">
+  <div class="section-wrap">
+    <p class="eyebrow">Our Services</p>
+
+    <h2>Everything your business needs online.</h2>
+
+    <p class="section-description">
+      Three service areas, one team, zero confusion about who handles what.
+    </p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <p class="service-num">01 / Website & SEO</p>
+        <h3>Website & SEO</h3>
+        <p>
+          Landing pages, company sites, personal sites, and online stores.
+          Built to show up on Google and get recommended by AI tools like
+          ChatGPT and Gemini. We also keep your site running smoothly.
+        </p>
+
+        <div class="service-tags">
+          <span class="tag">Landing Page</span>
+          <span class="tag">SEO</span>
+          <span class="tag">AEO</span>
+          <span class="tag">GEO</span>
+          <span class="tag">AIO</span>
+          <span class="tag">Speed Fix</span>
+          <span class="tag">Analytics</span>
+          <span class="tag">GBP</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <p class="service-num">02 / Ads</p>
+        <h3>Ads</h3>
+        <p>
+          Ads on Google, Meta, TikTok, LinkedIn, ChatGPT, and marketplaces.
+          We make sure your budget brings in real customers, not just clicks.
+        </p>
+
+        <div class="service-tags">
+          <span class="tag">Google</span>
+          <span class="tag">Meta</span>
+          <span class="tag">TikTok</span>
+          <span class="tag">LinkedIn</span>
+          <span class="tag">ChatGPT</span>
+          <span class="tag">Shopee</span>
+          <span class="tag">Tokopedia</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <p class="service-num">03 / Social Media</p>
+        <h3>Social Media</h3>
+        <p>
+          Post designs, short reels, animated reels, podcast clips, and
+          influencer (KOL) partnerships. Content that makes people remember
+          your brand.
+        </p>
+
+        <div class="service-tags">
+          <span class="tag">Graphic Design</span>
+          <span class="tag">Video Edit</span>
+          <span class="tag">Animated Reels</span>
+          <span class="tag">Podcast Clips</span>
+          <span class="tag">KOL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .services-section {
+    padding: 120px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .section-wrap {
+    width: min(100% - 96px, 1200px);
+    margin-inline: auto;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #25f4ee;
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .eyebrow::before {
+    content: "";
+    width: 20px;
+    height: 1px;
+    background: #25f4ee;
+  }
+
+  .services-section h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.15;
+  }
+
+  .section-description {
+    color: #a7a7a7;
+    font-size: 16px;
+    margin-top: 12px;
+    max-width: 500px;
+    line-height: 1.7;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 48px;
+  }
+
+  .service-card {
+    background: #121212;
+    padding: 36px 32px;
+    border-top: 2px solid transparent;
+    transition: border-color 0.2s;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-card:nth-child(1):hover {
+    border-top-color: #25f4ee;
+  }
+
+  .service-card:nth-child(2):hover {
+    border-top-color: #fe2c55;
+  }
+
+  .service-card:nth-child(3):hover {
+    border-top-color: #25f4ee;
+  }
+
+  .service-num {
+    font-family: "Space Mono", monospace;
+    font-size: 11px;
+    color: #a7a7a7;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+  }
+
+  .service-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .service-card > p:not(.service-num) {
+    font-size: 14px;
+    color: #a7a7a7;
+    line-height: 1.7;
+    flex: 1;
+  }
+
+  .service-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 24px;
+  }
+
+  .tag {
+    font-family: "Space Mono", monospace;
+    font-size: 10.5px;
+    color: #a7a7a7;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 4px 10px;
+    letter-spacing: 0.5px;
+  }
+
+  @media (max-width: 900px) {
+    .section-wrap {
+      width: min(100% - 48px, 1200px);
+    }
+
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .services-section {
+      padding: 80px 0;
+    }
+
+    .section-wrap {
+      width: min(100% - 32px, 1200px);
+    }
+
+    .service-card {
+      padding: 30px 24px;
+    }
+  }
+</style>
