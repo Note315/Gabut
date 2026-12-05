@@ -1,51 +1,33 @@
 ---
-interface Props {
-  waNumber: string;
-}
-const { waNumber } = Astro.props;
-const waLink = `https://wa.me/${waNumber}`;
----
-
 <section id="hero">
   <div class="hero-left">
-    <p class="eyebrow">Digital Marketing Agency</p>
+    <p class="eyebrow">Freelance Digital Marketer</p>
     <h1 class="hero-title">
-      Websites, Ads,<br />
-      <span class="glitch">and Social Media.</span><br />
-      Fast and Affordable.
+      Helping Businesses Grow Through<br />
+      <span class="glitch">Smarter Digital Marketing</span>
     </h1>
     <p class="hero-sub">
-      We help your business get found on Google, in ads, and on social media.
-      We use <strong>AI to work faster</strong>, and our team polishes everything
-      so it sounds natural.
+      I help businesses build their online presence, reach the right audience, and generate more
+      opportunities through <strong>SEO, content marketing, paid advertising, and website management.</strong>
     </p>
     <div class="hero-actions">
-      <a href={waLink} class="btn-pink">Chat on WhatsApp</a>
-      <a href="#pricing" class="btn-outline">See Packages</a>
+      <a href="#cta" class="btn-pink">Let's Work Together</a>
+      <a href="#experience" class="btn-outline">View My Work</a>
     </div>
   </div>
 
   <div class="hero-right">
     <div class="stat-card">
-      <div class="stat-num">500<span class="unit">+</span></div>
-      <div class="stat-label">
-        <strong>Active clients</strong>
-        From local SMEs to enterprise brands.
-      </div>
+      <div><div class="stat-num">SEO<span class="unit">+</span></div></div>
+      <div class="stat-label"><strong>Search &amp; AI Visibility</strong>Helping businesses rank on Google and get discovered through AI-powered search.</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num">3<span class="unit">×</span></div>
-      <div class="stat-label">
-        <strong>Average engagement growth</strong>
-        Within the first 90 days.
-      </div>
+      <div><div class="stat-num">ADS<span class="unit">↗</span></div></div>
+      <div class="stat-label"><strong>Paid Advertising</strong>Google Ads and Meta Ads campaigns focused on reaching the right audience.</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num">7<span class="unit">d</span></div>
-      <div class="stat-label">
-        <strong>Average delivery time</strong>
-        No endless back-and-forth.
-      </div>
+      <div><div class="stat-num">WEB<span class="unit">✓</span></div></div>
+      <div class="stat-label"><strong>Website Management</strong>WordPress management, content publishing, and ongoing website maintenance.</div>
     </div>
   </div>
 

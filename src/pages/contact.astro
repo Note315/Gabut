@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactNavbar from '../components/contact/ContactNavbar.astro';
+import ContactHero from '../components/contact/ContactHero.astro';
+import ContactInquiry from '../components/contact/ContactInquiry.astro';
+import ContactCTA from '../components/contact/ContactCTA.astro';
+import SiteFooter from '../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Contact — Rizal"
+  description="Get in touch with Rizal for SEO, website management, content marketing, paid advertising, and digital marketing support."
+>
+  <ContactNavbar />
+  <ContactHero />
+  <main>
+    <ContactInquiry />
+    <ContactCTA />
+  </main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,94 @@
+---
+import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
+---
+
+<nav aria-label="Primary navigation" data-mobile-nav>
+  <a href="/" class="nav-logo" aria-label="Rizal home">rizal<span>.</span></a>
+  <button
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="home-mobile-menu"
+    data-mobile-menu-toggle
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+  </button>
+  <div class="nav-right" id="home-mobile-menu" data-mobile-menu-panel>
+    <button type="button" aria-label="Close navigation menu" data-mobile-menu-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="/" aria-current="page">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="lang-switcher" role="group" aria-label="Language switcher">
+      <a href="/" class="lang-btn active" title="English" aria-current="page">EN</a>
+      <div class="lang-divider" aria-hidden="true"></div>
+      <a href="/id/" class="lang-btn" title="Bahasa Indonesia">ID</a>
+    </div>
+    <a href="#cta" class="nav-cta">Let's Work Together</a>
+  </div>
+  <MobileNavBehavior />
+</nav>
+
+<style>
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 48px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(1,1,1,0.88);
+    backdrop-filter: blur(16px);
+  }
+  .nav-logo {
+    font-family: var(--font-mono); font-size: 18px; font-weight: 700;
+    color: var(--text); text-decoration: none;
+  }
+  .nav-logo span { color: var(--cyan); }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    color: var(--muted); text-decoration: none; font-size: 14px;
+    font-weight: 500; transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-right { display: flex; align-items: center; gap: 32px; }
+  .lang-switcher {
+    display: flex; align-items: center;
+    border: 1px solid var(--border); overflow: hidden;
+    flex-shrink: 0;
+  }
+  .lang-btn {
+    background: none; border: none;
+    padding: 6px 12px;
+    font-family: var(--font-mono); font-size: 11px;
+    font-weight: 700; letter-spacing: 1px;
+    color: var(--muted); cursor: pointer;
+    transition: background .15s, color .15s;
+    text-decoration: none;
+  }
+  .lang-btn:hover { color: var(--text); }
+  .lang-btn.active { background: var(--cyan); color: #000; }
+  .lang-divider { width: 1px; height: 20px; background: var(--border); }
+  .nav-cta {
+    background: var(--pink); color: #fff;
+    padding: 10px 22px; font-family: var(--font-sans);
+    font-size: 14px; font-weight: 700;
+    text-decoration: none; transition: opacity .2s;
+    white-space: nowrap;
+  }
+  .nav-cta:hover { opacity: .85; }
+
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links, .nav-cta { display: none; }
+    .nav-right { gap: 12px; }
+  }
+</style>

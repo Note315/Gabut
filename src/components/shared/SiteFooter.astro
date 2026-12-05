@@ -1,0 +1,57 @@
+---
+---
+
+<footer>
+  <a href="/" class="nav-logo" aria-label="Rizal home">rizal<span>.</span></a>
+  <p>© 2026 Rizal · Freelance Digital Marketer · Indonesia</p>
+  <div class="footer-links">
+    <a href="/privacy-policy.html">Privacy Policy</a>
+  </div>
+</footer>
+
+<style>
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .nav-logo {
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .nav-logo span { color: var(--cyan); }
+
+  p,
+  .footer-links a {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .footer-links { display: flex; gap: 24px; }
+
+  .footer-links a {
+    text-decoration: none;
+  }
+
+  .footer-links a:hover { color: var(--cyan); }
+
+  @media (max-width: 900px) {
+    footer { padding: 24px; }
+  }
+
+  @media (max-width: 600px) {
+    footer {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogNavbar from '../components/blog/BlogNavbar.astro';
+import BlogHero from '../components/blog/BlogHero.astro';
+import BlogArticles from '../components/blog/BlogArticles.astro';
+import BlogCTA from '../components/blog/BlogCTA.astro';
+import SiteFooter from '../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Blog — Rizal"
+  description="Explore practical articles about SEO, digital marketing, content strategy, website optimization, and the latest developments in online marketing."
+>
+  <BlogNavbar />
+  <BlogHero />
+  <main>
+    <BlogArticles />
+    <BlogCTA />
+  </main>
+  <SiteFooter />
+</BaseLayout>

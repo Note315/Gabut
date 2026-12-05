@@ -1,0 +1,67 @@
+---
+---
+
+<section class="about-cta" id="cta">
+  <div>
+    <p class="about-eyebrow"><span aria-hidden="true"></span><span data-en="Next Step" data-id="Langkah Selanjutnya">Next Step</span></p>
+    <h2>
+      <span data-en="Let's Build" data-id="Mari Bangun">Let's Build</span><br />
+      <span class="glitch" data-en="Something Together" data-id="Sesuatu Bersama">Something Together</span>
+    </h2>
+    <p class="cta-description" data-en="Whether you're a small business looking to improve your online presence or an established company that needs additional marketing support, I'd be glad to discuss how we can work together." data-id="Baik Anda bisnis kecil yang ingin memperkuat kehadiran online maupun perusahaan mapan yang membutuhkan dukungan pemasaran tambahan, saya senang berdiskusi bagaimana kita bisa bekerja sama.">
+      Whether you're a small business looking to improve your online presence or an established company that needs additional marketing support, I'd be glad to discuss how we can work together.
+    </p>
+    <div class="cta-actions">
+      <a href="/contact" class="button-primary" data-en="Get in Touch" data-id="Hubungi Saya">Get in Touch</a>
+      <a href="/portfolio" class="button-secondary" data-en="View Portfolio" data-id="Lihat Portofolio">View Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-cta {
+    padding: 96px 24px;
+    background: var(--bg);
+    text-align: center;
+    scroll-margin-top: 80px;
+  }
+
+  .about-cta > div { max-width: 576px; margin-inline: auto; }
+
+  .about-cta .about-eyebrow { justify-content: center; margin-bottom: 20px; }
+
+  .about-cta h2 {
+    margin-bottom: 16px;
+    color: var(--text);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 46px;
+    letter-spacing: -1px;
+  }
+
+  .about-cta .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+
+  .cta-description {
+    margin-bottom: 36px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .cta-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+  .button-primary,
+  .button-secondary { display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 15px; font-weight: 700; text-decoration: none; transition: opacity 150ms ease-out, color 200ms ease-out, border-color 200ms ease-out; }
+  .button-primary { background: var(--pink); color: #1e1e1e; }
+  .button-primary:hover { opacity: .85; }
+  .button-secondary { border: 1px solid #1f1f1f; background: transparent; color: var(--muted); }
+  .button-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+
+  @media (max-width: 767px) {
+    .about-cta { padding-block: 80px; }
+    .about-cta h2 { font-size: 28px; line-height: 32px; letter-spacing: -.5px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .about-cta .glitch { text-shadow: none; }
+  }
+</style>

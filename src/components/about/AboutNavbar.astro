@@ -1,0 +1,168 @@
+---
+import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
+---
+
+<nav class="about-nav" aria-label="Primary navigation" data-mobile-nav>
+  <a href="/" class="about-nav-logo">rizal<span>.</span></a>
+  <button
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="about-mobile-menu"
+    data-mobile-menu-toggle
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+  </button>
+  <div class="about-nav-right" id="about-mobile-menu" data-mobile-menu-panel>
+    <button type="button" aria-label="Close navigation menu" data-mobile-menu-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </svg>
+    </button>
+    <ul class="about-nav-links">
+      <li><a href="/" data-en="Home" data-id="Beranda">Home</a></li>
+      <li><a href="/about" aria-current="page" data-en="About" data-id="Tentang">About</a></li>
+      <li><a href="/services" data-en="Services" data-id="Layanan">Services</a></li>
+      <li><a href="/portfolio" data-en="Portfolio" data-id="Portofolio">Portfolio</a></li>
+      <li><a href="/blog" data-en="Blog" data-id="Blog">Blog</a></li>
+      <li><a href="/contact" data-en="Contact" data-id="Kontak">Contact</a></li>
+    </ul>
+
+    <div class="about-language" role="group" aria-label="Language switcher">
+      <button type="button" data-lang-btn="en" class="is-active" aria-pressed="true">EN</button>
+      <span aria-hidden="true"></span>
+      <button type="button" data-lang-btn="id" aria-pressed="false">ID</button>
+    </div>
+
+    <a href="/contact" class="about-nav-cta" data-en="Let's Work Together" data-id="Ayo Kerja Sama">Let's Work Together</a>
+  </div>
+  <MobileNavBehavior />
+</nav>
+
+<script>
+  const languageButtons = document.querySelectorAll<HTMLButtonElement>('[data-lang-btn]');
+  const translatableElements = document.querySelectorAll<HTMLElement>('[data-en][data-id]');
+
+  languageButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const language = button.dataset.langBtn;
+
+      if (language !== 'en' && language !== 'id') return;
+
+      document.documentElement.lang = language;
+      document.title = language === 'id' ? 'Tentang — Rizal' : 'About — Rizal';
+
+      translatableElements.forEach((element) => {
+        element.textContent = element.dataset[language] ?? '';
+      });
+
+      languageButtons.forEach((languageButton) => {
+        const isActive = languageButton.dataset.langBtn === language;
+        languageButton.classList.toggle('is-active', isActive);
+        languageButton.setAttribute('aria-pressed', String(isActive));
+      });
+    });
+  });
+</script>
+
+<style>
+  .about-nav {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 48px;
+    border-bottom: 1px solid #1f1f1f;
+    background: rgba(1, 1, 1, .9);
+    backdrop-filter: blur(12px);
+  }
+
+  .about-nav-logo {
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .about-nav-logo span { color: var(--cyan); }
+
+  .about-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+
+  .about-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+  }
+
+  .about-nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 200ms ease-out;
+    white-space: nowrap;
+  }
+
+  .about-nav-links a:hover { color: var(--text); }
+  .about-nav-links a[aria-current="page"] { color: var(--cyan); }
+
+  .about-language {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    border: 1px solid #1f1f1f;
+  }
+
+  .about-language button {
+    padding: 6px 12px;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: background 150ms ease-out, color 150ms ease-out;
+  }
+
+  .about-language button:hover { color: var(--text); }
+  .about-language button.is-active { background: var(--cyan); color: #000; }
+  .about-language > span { width: 1px; height: 20px; background: #1f1f1f; }
+
+  .about-nav-cta {
+    padding: 10px 20px;
+    background: var(--pink);
+    color: #1e1e1e;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity 150ms ease-out;
+    white-space: nowrap;
+  }
+
+  .about-nav-cta:hover { opacity: .85; }
+
+  @media (max-width: 1023px) {
+    .about-nav { padding-inline: 24px; }
+    .about-nav-right { gap: 16px; }
+    .about-nav-links { gap: 16px; }
+    .about-nav-cta { display: none; }
+  }
+
+  @media (max-width: 767px) {
+    .about-nav { padding: 14px 20px; }
+    .about-nav-links { display: none; }
+  }
+</style>

@@ -1,0 +1,101 @@
+---
+---
+
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About Me</p>
+      <h2>A Little About Me</h2>
+      <p>I'm Rizal, a freelance digital marketer based in Indonesia, working with businesses locally and internationally.</p>
+      <p>I have a background in English Literature and experience in digital marketing project management. My work involves managing client accounts, coordinating marketing activities, and supporting projects across SEO, website management, content marketing, and digital strategy.</p>
+      <p>I enjoy combining content, technology, and data to help businesses improve their online presence and connect with the right audience.</p>
+      <a href="/about" class="btn-outline">More About Me</a>
+    </div>
+    <div>
+      <div class="about-card">
+        <div class="about-name">Rizal</div>
+        <div class="about-role">Freelance Digital Marketer · Indonesia</div>
+        <ul class="about-facts">
+          <li>Background in English Literature</li>
+          <li>Digital marketing project management</li>
+          <li>Works with local and international clients</li>
+          <li>Available for project-based and ongoing work</li>
+          <li>Comfortable working in English</li>
+          <li>Always learning and exploring new tools</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: 96px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+
+  .about-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 36px;
+    border-left: 3px solid var(--cyan);
+  }
+
+  .about-name {
+    font-family: var(--font-mono);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .about-role {
+    font-size: 13px;
+    color: var(--cyan);
+    margin-bottom: 20px;
+  }
+
+  .about-facts {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .about-facts li {
+    font-size: 13.5px;
+    color: var(--muted);
+    display: flex;
+    gap: 10px;
+  }
+
+  .about-facts li::before {
+    content: '—';
+    color: var(--cyan);
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: 1fr; gap: 40px; }
+  }
+</style>

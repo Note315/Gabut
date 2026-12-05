@@ -1,0 +1,179 @@
+---
+---
+
+<header class="blog-hero">
+  <div class="blog-intro">
+    <p class="eyebrow">
+      <span aria-hidden="true"></span>
+      <span data-en="Digital Marketing Insights" data-id="Wawasan Digital Marketing">Digital Marketing Insights</span>
+    </p>
+    <h1>
+      <span data-en="Ideas, Strategies, and Insights to Help Your" data-id="Ide, Strategi, dan Wawasan untuk Membantu">Ideas, Strategies, and Insights to Help Your</span><br />
+      <span class="glitch" data-en="Business Grow" data-id="Bisnis Anda Berkembang">Business Grow</span>
+    </h1>
+    <p class="blog-intro-lead" data-en="Explore practical articles about SEO, digital marketing, content strategy, website optimization, and the latest developments in online marketing." data-id="Jelajahi artikel praktis seputar SEO, digital marketing, strategi konten, optimasi website, dan perkembangan terbaru pemasaran online.">
+      Explore practical articles about SEO, digital marketing, content strategy, website optimization, and the latest developments in online marketing.
+    </p>
+    <p class="blog-intro-support" data-en="I share insights, useful tips, and practical approaches to help businesses improve their online presence and make better marketing decisions." data-id="Saya berbagi wawasan, tips praktis, dan pendekatan nyata untuk membantu bisnis memperkuat kehadiran online dan mengambil keputusan pemasaran yang lebih tepat.">
+      I share insights, useful tips, and practical approaches to help businesses improve their online presence and make better marketing decisions.
+    </p>
+  </div>
+
+  <aside class="topic-panel">
+    <p class="topic-heading" data-en="Explore Topics" data-id="Jelajahi Topik">Explore Topics</p>
+    <div class="topic-filters" role="group" aria-label="Filter articles by topic">
+      <button type="button" data-topic-filter="all" class="topic-button is-active" aria-pressed="true" data-en="All Topics" data-id="Semua Topik">All Topics</button>
+      <button type="button" data-topic-filter="seo" class="topic-button" aria-pressed="false">SEO &amp; Local SEO</button>
+      <button type="button" data-topic-filter="content" class="topic-button" aria-pressed="false">Content Marketing</button>
+      <button type="button" data-topic-filter="social" class="topic-button" aria-pressed="false">Social Media Marketing</button>
+      <button type="button" data-topic-filter="ads" class="topic-button" aria-pressed="false">Paid Advertising</button>
+      <button type="button" data-topic-filter="geo" class="topic-button" aria-pressed="false">GEO &amp; AEO</button>
+      <button type="button" data-topic-filter="website" class="topic-button" aria-pressed="false">Website &amp; WordPress</button>
+      <button type="button" data-topic-filter="strategy" class="topic-button" aria-pressed="false">Digital Marketing Strategy</button>
+    </div>
+  </aside>
+</header>
+
+<script>
+  const languageButtons = document.querySelectorAll<HTMLButtonElement>('[data-lang-btn]');
+  const translatableElements = document.querySelectorAll<HTMLElement>('[data-en][data-id]');
+  const topicButtons = document.querySelectorAll<HTMLButtonElement>('[data-topic-filter]');
+  const articleCards = document.querySelectorAll<HTMLElement>('article[data-topic]');
+
+  languageButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const language = button.dataset.langBtn;
+      if (language !== 'en' && language !== 'id') return;
+
+      document.documentElement.lang = language;
+      document.title = 'Blog — Rizal';
+
+      translatableElements.forEach((element) => {
+        const translation = element.dataset[language];
+        if (translation !== undefined) element.textContent = translation;
+      });
+
+      languageButtons.forEach((languageButton) => {
+        const isActive = languageButton.dataset.langBtn === language;
+        languageButton.classList.toggle('is-active', isActive);
+        languageButton.setAttribute('aria-pressed', String(isActive));
+      });
+    });
+  });
+
+  topicButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const topic = button.dataset.topicFilter;
+      if (!topic) return;
+
+      topicButtons.forEach((topicButton) => {
+        const isActive = topicButton.dataset.topicFilter === topic;
+        topicButton.classList.toggle('is-active', isActive);
+        topicButton.setAttribute('aria-pressed', String(isActive));
+      });
+
+      articleCards.forEach((article) => {
+        const matchesTopic = topic === 'all' || topic === 'strategy' || article.dataset.topic === topic;
+        article.style.display = matchesTopic ? '' : 'none';
+      });
+    });
+  });
+</script>
+
+<style>
+  .blog-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    align-items: end;
+    gap: 64px;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: 144px 48px 80px;
+    border-bottom: 1px solid #1f1f1f;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .eyebrow > span:first-child { width: 20px; height: 1px; background: var(--cyan); }
+
+  h1 {
+    margin-bottom: 24px;
+    color: var(--text);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 36px;
+  }
+
+  .glitch { text-shadow: -2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55; }
+  .blog-intro-lead { max-width: 512px; margin-bottom: 16px; color: var(--muted); font-size: 16px; line-height: 28px; }
+  .blog-intro-support { max-width: 512px; color: var(--muted); font-size: 14px; line-height: 24px; }
+
+  .topic-panel {
+    padding: 32px;
+    border: 1px solid #1f1f1f;
+    background: #121212;
+  }
+
+  .topic-heading {
+    margin-bottom: 16px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .topic-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  .topic-button {
+    padding: 8px 14px;
+    border: 1px solid #1f1f1f;
+    background: #010101;
+    color: var(--muted);
+    cursor: pointer;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+    transition: border-color 200ms ease-out, background 150ms ease-out, color 150ms ease-out;
+  }
+
+  .topic-button:hover { border-color: var(--cyan); color: var(--text); }
+  .topic-button.is-active { border-color: var(--cyan); background: var(--cyan); color: #000; }
+
+  @media (min-width: 768px) {
+    h1 { font-size: 64px; line-height: 68px; letter-spacing: -2px; }
+  }
+
+  @media (max-width: 1023px) {
+    .blog-hero { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  }
+
+  @media (max-width: 900px) {
+    .blog-hero { padding-inline: 24px; }
+  }
+
+  @media (max-width: 767px) {
+    .blog-hero { padding-top: 120px; padding-bottom: 64px; gap: 40px; }
+    .topic-panel { padding: 24px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch { text-shadow: none; }
+  }
+</style>

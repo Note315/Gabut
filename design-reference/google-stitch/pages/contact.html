@@ -1,0 +1,350 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact — Rizal</title>
+  <meta name="description" content="Get in touch with Rizal for SEO, website management, content marketing, paid advertising, and digital marketing support.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#010101',
+        'on-background': '#FFFFFF',
+        'surface': '#121212',
+        'on-surface': '#FFFFFF',
+        'surface-elevated': '#1A1A1A',
+        'on-surface-muted': '#A7A7A7',
+        'cyan': '#25F4EE',
+        'on-cyan': '#000000',
+        'cyan-tint': '#003735',
+        'pink': '#FE2C55',
+        'on-pink': '#1E1E1E',
+        'pink-tint': '#680019',
+        'border': '#1F1F1F',
+        'border-strong': '#313030',
+        'error': '#FF5449',
+        'on-error': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'grid-gap': '2px',
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin-mobile': '24px',
+        'page-margin': '48px',
+        'section-sm': '80px',
+        'section-lg': '96px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['42px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-stat': ['34px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-stat-mobile': ['28px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-eyebrow': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'mono-label': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'border-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'border-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'border-hover': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .glitch {
+      text-shadow: -2px -2px 0 #25F4EE, 2px 2px 0 #FE2C55;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glitch { text-shadow: none; }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body text-body-lg antialiased overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-page-margin py-4 border-b border-border bg-background/90 backdrop-blur-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <div class="flex items-center gap-gutter-xl">
+      <ul class="hidden md:flex items-center gap-gutter-lg list-none">
+        <li><a href="/" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Home" data-id="Beranda">Home</a></li>
+        <li><a href="/about" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="About" data-id="Tentang">About</a></li>
+        <li><a href="/services" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Services" data-id="Layanan">Services</a></li>
+        <li><a href="/portfolio" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Portfolio" data-id="Portofolio">Portfolio</a></li>
+        <li><a href="/blog" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Blog" data-id="Blog">Blog</a></li>
+        <li><a href="/contact" aria-current="page" class="font-body text-body-md font-medium text-cyan no-underline" data-en="Contact" data-id="Kontak">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center border border-border shrink-0" role="group" aria-label="Language switcher">
+        <button type="button" data-lang-btn="en" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-cyan text-on-cyan cursor-pointer transition-colors duration-state-change ease-state-change">EN</button>
+        <div class="w-px h-5 bg-border" aria-hidden="true"></div>
+        <button type="button" data-lang-btn="id" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-transparent text-on-surface-muted cursor-pointer transition-colors duration-state-change ease-state-change hover:text-on-background">ID</button>
+      </div>
+
+      <a href="#contact-form" data-component-id="nav-cta" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center bg-pink text-on-pink px-5 py-2.5 rounded-none font-label text-body-md font-bold no-underline whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Let&#39;s Work Together" data-id="Ayo Kerja Sama">Let&#39;s Work Together</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="pt-36 pb-20 px-page-margin max-w-[1200px] mx-auto border-b border-border">
+    <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+      <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+      <span data-en="Get in Touch" data-id="Hubungi Saya">Get in Touch</span>
+    </p>
+    <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-background mb-6 max-w-3xl">
+      <span data-en="Let&#39;s Talk About" data-id="Mari Diskusikan">Let&#39;s Talk About</span><br>
+      <span class="glitch" data-en="Your Next Project" data-id="Proyek Anda Berikutnya">Your Next Project</span>
+    </h1>
+    <p class="font-body text-body-lg text-on-surface-muted max-w-2xl mb-4" data-en="Have a project in mind or need help with your digital marketing? I&#39;d be happy to hear about your business, understand your goals, and explore how I can help." data-id="Punya proyek yang sedang direncanakan atau butuh bantuan digital marketing? Saya senang mendengar tentang bisnis Anda, memahami tujuan Anda, dan mengeksplorasi bagaimana saya bisa membantu.">
+      Have a project in mind or need help with your digital marketing? I&#39;d be happy to hear about your business, understand your goals, and explore how I can help.
+    </p>
+    <p class="font-body text-body-md text-on-surface-muted max-w-2xl" data-en="Whether you need support with SEO, website management, content marketing, or a broader digital marketing strategy, let&#39;s start with a conversation." data-id="Baik Anda membutuhkan dukungan SEO, pengelolaan website, content marketing, maupun strategi digital marketing yang lebih luas, mari mulai dari sebuah obrolan.">
+      Whether you need support with SEO, website management, content marketing, or a broader digital marketing strategy, let&#39;s start with a conversation.
+    </p>
+  </header>
+
+  <main>
+    <!-- CONTACT FORM & DETAILS -->
+    <section id="contact-form" class="py-20 max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-16 items-start scroll-mt-20">
+
+      <!-- LEFT: FORM -->
+      <div class="bg-surface border border-border p-8 md:p-10">
+        <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-3">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Contact Form" data-id="Formulir Kontak">Contact Form</span>
+        </p>
+        <h2 class="font-headline text-headline-md text-on-surface mb-3" data-en="Send Me a Message" data-id="Kirim Pesan">Send Me a Message</h2>
+        <p class="font-body text-body-md text-on-surface-muted mb-8" data-en="Fill out the form below and tell me a little about your project. I&#39;ll get back to you as soon as possible." data-id="Isi formulir di bawah ini dan ceritakan sedikit mengenai proyek Anda. Saya akan segera membalas pesan Anda.">
+          Fill out the form below and tell me a little about your project. I&#39;ll get back to you as soon as possible.
+        </p>
+
+        <form id="inquiry-form" class="flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <label for="full-name" class="font-mono text-mono-label text-on-surface uppercase" data-en="Full Name" data-id="Nama Lengkap">Full Name</label>
+              <input id="full-name" name="fullName" type="text" required placeholder="John Doe" class="w-full bg-background border border-border text-on-background font-body text-body-md px-4 py-3 rounded-none focus:border-cyan focus:ring-0 focus:outline-none">
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <label for="email" class="font-mono text-mono-label text-on-surface uppercase" data-en="Email Address" data-id="Alamat Email">Email Address</label>
+              <input id="email" name="email" type="email" required placeholder="you@company.com" class="w-full bg-background border border-border text-on-background font-body text-body-md px-4 py-3 rounded-none focus:border-cyan focus:ring-0 focus:outline-none">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <label for="company" class="font-mono text-mono-label text-on-surface uppercase" data-en="Company / Business Name (Optional)" data-id="Nama Perusahaan / Bisnis (Opsional)">Company / Business Name (Optional)</label>
+            <input id="company" name="company" type="text" placeholder="Acme Digital" class="w-full bg-background border border-border text-on-background font-body text-body-md px-4 py-3 rounded-none focus:border-cyan focus:ring-0 focus:outline-none">
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <label for="service" class="font-mono text-mono-label text-on-surface uppercase" data-en="Service You&#39;re Interested In" data-id="Layanan yang Diminati">Service You&#39;re Interested In</label>
+              <select id="service" name="service" class="w-full bg-background border border-border text-on-background font-body text-body-md px-4 py-3 rounded-none focus:border-cyan focus:ring-0 focus:outline-none">
+                <option value="seo">SEO &amp; Local SEO</option>
+                <option value="website">Website &amp; WordPress Management</option>
+                <option value="content">Content Marketing</option>
+                <option value="social">Social Media Marketing</option>
+                <option value="ads">Paid Advertising</option>
+                <option value="geo">GEO &amp; AEO</option>
+                <option value="analytics">Analytics &amp; Reporting</option>
+                <option value="strategy">Digital Marketing Strategy</option>
+              </select>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <label for="budget" class="font-mono text-mono-label text-on-surface uppercase" data-en="Project Budget (Optional)" data-id="Anggaran Proyek (Opsional)">Project Budget (Optional)</label>
+              <select id="budget" name="budget" class="w-full bg-background border border-border text-on-background font-body text-body-md px-4 py-3 rounded-none focus:border-cyan focus:ring-0 focus:outline-none">
+                <option value>Select a range</option>
+                <option value="under-500">Under $500 / project</option>
+                <option value="500-1500">$500 – $1,500</option>
+                <option value="1500-3000">$1,500 – $3,000</option>
+                <option value="retainer">Ongoing Monthly Retainer</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <label for="message" class="font-mono text-mono-label text-on-surface uppercase" data-en="Tell Me About Your Project" data-id="Ceritakan Tentang Proyek Anda">Tell Me About Your Project</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Share your goals, current website, timeline, or challenges..." class="w-full bg-background border border-border text-on-background font-body text-body-md px-4 py-3 rounded-none focus:border-cyan focus:ring-0 focus:outline-none"></textarea>
+          </div>
+
+          <div class="pt-2 flex items-center gap-gutter-md flex-wrap">
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pink text-on-pink px-7 py-3.5 rounded-none font-label text-label-lg cursor-pointer transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Send Message" data-id="Kirim Pesan">Send Message</button>
+            <p id="form-status" class="hidden font-mono text-mono-label text-cyan" data-en="Message received — thank you! I will reply shortly." data-id="Pesan diterima — terima kasih! Saya akan segera membalas.">Message received — thank you! I will reply shortly.</p>
+          </div>
+        </form>
+      </div>
+
+      <!-- RIGHT: DIRECT CHANNELS & NEXT STEPS -->
+      <div class="flex flex-col gap-gutter-xl">
+
+        <!-- OTHER WAYS TO REACH ME -->
+        <div class="bg-surface border border-border border-l-2 border-l-cyan p-8">
+          <p class="font-mono text-mono-eyebrow text-cyan uppercase mb-4" data-en="Other Ways to Reach Me" data-id="Cara Lain Menghubungi Saya">Other Ways to Reach Me</p>
+          <ul class="flex flex-col gap-gutter-md list-none">
+            <li class="border-b border-border pb-4">
+              <span class="block font-mono text-mono-label text-on-surface-muted uppercase mb-1" data-en="Email" data-id="Email">Email</span>
+              <a href="mailto:hello@rizal.com" class="font-body text-body-md font-medium text-on-surface no-underline hover:text-cyan transition-colors duration-border-hover ease-border-hover">[Your Email Address]</a>
+            </li>
+            <li class="border-b border-border pb-4">
+              <span class="block font-mono text-mono-label text-on-surface-muted uppercase mb-1">WhatsApp</span>
+              <span class="font-body text-body-md font-medium text-on-surface">[Your WhatsApp Number]</span>
+            </li>
+            <li>
+              <span class="block font-mono text-mono-label text-on-surface-muted uppercase mb-1" data-en="Location" data-id="Lokasi">Location</span>
+              <span class="font-body text-body-md text-on-surface-muted" data-en="Based in Indonesia · Working Worldwide" data-id="Berbasis di Indonesia · Melayani Klien Global">Based in Indonesia · Working Worldwide</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- WHAT HAPPENS NEXT -->
+        <div>
+          <p class="font-mono text-mono-eyebrow text-pink uppercase mb-4" data-en="What Happens Next?" data-id="Apa Langkah Selanjutnya?">What Happens Next?</p>
+          <div class="flex flex-col gap-grid-gap">
+            <article class="bg-surface border border-border p-6 flex gap-gutter-md items-start">
+              <span class="font-mono text-mono-label text-cyan shrink-0 pt-0.5">01 —</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-en="Initial Conversation" data-id="Percakapan Awal">Initial Conversation</h3>
+                <p class="font-body text-body-sm text-on-surface-muted" data-en="I&#39;ll review your message and learn more about your business needs." data-id="Saya akan meninjau pesan Anda dan mempelajari lebih lanjut kebutuhan bisnis Anda.">I&#39;ll review your message and learn more about your business needs.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface border border-border p-6 flex gap-gutter-md items-start">
+              <span class="font-mono text-mono-label text-cyan shrink-0 pt-0.5">02 —</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-en="Discuss Your Project" data-id="Diskusi Proyek">Discuss Your Project</h3>
+                <p class="font-body text-body-sm text-on-surface-muted" data-en="We&#39;ll discuss your goals, requirements, timeline, and potential approach." data-id="Kita akan membahas tujuan, kebutuhan, lini masa, serta pendekatan yang paling sesuai.">We&#39;ll discuss your goals, requirements, timeline, and potential approach.</p>
+              </div>
+            </article>
+
+            <article class="bg-surface border border-border p-6 flex gap-gutter-md items-start">
+              <span class="font-mono text-mono-label text-cyan shrink-0 pt-0.5">03 —</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface mb-1" data-en="Plan the Next Steps" data-id="Rencanakan Langkah Berikutnya">Plan the Next Steps</h3>
+                <p class="font-body text-body-sm text-on-surface-muted" data-en="If we&#39;re a good fit, we&#39;ll agree on the scope and how we can work together." data-id="Jika cocok, kita akan menyepakati ruang lingkup kerja dan cara kolaborasi ke depannya.">If we&#39;re a good fit, we&#39;ll agree on the scope and how we can work together.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="py-24 px-page-margin bg-surface border-t border-border text-center">
+      <div class="max-w-xl mx-auto">
+        <p class="inline-flex items-center justify-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Start Here" data-id="Mulai Di Sini">Start Here</span>
+        </p>
+        <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">
+          <span data-en="Not Sure Where to" data-id="Belum Yakin Mulai">Not Sure Where to</span><br>
+          <span class="glitch" data-en="Start?" data-id="Dari Mana?">Start?</span>
+        </h2>
+        <p class="font-body text-body-lg text-on-surface-muted mb-9" data-en="That&#39;s completely fine. Tell me what you&#39;re trying to achieve, and we can figure out the right approach together." data-id="Tidak masalah. Ceritakan saja apa yang ingin Anda capai, dan kita bisa merumuskan pendekatan yang tepat bersama.">
+          That&#39;s completely fine. Tell me what you&#39;re trying to achieve, and we can figure out the right approach together.
+        </p>
+        <div class="flex items-center justify-center gap-gutter-md flex-wrap">
+          <a href="#contact-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pink text-on-pink px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Start a Conversation" data-id="Mulai Percakapan">Start a Conversation</a>
+          <a href="/services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent border border-border text-on-surface-muted px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-cyan" data-en="Explore Services" data-id="Lihat Layanan">Explore Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="w-full bg-background border-t border-border px-page-margin py-gutter-xl flex items-center justify-between flex-wrap gap-gutter-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <p class="font-body text-body-sm text-on-surface-muted">
+      © 2026 Rizal · Freelance Digital Marketer · Indonesia
+    </p>
+    <div class="flex items-center gap-gutter-lg">
+      <a href="/privacy-policy.html" class="font-body text-body-sm text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-cyan">
+        Privacy Policy
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const langButtons = document.querySelectorAll('[data-lang-btn]');
+      const translatable = document.querySelectorAll('[data-en][data-id]');
+      const form = document.getElementById('inquiry-form');
+      const formStatus = document.getElementById('form-status');
+
+      function setLanguage(lang) {
+        document.documentElement.lang = lang;
+        document.title = lang === 'id' ? 'Kontak — Rizal' : 'Contact — Rizal';
+        translatable.forEach(function (el) {
+          el.textContent = el.getAttribute(lang === 'id' ? 'data-id' : 'data-en');
+        });
+        langButtons.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('bg-cyan', isActive);
+          btn.classList.toggle('text-on-cyan', isActive);
+          btn.classList.toggle('bg-transparent', !isActive);
+          btn.classList.toggle('text-on-surface-muted', !isActive);
+        });
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang-btn'));
+        });
+      });
+
+      if (form && formStatus) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          formStatus.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

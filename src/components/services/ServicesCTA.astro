@@ -1,0 +1,30 @@
+---
+---
+
+<section class="services-cta" id="cta">
+  <p class="eyebrow">Ready?</p>
+  <h2>Let's Find the Right<br /><span class="glitch">Package for Your Business</span></h2>
+  <p>Not sure which service fits your goals? Let's discuss your project and find a practical solution for your business.</p>
+  <div class="cta-actions">
+    <a href="/contact" class="button-pink">Get in Touch</a>
+    <a href="/" class="button-outline">Back to Home</a>
+  </div>
+</section>
+
+<style>
+  .services-cta { padding: 96px 48px; border-top: 1px solid var(--border); background: var(--surface); text-align: center; }
+  .eyebrow { display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 20px; color: var(--cyan); font-family: var(--font-mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .eyebrow::before { width: 20px; height: 1px; background: var(--cyan); content: ''; }
+  h2 { margin-bottom: 16px; font-size: clamp(32px, 4vw, 52px); font-weight: 700; letter-spacing: -1.5px; }
+  .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+  .services-cta > p:not(.eyebrow) { max-width: 440px; margin: 0 auto 36px; color: var(--muted); font-size: 16px; line-height: 1.7; }
+  .cta-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+  .button-pink,.button-outline { display: inline-flex; align-items: center; padding: 14px 28px; font-size: 15px; text-decoration: none; }
+  .button-pink { background: var(--pink); color: #1e1e1e; font-weight: 700; transition: opacity .2s; }
+  .button-pink:hover { opacity: .85; }
+  .button-outline { border: 1px solid var(--border); color: var(--muted); font-weight: 500; transition: border-color .2s, color .2s; }
+  .button-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+
+  @media (max-width: 900px) { .services-cta { padding: 64px 24px; } }
+  @media (prefers-reduced-motion: reduce) { .glitch { text-shadow: none; } }
+</style>

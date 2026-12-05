@@ -1,0 +1,80 @@
+---
+---
+
+<section id="custom" class="custom-section svc-section">
+  <div class="wrap custom-layout">
+    <div>
+      <p class="eyebrow">04 / Custom</p>
+      <h2>Custom Digital Marketing Solutions</h2>
+    </div>
+    <div>
+      <p>Every business has different goals and challenges. If the packages above don't match your requirements, I can create a custom solution based on your priorities, workload, and budget.</p>
+      <a href="/contact" class="button-pink">Request Custom Package</a>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="svc-section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">05 / Process</p>
+      <h2>How It Works</h2>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card"><div class="step-dot">01</div><h3>1. Tell Me About Your Business</h3><p>Share your business goals, challenges, and what you want to achieve.</p></article>
+      <article class="step-card"><div class="step-dot">02</div><h3>2. Choose the Right Approach</h3><p>I'll review your needs and recommend the most suitable services or package.</p></article>
+      <article class="step-card"><div class="step-dot">03</div><h3>3. Start the Project</h3><p>We'll agree on the scope, deliverables, timeline, and pricing before work begins.</p></article>
+      <article class="step-card"><div class="step-dot">04</div><h3>4. Review and Improve</h3><p>Track progress through regular updates and performance reports.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="svc-section">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="faq-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <article class="faq-item"><h3>Do I need to sign a long-term contract?</h3><p>No. Monthly packages are billed one month at a time, with no minimum contract period.</p></article>
+      <article class="faq-item"><h3>Can I request a custom package?</h3><p>Yes. You can combine services or request a custom scope based on your business needs.</p></article>
+      <article class="faq-item"><h3>Are advertising costs included?</h3><p>No. Google Ads and Meta Ads budgets are paid separately by the client. Management fees are quoted separately unless included in a custom agreement.</p></article>
+      <article class="faq-item"><h3>Are the listed prices final?</h3><p>The listed prices are starting rates. Final pricing depends on the scope, complexity, and deliverables required.</p></article>
+      <article class="faq-item"><h3>Do you work with international clients?</h3><p>Yes. I work with businesses in Indonesia and internationally. Pricing is based on the same rate card, with quotations available in your preferred currency.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .svc-section { padding: 80px 0; border-top: 1px solid var(--border); scroll-margin-top: 80px; }
+  .wrap { max-width: 1200px; margin-inline: auto; padding-inline: 48px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 20px; color: var(--cyan); font-family: var(--font-mono); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .eyebrow::before { width: 20px; height: 1px; background: var(--cyan); content: ''; }
+  .custom-section { background: var(--surface); }
+  .custom-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 80px; }
+  .custom-layout h2 { font-size: clamp(28px, 3vw, 40px); font-weight: 700; line-height: 1.1; letter-spacing: -1px; }
+  .custom-layout > div:last-child > p { margin-bottom: 24px; color: var(--muted); font-size: 15px; line-height: 1.8; }
+  .button-pink { display: inline-flex; align-items: center; padding: 14px 28px; background: var(--pink); color: #1e1e1e; font-size: 15px; font-weight: 700; text-decoration: none; transition: opacity .2s; }
+  .button-pink:hover { opacity: .85; }
+  .section-head { max-width: 640px; margin-bottom: 40px; }
+  .section-head h2,.faq-title { font-size: clamp(28px, 3vw, 40px); font-weight: 700; line-height: 1.1; letter-spacing: -1px; }
+  .steps-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; }
+  .step-card { padding: 28px 24px; border: 1px solid var(--border); background: var(--surface); }
+  .step-dot { display: flex; width: 32px; height: 32px; align-items: center; justify-content: center; margin-bottom: 18px; border: 1px solid var(--border); border-radius: 50%; color: var(--cyan); font-family: var(--font-mono); font-size: 12px; }
+  .step-card h3 { margin-bottom: 8px; font-size: 14px; font-weight: 700; letter-spacing: -.2px; }
+  .step-card p { color: var(--muted); font-size: 13.5px; line-height: 1.65; }
+  .faq-list { display: flex; flex-direction: column; gap: 2px; margin-top: 48px; }
+  .faq-item { padding: 24px 28px; border: 1px solid var(--border); background: var(--surface); }
+  .faq-item h3 { margin-bottom: 10px; color: var(--text); font-size: 14.5px; font-weight: 700; }
+  .faq-item p { color: var(--muted); font-size: 13.5px; line-height: 1.7; }
+
+  @media (max-width: 900px) {
+    .wrap { padding-inline: 24px; }
+    .custom-layout { grid-template-columns: 1fr; gap: 48px; }
+    .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 600px) {
+    .wrap { padding-inline: 16px; }
+    .svc-section { padding-block: 64px; }
+    .steps-grid { grid-template-columns: 1fr; }
+  }
+</style>

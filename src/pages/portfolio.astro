@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PortfolioNavbar from '../components/portfolio/PortfolioNavbar.astro';
+import PortfolioHero from '../components/portfolio/PortfolioHero.astro';
+import PortfolioProjects from '../components/portfolio/PortfolioProjects.astro';
+import PortfolioScope from '../components/portfolio/PortfolioScope.astro';
+import PortfolioCTA from '../components/portfolio/PortfolioCTA.astro';
+import SiteFooter from '../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Portfolio — Rizal"
+  description="Selected digital marketing projects by Rizal: SEO & content marketing, website management & optimization, local SEO, and social media marketing."
+>
+  <PortfolioNavbar />
+  <PortfolioHero />
+  <main>
+    <PortfolioProjects />
+    <PortfolioScope />
+    <PortfolioCTA />
+  </main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,101 @@
+---
+---
+
+<section id="process">
+  <div class="wrap">
+    <p class="eyebrow">How I Work</p>
+    <h2 class="section-title">A Simple Process From Planning to Execution</h2>
+    <div class="steps">
+      <article class="step">
+        <div class="step-bg">01</div>
+        <div class="step-dot">1</div>
+        <h3>Understand Your Business</h3>
+        <p>We discuss your business, target audience, goals, and current marketing challenges.</p>
+      </article>
+      <article class="step">
+        <div class="step-bg">02</div>
+        <div class="step-dot">2</div>
+        <h3>Plan the Right Approach</h3>
+        <p>I review your needs and suggest a practical plan based on your priorities, budget, and available resources.</p>
+      </article>
+      <article class="step">
+        <div class="step-bg">03</div>
+        <div class="step-dot">3</div>
+        <h3>Get the Work Done</h3>
+        <p>I handle the agreed tasks, keep you updated, and involve trusted professionals when additional support is needed.</p>
+      </article>
+      <article class="step">
+        <div class="step-bg">04</div>
+        <div class="step-dot">4</div>
+        <h3>Review and Improve</h3>
+        <p>We review the results, identify areas for improvement, and decide on the next steps together.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: 96px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-top: 48px;
+  }
+
+  .step {
+    background: var(--surface);
+    padding: 32px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .step-bg {
+    font-family: var(--font-mono);
+    font-size: 64px;
+    font-weight: 700;
+    color: rgba(255,255,255,.04);
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    line-height: 1;
+  }
+
+  .step-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--cyan);
+    margin-bottom: 20px;
+  }
+
+  .step h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .step p {
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  @media (max-width: 900px) {
+    .steps { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .steps { grid-template-columns: 1fr; }
+  }
+</style>

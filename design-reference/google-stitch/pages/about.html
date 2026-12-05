@@ -1,0 +1,391 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About — Rizal</title>
+  <meta name="description" content="I&#39;m Rizal, a freelance digital marketer based in Indonesia helping businesses improve their online presence through SEO, website management, content marketing, and digital strategy.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#010101',
+        'on-background': '#FFFFFF',
+        'surface': '#121212',
+        'on-surface': '#FFFFFF',
+        'surface-elevated': '#1A1A1A',
+        'on-surface-muted': '#A7A7A7',
+        'cyan': '#25F4EE',
+        'on-cyan': '#000000',
+        'cyan-tint': '#003735',
+        'pink': '#FE2C55',
+        'on-pink': '#1E1E1E',
+        'pink-tint': '#680019',
+        'border': '#1F1F1F',
+        'border-strong': '#313030',
+        'error': '#FF5449',
+        'on-error': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'grid-gap': '2px',
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin-mobile': '24px',
+        'page-margin': '48px',
+        'section-sm': '80px',
+        'section-lg': '96px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['42px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-stat': ['34px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-stat-mobile': ['28px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-eyebrow': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'mono-label': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'border-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'border-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'border-hover': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .glitch {
+      text-shadow: -2px -2px 0 #25F4EE, 2px 2px 0 #FE2C55;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glitch { text-shadow: none; }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body text-body-lg antialiased overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-page-margin py-4 border-b border-border bg-background/90 backdrop-blur-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <div class="flex items-center gap-gutter-xl">
+      <ul class="hidden md:flex items-center gap-gutter-lg list-none">
+        <li><a href="/" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Home" data-id="Beranda">Home</a></li>
+        <li><a href="/about" aria-current="page" class="font-body text-body-md font-medium text-cyan no-underline" data-en="About" data-id="Tentang">About</a></li>
+        <li><a href="/services" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Services" data-id="Layanan">Services</a></li>
+        <li><a href="/portfolio" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Portfolio" data-id="Portofolio">Portfolio</a></li>
+        <li><a href="/blog" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Blog" data-id="Blog">Blog</a></li>
+        <li><a href="/contact" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Contact" data-id="Kontak">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center border border-border shrink-0" role="group" aria-label="Language switcher">
+        <button type="button" data-lang-btn="en" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-cyan text-on-cyan cursor-pointer transition-colors duration-state-change ease-state-change">EN</button>
+        <div class="w-px h-5 bg-border" aria-hidden="true"></div>
+        <button type="button" data-lang-btn="id" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-transparent text-on-surface-muted cursor-pointer transition-colors duration-state-change ease-state-change hover:text-on-background">ID</button>
+      </div>
+
+      <a href="/contact" data-component-id="nav-cta" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center bg-pink text-on-pink px-5 py-2.5 rounded-none font-label text-body-md font-bold no-underline whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Let&#39;s Work Together" data-id="Ayo Kerja Sama">Let&#39;s Work Together</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="pt-36 pb-20 px-page-margin max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-16 items-end border-b border-border">
+    <div>
+      <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+        <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+        <span data-en="About Me" data-id="Tentang Saya">About Me</span>
+      </p>
+      <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-background mb-6">
+        <span data-en="Helping Businesses Build a" data-id="Membantu Bisnis Membangun">Helping Businesses Build a</span><br>
+        <span class="glitch" data-en="Stronger Digital Presence" data-id="Kehadiran Digital yang Kuat">Stronger Digital Presence</span>
+      </h1>
+      <p class="font-body text-body-lg text-on-surface-muted max-w-xl mb-4" data-en="I&#39;m Rizal, a freelance digital marketer based in Indonesia. I help businesses improve their online presence through SEO, website management, content marketing, and digital marketing strategies." data-id="Saya Rizal, seorang freelance digital marketer yang berbasis di Indonesia. Saya membantu bisnis memperkuat kehadiran online melalui SEO, pengelolaan website, content marketing, dan strategi digital marketing.">
+        I&#39;m Rizal, a freelance digital marketer based in Indonesia. I help businesses improve their online presence through SEO, website management, content marketing, and digital marketing strategies.
+      </p>
+      <p class="font-body text-body-md text-on-surface-muted max-w-xl" data-en="My approach combines practical marketing knowledge, structured project management, and a focus on understanding what each business actually needs." data-id="Pendekatan saya memadukan pengetahuan pemasaran yang praktis, manajemen proyek yang terstruktur, serta fokus untuk memahami kebutuhan nyata setiap bisnis.">
+        My approach combines practical marketing knowledge, structured project management, and a focus on understanding what each business actually needs.
+      </p>
+    </div>
+
+    <!-- PROFILE CARD -->
+    <aside class="bg-surface border border-border border-l-2 border-l-cyan p-8">
+      <p class="font-mono text-title-md font-bold text-on-surface mb-1">Rizal</p>
+      <p class="font-body text-body-sm text-cyan mb-6" data-en="Freelance Digital Marketer · Digital Marketing Project Manager" data-id="Freelance Digital Marketer · Digital Marketing Project Manager">Freelance Digital Marketer · Digital Marketing Project Manager</p>
+      <ul class="flex flex-col gap-gutter-sm list-none">
+        <li class="flex items-start gap-gutter-sm text-on-surface-muted">
+          <span class="text-cyan font-mono shrink-0" aria-hidden="true">—</span>
+          <span class="font-body text-body-sm" data-en="Based in Indonesia, working with international businesses" data-id="Berbasis di Indonesia, bekerja dengan bisnis internasional">Based in Indonesia, working with international businesses</span>
+        </li>
+        <li class="flex items-start gap-gutter-sm text-on-surface-muted">
+          <span class="text-cyan font-mono shrink-0" aria-hidden="true">—</span>
+          <span class="font-body text-body-sm" data-en="English Literature graduate — strong research &amp; writing foundation" data-id="Lulusan Sastra Inggris — fondasi riset &amp; penulisan yang kuat">English Literature graduate — strong research &amp; writing foundation</span>
+        </li>
+        <li class="flex items-start gap-gutter-sm text-on-surface-muted">
+          <span class="text-cyan font-mono shrink-0" aria-hidden="true">—</span>
+          <span class="font-body text-body-sm" data-en="Hands-on across SEO, WordPress, content, social media &amp; analytics" data-id="Berpengalaman di SEO, WordPress, konten, media sosial &amp; analitik">Hands-on across SEO, WordPress, content, social media &amp; analytics</span>
+        </li>
+        <li class="flex items-start gap-gutter-sm text-on-surface-muted">
+          <span class="text-cyan font-mono shrink-0" aria-hidden="true">—</span>
+          <span class="font-body text-body-sm" data-en="Bilingual collaboration in English &amp; Bahasa Indonesia" data-id="Kolaborasi bilingual dalam Bahasa Inggris &amp; Bahasa Indonesia">Bilingual collaboration in English &amp; Bahasa Indonesia</span>
+        </li>
+      </ul>
+    </aside>
+  </header>
+
+  <main>
+    <!-- MY BACKGROUND -->
+    <section class="py-20 border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-12 lg:gap-16 items-start">
+        <div>
+          <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-4">
+            <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+            <span data-en="01 / Background" data-id="01 / Latar Belakang">01 / Background</span>
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background" data-en="My Background" data-id="Latar Belakang Saya">My Background</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-lg max-w-2xl">
+          <p class="font-body text-body-lg text-on-surface-muted" data-en="I graduated with a degree in English Literature, which helped me develop strong research, writing, and communication skills. Over time, I became interested in how businesses use digital platforms to reach audiences, build trust, and grow." data-id="Saya lulus dengan gelar Sastra Inggris, yang membentuk kemampuan riset, penulisan, dan komunikasi yang kuat. Seiring waktu, saya tertarik pada bagaimana bisnis memanfaatkan platform digital untuk menjangkau audiens, membangun kepercayaan, dan bertumbuh.">
+            I graduated with a degree in English Literature, which helped me develop strong research, writing, and communication skills. Over time, I became interested in how businesses use digital platforms to reach audiences, build trust, and grow.
+          </p>
+          <p class="font-body text-body-lg text-on-surface-muted" data-en="I started developing my skills in SEO, content marketing, website management, and digital advertising. Today, I work as a Digital Marketing Project Manager, coordinating multiple client projects and marketing activities, particularly for international businesses." data-id="Saya mulai mengasah keahlian di bidang SEO, content marketing, pengelolaan website, dan periklanan digital. Saat ini, saya bekerja sebagai Digital Marketing Project Manager yang mengoordinasikan berbagai proyek klien dan aktivitas pemasaran, khususnya untuk bisnis internasional.">
+            I started developing my skills in SEO, content marketing, website management, and digital advertising. Today, I work as a Digital Marketing Project Manager, coordinating multiple client projects and marketing activities, particularly for international businesses.
+          </p>
+          <p class="font-body text-body-lg text-on-surface-muted" data-en="My work involves managing websites, planning SEO strategies, conducting keyword research, writing and publishing content, coordinating social media activities, and supporting broader digital marketing projects." data-id="Pekerjaan saya meliputi pengelolaan website, perencanaan strategi SEO, riset kata kunci, penulisan dan penerbitan konten, koordinasi aktivitas media sosial, serta mendukung proyek digital marketing secara menyeluruh.">
+            My work involves managing websites, planning SEO strategies, conducting keyword research, writing and publishing content, coordinating social media activities, and supporting broader digital marketing projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT I DO -->
+    <section class="py-20 border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-page-margin">
+        <div class="mb-12 max-w-xl">
+          <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-4">
+            <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+            <span data-en="02 / Capabilities" data-id="02 / Keahlian">02 / Capabilities</span>
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background mb-3" data-en="What I Do" data-id="Apa yang Saya Kerjakan">What I Do</h2>
+          <p class="font-body text-body-lg text-on-surface-muted" data-en="I work across several areas of digital marketing:" data-id="Saya bekerja di beberapa area utama digital marketing:">
+            I work across several areas of digital marketing:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-grid-gap">
+          <article class="bg-surface border border-border border-t-2 border-t-transparent p-8 transition-colors duration-border-hover ease-border-hover hover:border-t-cyan">
+            <p class="font-mono text-mono-label text-on-surface-muted mb-4">01</p>
+            <h3 class="font-title text-title-md text-on-surface mb-3" data-en="SEO &amp; Local SEO" data-id="SEO &amp; Local SEO">SEO &amp; Local SEO</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Improving search visibility and helping businesses reach relevant audiences." data-id="Meningkatkan visibilitas pencarian dan membantu bisnis menjangkau audiens yang relevan.">Improving search visibility and helping businesses reach relevant audiences.</p>
+          </article>
+
+          <article class="bg-surface border border-border border-t-2 border-t-transparent p-8 transition-colors duration-border-hover ease-border-hover hover:border-t-pink">
+            <p class="font-mono text-mono-label text-on-surface-muted mb-4">02</p>
+            <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Website Management" data-id="Pengelolaan Website">Website Management</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Managing WordPress websites, content updates, and website improvements." data-id="Mengelola website WordPress, pembaruan konten, dan perbaikan performa website.">Managing WordPress websites, content updates, and website improvements.</p>
+          </article>
+
+          <article class="bg-surface border border-border border-t-2 border-t-transparent p-8 transition-colors duration-border-hover ease-border-hover hover:border-t-cyan">
+            <p class="font-mono text-mono-label text-on-surface-muted mb-4">03</p>
+            <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Content Marketing" data-id="Content Marketing">Content Marketing</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Planning and creating useful content for websites and digital platforms." data-id="Merencanakan dan membuat konten bermanfaat untuk website dan platform digital.">Planning and creating useful content for websites and digital platforms.</p>
+          </article>
+
+          <article class="bg-surface border border-border border-t-2 border-t-transparent p-8 transition-colors duration-border-hover ease-border-hover hover:border-t-pink">
+            <p class="font-mono text-mono-label text-on-surface-muted mb-4">04</p>
+            <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Social Media Marketing" data-id="Social Media Marketing">Social Media Marketing</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Supporting content planning and social media activities." data-id="Mendukung perencanaan konten dan aktivitas pemasaran di media sosial.">Supporting content planning and social media activities.</p>
+          </article>
+
+          <article class="bg-surface border border-border border-t-2 border-t-transparent p-8 transition-colors duration-border-hover ease-border-hover hover:border-t-cyan">
+            <p class="font-mono text-mono-label text-on-surface-muted mb-4">05</p>
+            <h3 class="font-title text-title-md text-on-surface mb-3">GEO &amp; AEO</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Preparing content for AI-powered search and answer engines." data-id="Menyiapkan konten agar optimal di mesin pencari berbasis AI dan answer engine.">Preparing content for AI-powered search and answer engines.</p>
+          </article>
+
+          <article class="bg-surface border border-border border-t-2 border-t-transparent p-8 transition-colors duration-border-hover ease-border-hover hover:border-t-pink">
+            <p class="font-mono text-mono-label text-on-surface-muted mb-4">06</p>
+            <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Marketing Analytics" data-id="Analitik Pemasaran">Marketing Analytics</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Monitoring performance and identifying opportunities for improvement." data-id="Memantau performa dan mengidentifikasi peluang peningkatan secara berkelanjutan.">Monitoring performance and identifying opportunities for improvement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW I WORK -->
+    <section class="py-20 border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-page-margin">
+        <div class="mb-12 max-w-2xl">
+          <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-4">
+            <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+            <span data-en="03 / Principles" data-id="03 / Prinsip Kerja">03 / Principles</span>
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background mb-4" data-en="How I Work" data-id="Cara Saya Bekerja">How I Work</h2>
+          <p class="font-body text-body-lg text-on-surface-muted mb-2" data-en="I believe good marketing starts with understanding the business, not simply choosing tools or following trends." data-id="Saya percaya pemasaran yang baik dimulai dari memahami bisnisnya, bukan sekadar memilih alat atau mengikuti tren.">
+            I believe good marketing starts with understanding the business, not simply choosing tools or following trends.
+          </p>
+          <p class="font-body text-body-md text-on-surface-muted" data-en="My working approach is built around four principles:" data-id="Pendekatan kerja saya dibangun di atas empat prinsip utama:">
+            My working approach is built around four principles:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-grid-gap">
+          <article class="bg-surface border border-border p-gutter-xl">
+            <div class="w-8 h-8 rounded-full border border-border flex items-center justify-center font-mono text-mono-label text-cyan mb-5">01</div>
+            <h3 class="font-title text-title-md text-on-surface mb-2.5" data-en="Understand the Business" data-id="Pahami Bisnisnya">Understand the Business</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Learn about your goals, audience, challenges, and priorities." data-id="Mempelajari tujuan, target audiens, tantangan, dan prioritas bisnis Anda.">Learn about your goals, audience, challenges, and priorities.</p>
+          </article>
+
+          <article class="bg-surface border border-border p-gutter-xl">
+            <div class="w-8 h-8 rounded-full border border-border flex items-center justify-center font-mono text-mono-label text-cyan mb-5">02</div>
+            <h3 class="font-title text-title-md text-on-surface mb-2.5" data-en="Plan with Purpose" data-id="Rencanakan dengan Tujuan">Plan with Purpose</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Choose practical strategies based on your actual needs and available resources." data-id="Memilih strategi praktis sesuai kebutuhan nyata dan sumber daya yang tersedia.">Choose practical strategies based on your actual needs and available resources.</p>
+          </article>
+
+          <article class="bg-surface border border-border p-gutter-xl">
+            <div class="w-8 h-8 rounded-full border border-border flex items-center justify-center font-mono text-mono-label text-cyan mb-5">03</div>
+            <h3 class="font-title text-title-md text-on-surface mb-2.5" data-en="Focus on Execution" data-id="Fokus pada Eksekusi">Focus on Execution</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Turn plans into meaningful work and maintain clear communication throughout the project." data-id="Mewujudkan rencana menjadi kerja nyata dengan komunikasi yang jelas di sepanjang proyek.">Turn plans into meaningful work and maintain clear communication throughout the project.</p>
+          </article>
+
+          <article class="bg-surface border border-border p-gutter-xl">
+            <div class="w-8 h-8 rounded-full border border-border flex items-center justify-center font-mono text-mono-label text-cyan mb-5">04</div>
+            <h3 class="font-title text-title-md text-on-surface mb-2.5" data-en="Keep Improving" data-id="Terus Tingkatkan">Keep Improving</h3>
+            <p class="font-body text-body-sm text-on-surface-muted" data-en="Review performance, learn from the results, and identify the next opportunities." data-id="Meninjau performa, belajar dari hasil yang ada, dan menemukan peluang berikutnya.">Review performance, learn from the results, and identify the next opportunities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- A FLEXIBLE WAY TO WORK -->
+    <section class="py-20 bg-surface border-b border-border">
+      <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div>
+          <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-pink uppercase mb-4">
+            <span class="block w-5 h-px bg-pink" aria-hidden="true"></span>
+            <span data-en="04 / Collaboration" data-id="04 / Kolaborasi">04 / Collaboration</span>
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background mb-4" data-en="A Flexible Way to Work" data-id="Cara Kerja yang Fleksibel">A Flexible Way to Work</h2>
+          <p class="font-body text-body-lg text-on-surface-muted" data-en="You don&#39;t always need a full agency to manage your digital marketing." data-id="Anda tidak selalu membutuhkan agensi penuh untuk mengelola digital marketing bisnis Anda.">
+            You don&#39;t always need a full agency to manage your digital marketing.
+          </p>
+        </div>
+
+        <div class="bg-background border border-border border-l-2 border-l-pink p-8 flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-on-surface-muted" data-en="I offer direct communication, flexible collaboration, and support based on your business needs. For projects that require additional expertise, I also work with a network of trusted professionals." data-id="Saya menawarkan komunikasi langsung, kolaborasi yang fleksibel, dan dukungan sesuai kebutuhan bisnis Anda. Untuk proyek yang memerlukan keahlian tambahan, saya juga bekerja sama dengan jaringan profesional tepercaya.">
+            I offer direct communication, flexible collaboration, and support based on your business needs. For projects that require additional expertise, I also work with a network of trusted professionals.
+          </p>
+          <p class="font-body text-body-md text-on-surface-muted" data-en="This allows me to coordinate different marketing activities while keeping the process practical and organized." data-id="Dengan begitu, saya dapat mengoordinasikan berbagai aktivitas pemasaran sekaligus menjaga prosesnya tetap praktis dan terorganisir.">
+            This allows me to coordinate different marketing activities while keeping the process practical and organized.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="py-24 px-page-margin bg-background text-center">
+      <div class="max-w-xl mx-auto">
+        <p class="inline-flex items-center justify-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Next Step" data-id="Langkah Selanjutnya">Next Step</span>
+        </p>
+        <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">
+          <span data-en="Let&#39;s Build" data-id="Mari Bangun">Let&#39;s Build</span><br>
+          <span class="glitch" data-en="Something Together" data-id="Sesuatu Bersama">Something Together</span>
+        </h2>
+        <p class="font-body text-body-lg text-on-surface-muted mb-9" data-en="Whether you&#39;re a small business looking to improve your online presence or an established company that needs additional marketing support, I&#39;d be glad to discuss how we can work together." data-id="Baik Anda bisnis kecil yang ingin memperkuat kehadiran online maupun perusahaan mapan yang membutuhkan dukungan pemasaran tambahan, saya senang berdiskusi bagaimana kita bisa bekerja sama.">
+          Whether you&#39;re a small business looking to improve your online presence or an established company that needs additional marketing support, I&#39;d be glad to discuss how we can work together.
+        </p>
+        <div class="flex items-center justify-center gap-gutter-md flex-wrap">
+          <a href="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pink text-on-pink px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Get in Touch" data-id="Hubungi Saya">Get in Touch</a>
+          <a href="/portfolio" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent border border-border text-on-surface-muted px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-cyan" data-en="View Portfolio" data-id="Lihat Portofolio">View Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="w-full bg-background border-t border-border px-page-margin py-gutter-xl flex items-center justify-between flex-wrap gap-gutter-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <p class="font-body text-body-sm text-on-surface-muted">
+      © 2026 Rizal · Freelance Digital Marketer · Indonesia
+    </p>
+    <div class="flex items-center gap-gutter-lg">
+      <a href="/privacy-policy.html" class="font-body text-body-sm text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-cyan">
+        Privacy Policy
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const langButtons = document.querySelectorAll('[data-lang-btn]');
+      const translatable = document.querySelectorAll('[data-en][data-id]');
+
+      function setLanguage(lang) {
+        document.documentElement.lang = lang;
+        document.title = lang === 'id' ? 'Tentang — Rizal' : 'About — Rizal';
+        translatable.forEach(function (el) {
+          el.textContent = el.getAttribute(lang === 'id' ? 'data-id' : 'data-en');
+        });
+        langButtons.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('bg-cyan', isActive);
+          btn.classList.toggle('text-on-cyan', isActive);
+          btn.classList.toggle('bg-transparent', !isActive);
+          btn.classList.toggle('text-on-surface-muted', !isActive);
+        });
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang-btn'));
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

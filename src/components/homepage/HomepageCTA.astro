@@ -1,0 +1,52 @@
+---
+---
+
+<section id="cta">
+  <p class="eyebrow">Ready?</p>
+  <h2>Ready to Move Your<br /><span class="glitch">Business Forward?</span></h2>
+  <p>Whether you need help improving your website, building your online presence, or managing your digital marketing activities, let's discuss how I can support your business.</p>
+  <div class="cta-actions">
+    <a href="mailto:hello@rizal.com" class="btn-pink">Let's Work Together</a>
+    <a href="mailto:hello@rizal.com" class="btn-outline">Contact Me</a>
+  </div>
+</section>
+
+<style>
+  section {
+    text-align: center;
+    padding: 96px 48px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+  }
+
+  section :global(.eyebrow) {
+    justify-content: center;
+  }
+
+  h2 {
+    font-size: clamp(32px, 4vw, 56px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 16px;
+  }
+
+  section > p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 480px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+
+  .cta-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 900px) {
+    section { padding: 64px 24px; }
+  }
+</style>

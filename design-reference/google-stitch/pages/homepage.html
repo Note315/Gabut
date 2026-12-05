@@ -1,0 +1,1039 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rizal — Freelance Digital Marketer</title>
+  <meta name="description" content="I help businesses build their online presence, reach the right audience, and generate more opportunities through SEO, content marketing, paid advertising, and website management.">
+  <link rel="canonical" href="https://rizal.com/">
+  <link rel="alternate" hreflang="en" href="https://rizal.com/">
+  <link rel="alternate" hreflang="id" href="https://rizal.com/id/">
+  <link rel="alternate" hreflang="x-default" href="https://rizal.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="692f93c6566adaa1===
+    :root {
+      --bg:        #010101;
+      --surface:   #121212;
+      --surface2:  #1a1a1a;
+      --text:      #FFFFFF;
+      --muted:     #A7A7A7;
+      --cyan:      #25F4EE;
+      --pink:      #FE2C55;
+      --border:    rgba(255,255,255,0.08);
+      --font-sans: &#39;Space Grotesk&#39;, sans-serif;
+      --font-mono: &#39;Space Mono&#39;, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ─── UTILS ──────────────────────────────── */
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-mono); font-size: 11px;
+      color: var(--cyan); letter-spacing: 1.5px;
+      text-transform: uppercase; margin-bottom: 20px;
+    }
+    .eyebrow::before { content: &#39;&#39;; display: block; width: 20px; height: 1px; background: var(--cyan); }
+    .section-title { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; }
+    .btn-pink {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--pink); color: #fff;
+      padding: 14px 28px; font-family: var(--font-sans);
+      font-size: 15px; font-weight: 700;
+      text-decoration: none; transition: opacity .2s;
+    }
+    .btn-pink:hover { opacity: .85; }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid var(--border); color: var(--muted);
+      padding: 13px 28px; font-size: 15px; font-weight: 500;
+      text-decoration: none; transition: border-color .2s, color .2s;
+    }
+    .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+    section { padding: 96px 0; border-top: 1px solid var(--border); }
+
+    /* ─── NAVBAR ─────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 48px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(1,1,1,0.88);
+      backdrop-filter: blur(16px);
+    }
+    .nav-logo { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-logo span { color: var(--cyan); }
+    .nav-right { display: flex; align-items: center; gap: 32px; }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ─── LANGUAGE SWITCHER ───────────────────── */
+    .lang-switcher {
+      display: flex; align-items: center;
+      border: 1px solid var(--border); overflow: hidden;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      background: none; border: none;
+      padding: 6px 12px;
+      font-family: var(--font-mono); font-size: 11px;
+      font-weight: 700; letter-spacing: 1px;
+      color: var(--muted); cursor: pointer;
+      transition: background .15s, color .15s;
+      text-decoration: none;
+    }
+    .lang-btn:hover { color: var(--text); }
+    .lang-btn.active {
+      background: var(--cyan); color: #000;
+    }
+    .lang-divider { width: 1px; height: 20px; background: var(--border); }
+
+    .nav-cta { background: var(--pink); color: #fff; padding: 10px 22px; font-size: 14px; font-weight: 700; text-decoration: none; transition: opacity .2s; white-space: nowrap; }
+    .nav-cta:hover { opacity: .85; }
+
+    /* ─── HERO ───────────────────────────────── */
+    #hero {
+      min-height: 100vh; display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center; padding: 120px 48px 80px; gap: 56px;
+      position: relative; max-width: 1200px; margin: 0 auto;
+    }
+    #hero::before {
+      content: &#39;&#39;; position: absolute; inset: 0;
+      background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 80px 80px; pointer-events: none;
+      mask-image: radial-gradient(ellipse 60% 70% at 40% 50%, black, transparent);
+    }
+    .hero-left { position: relative; z-index: 1; }
+    .hero-title { font-size: clamp(40px,5vw,68px); font-weight: 700; line-height: 1.05; letter-spacing: -2px; margin-bottom: 24px; }
+    .glitch { display: block; text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+    .hero-sub { font-size: 16px; color: var(--muted); max-width: 440px; line-height: 1.75; margin-bottom: 36px; }
+    .hero-sub strong { color: var(--text); font-weight: 500; }
+    .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .hero-right { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 2px; }
+    .stat-card { background: var(--surface); border: 1px solid var(--border); padding: 22px 26px; display: flex; align-items: flex-start; gap: 18px; transition: border-color .2s; }
+    .stat-card:hover { border-color: rgba(37,244,238,0.25); }
+    .stat-card:nth-child(1) { border-left: 3px solid var(--cyan); }
+    .stat-card:nth-child(2) { border-left: 3px solid var(--pink); }
+    .stat-card:nth-child(3) { border-left: 3px solid var(--cyan); }
+    .stat-num { font-family: var(--font-mono); font-size: 34px; font-weight: 700; line-height: 1; white-space: nowrap; }
+    .unit { font-size: 16px; color: var(--cyan); }
+    .stat-label { font-size: 13px; color: var(--muted); line-height: 1.5; padding-top: 2px; }
+    .stat-label strong { color: var(--text); display: block; font-size: 13.5px; margin-bottom: 2px; }
+    .scroll-hint { position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .scroll-hint span { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 2px; font-family: var(--font-mono); }
+    .scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--cyan), transparent); animation: scrollPulse 1.8s ease-in-out infinite; }
+    @keyframes scrollPulse { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+    /* ─── INTRO ──────────────────────────────── */
+    #intro .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    #intro h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; margin-bottom: 20px; }
+    #intro p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+
+    /* ─── B2B DATA ───────────────────────────── */
+    .data-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; margin-top: 40px; }
+    .data-card { background: var(--surface); padding: 32px 24px; border-top: 2px solid var(--border); transition: border-color .2s; }
+    .data-card:hover { border-top-color: var(--cyan); }
+    .data-pct { font-family: var(--font-mono); font-size: 40px; font-weight: 700; color: var(--cyan); line-height: 1; margin-bottom: 12px; }
+    .data-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .data-source { font-size: 12px; color: var(--muted); margin-top: 24px; border-top: 1px solid var(--border); padding-top: 16px; }
+    .data-source a { color: var(--cyan); }
+    .data-closing { margin-top: 24px; font-size: 15px; color: var(--muted); line-height: 1.8; }
+
+    /* ─── SERVICES ───────────────────────────── */
+    .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-top: 48px; }
+    .service-card { background: var(--surface); padding: 32px 28px; border-top: 2px solid transparent; transition: border-color .2s; }
+    .service-card:hover { border-top-color: var(--cyan); }
+    .service-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 12px; }
+    .service-card p { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+    .svc-num { font-family: var(--font-mono); font-size: 10px; color: var(--muted); letter-spacing: 1px; margin-bottom: 16px; }
+
+    /* ─── WHY ────────────────────────────────── */
+    #why .wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .why-left h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; }
+    .why-left p { color: var(--muted); font-size: 15px; margin-top: 16px; line-height: 1.7; }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .why-card { background: var(--surface); padding: 28px 24px; border-left: 2px solid transparent; transition: border-color .2s, background .2s; }
+    .why-card:hover { border-left-color: var(--cyan); background: var(--surface2); }
+    .why-tag { display: inline-block; font-family: var(--font-mono); font-size: 10px; color: var(--cyan); letter-spacing: 1px; margin-bottom: 10px; }
+    .why-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .why-footer { margin-top: 2px; background: var(--surface); padding: 28px 24px; grid-column: span 2; border-left: 2px solid var(--pink); }
+    .why-footer h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .why-footer p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+    /* ─── EXPERIENCE ─────────────────────────── */
+    #experience .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    #experience h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; margin-bottom: 16px; }
+    #experience p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+    .exp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .exp-tag { font-family: var(--font-mono); font-size: 11px; color: var(--muted); border: 1px solid var(--border); padding: 6px 12px; }
+
+    /* ─── PROCESS ────────────────────────────── */
+    #process .steps { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; margin-top: 48px; }
+    .step { background: var(--surface); padding: 32px 24px; position: relative; overflow: hidden; }
+    .step-bg { font-family: var(--font-mono); font-size: 64px; font-weight: 700; color: rgba(255,255,255,0.04); position: absolute; top: 12px; right: 16px; line-height: 1; }
+    .step-dot { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px; color: var(--cyan); margin-bottom: 20px; }
+    .step h3 { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
+    .step p { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ─── ABOUT ──────────────────────────────── */
+    #about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    #about h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; margin-bottom: 20px; }
+    #about p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+    .about-card { background: var(--surface); border: 1px solid var(--border); padding: 36px; border-left: 3px solid var(--cyan); }
+    .about-name { font-family: var(--font-mono); font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .about-role { font-size: 13px; color: var(--cyan); margin-bottom: 20px; }
+    .about-facts { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .about-facts li { font-size: 13.5px; color: var(--muted); display: flex; gap: 10px; }
+    .about-facts li::before { content: &#39;—&#39;; color: var(--cyan); flex-shrink: 0; }
+
+    /* ─── FAQ ────────────────────────────────── */
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 48px; }
+    .faq-card { background: var(--surface); padding: 28px; border-top: 1px solid var(--border); }
+    .faq-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+    .faq-card p { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+
+    /* ─── CTA ────────────────────────────────── */
+    #cta { text-align: center; padding: 96px 48px; }
+    #cta h2 { font-size: clamp(32px,4vw,56px); font-weight: 700; letter-spacing: -1.5px; margin-bottom: 16px; }
+    #cta p { color: var(--muted); font-size: 16px; max-width: 480px; margin: 0 auto 36px; line-height: 1.7; }
+    .cta-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+    /* ─── FOOTER ─────────────────────────────── */
+    footer { border-top: 1px solid var(--border); padding: 32px 48px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    footer p { font-size: 13px; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .footer-links a:hover { color: var(--cyan); }
+
+    /* ─── LANGUAGE PANEL ─────────────────────── */
+    .lang-panel {
+      display: none;
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(0,0,0,0.6); backdrop-filter: blur(4px);
+      align-items: center; justify-content: center;
+    }
+    .lang-panel.open { display: flex; }
+    .lang-modal {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 40px; max-width: 400px; width: 90%;
+    }
+    .lang-modal::before { content: &#39;&#39;; display: block; height: 2px; background: linear-gradient(90deg, var(--cyan), var(--pink)); margin-bottom: 24px; }
+    .lang-modal h2 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .lang-modal p { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .lang-options { display: flex; gap: 2px; }
+    .lang-option {
+      flex: 1; padding: 16px; background: var(--bg); border: 1px solid var(--border);
+      color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500;
+      transition: border-color .2s, color .2s; text-align: center;
+    }
+    .lang-option:hover { border-color: var(--cyan); color: var(--text); }
+    .lang-option.current { border-color: var(--cyan); color: var(--cyan); }
+    .lang-option strong { display: block; font-family: var(--font-mono); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+    .lang-close { margin-top: 16px; width: 100%; padding: 10px; background: none; border: 1px solid var(--border); color: var(--muted); font-size: 13px; cursor: pointer; transition: color .2s; }
+    .lang-close:hover { color: var(--text); }
+
+    /* ─── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 900px) {
+      .wrap { padding: 0 24px; }
+      nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+      .nav-cta { display: none; }
+      .nav-right { gap: 12px; }
+      #hero { grid-template-columns: 1fr; padding: 100px 24px 60px; min-height: auto; }
+      .hero-right, .scroll-hint { display: none; }
+      .hero-title { font-size: 38px; }
+      #intro .wrap, #why .wrap, #experience .wrap, #about .wrap { grid-template-columns: 1fr; gap: 40px; }
+      .data-grid { grid-template-columns: 1fr 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .why-footer { grid-column: 1; }
+      #process .steps { grid-template-columns: 1fr 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+      footer { padding: 24px; }
+      #cta { padding: 64px 24px; }
+    }
+    @media (max-width: 600px) {
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-line { animation: none; }
+      .glitch { text-shadow: none; }
+    }
+  ">
+    :root {
+      --bg:        #010101;
+      --surface:   #121212;
+      --surface2:  #1a1a1a;
+      --text:      #FFFFFF;
+      --muted:     #A7A7A7;
+      --cyan:      #25F4EE;
+      --pink:      #FE2C55;
+      --border:    rgba(255,255,255,0.08);
+      --font-sans: 'Space Grotesk', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ─── UTILS ──────────────────────────────── */
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-mono); font-size: 11px;
+      color: var(--cyan); letter-spacing: 1.5px;
+      text-transform: uppercase; margin-bottom: 20px;
+    }
+    .eyebrow::before { content: ''; display: block; width: 20px; height: 1px; background: var(--cyan); }
+    .section-title { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; }
+    .btn-pink {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--pink); color: #fff;
+      padding: 14px 28px; font-family: var(--font-sans);
+      font-size: 15px; font-weight: 700;
+      text-decoration: none; transition: opacity .2s;
+    }
+    .btn-pink:hover { opacity: .85; }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid var(--border); color: var(--muted);
+      padding: 13px 28px; font-size: 15px; font-weight: 500;
+      text-decoration: none; transition: border-color .2s, color .2s;
+    }
+    .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+    section { padding: 96px 0; border-top: 1px solid var(--border); }
+
+    /* ─── NAVBAR ─────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 48px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(1,1,1,0.88);
+      backdrop-filter: blur(16px);
+    }
+    .nav-logo { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-logo span { color: var(--cyan); }
+    .nav-right { display: flex; align-items: center; gap: 32px; }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover { color: var(--text); }
+
+    /* ─── LANGUAGE SWITCHER ───────────────────── */
+    .lang-switcher {
+      display: flex; align-items: center;
+      border: 1px solid var(--border); overflow: hidden;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      background: none; border: none;
+      padding: 6px 12px;
+      font-family: var(--font-mono); font-size: 11px;
+      font-weight: 700; letter-spacing: 1px;
+      color: var(--muted); cursor: pointer;
+      transition: background .15s, color .15s;
+      text-decoration: none;
+    }
+    .lang-btn:hover { color: var(--text); }
+    .lang-btn.active {
+      background: var(--cyan); color: #000;
+    }
+    .lang-divider { width: 1px; height: 20px; background: var(--border); }
+
+    .nav-cta { background: var(--pink); color: #fff; padding: 10px 22px; font-size: 14px; font-weight: 700; text-decoration: none; transition: opacity .2s; white-space: nowrap; }
+    .nav-cta:hover { opacity: .85; }
+
+    /* ─── HERO ───────────────────────────────── */
+    #hero {
+      min-height: 1024px; display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center; padding: 120px 48px 80px; gap: 56px;
+      position: relative; max-width: 1200px; margin: 0 auto;
+    }
+    #hero::before {
+      content: ''; position: absolute; inset: 0;
+      background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 80px 80px; pointer-events: none;
+      mask-image: radial-gradient(ellipse 60% 70% at 40% 50%, black, transparent);
+    }
+    .hero-left { position: relative; z-index: 1; }
+    .hero-title { font-size: clamp(40px,5vw,68px); font-weight: 700; line-height: 1.05; letter-spacing: -2px; margin-bottom: 24px; }
+    .glitch { display: block; text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+    .hero-sub { font-size: 16px; color: var(--muted); max-width: 440px; line-height: 1.75; margin-bottom: 36px; }
+    .hero-sub strong { color: var(--text); font-weight: 500; }
+    .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .hero-right { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 2px; }
+    .stat-card { background: var(--surface); border: 1px solid var(--border); padding: 22px 26px; display: flex; align-items: flex-start; gap: 18px; transition: border-color .2s; }
+    .stat-card:hover { border-color: rgba(37,244,238,0.25); }
+    .stat-card:nth-child(1) { border-left: 3px solid var(--cyan); }
+    .stat-card:nth-child(2) { border-left: 3px solid var(--pink); }
+    .stat-card:nth-child(3) { border-left: 3px solid var(--cyan); }
+    .stat-num { font-family: var(--font-mono); font-size: 34px; font-weight: 700; line-height: 1; white-space: nowrap; }
+    .unit { font-size: 16px; color: var(--cyan); }
+    .stat-label { font-size: 13px; color: var(--muted); line-height: 1.5; padding-top: 2px; }
+    .stat-label strong { color: var(--text); display: block; font-size: 13.5px; margin-bottom: 2px; }
+    .scroll-hint { position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .scroll-hint span { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 2px; font-family: var(--font-mono); }
+    .scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--cyan), transparent); animation: scrollPulse 1.8s ease-in-out infinite; }
+    @keyframes scrollPulse { 0%,100%{opacity:.3} 50%{opacity:1} }
+
+    /* ─── INTRO ──────────────────────────────── */
+    #intro .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    #intro h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; margin-bottom: 20px; }
+    #intro p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+
+    /* ─── B2B DATA ───────────────────────────── */
+    .data-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; margin-top: 40px; }
+    .data-card { background: var(--surface); padding: 32px 24px; border-top: 2px solid var(--border); transition: border-color .2s; }
+    .data-card:hover { border-top-color: var(--cyan); }
+    .data-pct { font-family: var(--font-mono); font-size: 40px; font-weight: 700; color: var(--cyan); line-height: 1; margin-bottom: 12px; }
+    .data-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .data-source { font-size: 12px; color: var(--muted); margin-top: 24px; border-top: 1px solid var(--border); padding-top: 16px; }
+    .data-source a { color: var(--cyan); }
+    .data-closing { margin-top: 24px; font-size: 15px; color: var(--muted); line-height: 1.8; }
+
+    /* ─── SERVICES ───────────────────────────── */
+    .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-top: 48px; }
+    .service-card { background: var(--surface); padding: 32px 28px; border-top: 2px solid transparent; transition: border-color .2s; }
+    .service-card:hover { border-top-color: var(--cyan); }
+    .service-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 12px; }
+    .service-card p { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+    .svc-num { font-family: var(--font-mono); font-size: 10px; color: var(--muted); letter-spacing: 1px; margin-bottom: 16px; }
+
+    /* ─── WHY ────────────────────────────────── */
+    #why .wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start; }
+    .why-left h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; }
+    .why-left p { color: var(--muted); font-size: 15px; margin-top: 16px; line-height: 1.7; }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .why-card { background: var(--surface); padding: 28px 24px; border-left: 2px solid transparent; transition: border-color .2s, background .2s; }
+    .why-card:hover { border-left-color: var(--cyan); background: var(--surface2); }
+    .why-tag { display: inline-block; font-family: var(--font-mono); font-size: 10px; color: var(--cyan); letter-spacing: 1px; margin-bottom: 10px; }
+    .why-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+    .why-footer { margin-top: 2px; background: var(--surface); padding: 28px 24px; grid-column: span 2; border-left: 2px solid var(--pink); }
+    .why-footer h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .why-footer p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+    /* ─── EXPERIENCE ─────────────────────────── */
+    #experience .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    #experience h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; margin-bottom: 16px; }
+    #experience p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+    .exp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .exp-tag { font-family: var(--font-mono); font-size: 11px; color: var(--muted); border: 1px solid var(--border); padding: 6px 12px; }
+
+    /* ─── PROCESS ────────────────────────────── */
+    #process .steps { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; margin-top: 48px; }
+    .step { background: var(--surface); padding: 32px 24px; position: relative; overflow: hidden; }
+    .step-bg { font-family: var(--font-mono); font-size: 64px; font-weight: 700; color: rgba(255,255,255,0.04); position: absolute; top: 12px; right: 16px; line-height: 1; }
+    .step-dot { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px; color: var(--cyan); margin-bottom: 20px; }
+    .step h3 { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
+    .step p { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ─── ABOUT ──────────────────────────────── */
+    #about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    #about h2 { font-size: clamp(28px,3vw,42px); font-weight: 700; letter-spacing: -1px; margin-bottom: 20px; }
+    #about p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+    .about-card { background: var(--surface); border: 1px solid var(--border); padding: 36px; border-left: 3px solid var(--cyan); }
+    .about-name { font-family: var(--font-mono); font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+    .about-role { font-size: 13px; color: var(--cyan); margin-bottom: 20px; }
+    .about-facts { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .about-facts li { font-size: 13.5px; color: var(--muted); display: flex; gap: 10px; }
+    .about-facts li::before { content: '—'; color: var(--cyan); flex-shrink: 0; }
+
+    /* ─── FAQ ────────────────────────────────── */
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 48px; }
+    .faq-card { background: var(--surface); padding: 28px; border-top: 1px solid var(--border); }
+    .faq-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+    .faq-card p { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+
+    /* ─── CTA ────────────────────────────────── */
+    #cta { text-align: center; padding: 96px 48px; }
+    #cta h2 { font-size: clamp(32px,4vw,56px); font-weight: 700; letter-spacing: -1.5px; margin-bottom: 16px; }
+    #cta p { color: var(--muted); font-size: 16px; max-width: 480px; margin: 0 auto 36px; line-height: 1.7; }
+    .cta-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+    /* ─── FOOTER ─────────────────────────────── */
+    footer { border-top: 1px solid var(--border); padding: 32px 48px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    footer p { font-size: 13px; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .footer-links a:hover { color: var(--cyan); }
+
+    /* ─── LANGUAGE PANEL ─────────────────────── */
+    .lang-panel {
+      display: none;
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(0,0,0,0.6); backdrop-filter: blur(4px);
+      align-items: center; justify-content: center;
+    }
+    .lang-panel.open { display: flex; }
+    .lang-modal {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 40px; max-width: 400px; width: 90%;
+    }
+    .lang-modal::before { content: ''; display: block; height: 2px; background: linear-gradient(90deg, var(--cyan), var(--pink)); margin-bottom: 24px; }
+    .lang-modal h2 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .lang-modal p { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .lang-options { display: flex; gap: 2px; }
+    .lang-option {
+      flex: 1; padding: 16px; background: var(--bg); border: 1px solid var(--border);
+      color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500;
+      transition: border-color .2s, color .2s; text-align: center;
+    }
+    .lang-option:hover { border-color: var(--cyan); color: var(--text); }
+    .lang-option.current { border-color: var(--cyan); color: var(--cyan); }
+    .lang-option strong { display: block; font-family: var(--font-mono); font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+    .lang-close { margin-top: 16px; width: 100%; padding: 10px; background: none; border: 1px solid var(--border); color: var(--muted); font-size: 13px; cursor: pointer; transition: color .2s; }
+    .lang-close:hover { color: var(--text); }
+
+    /* ─── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 900px) {
+      .wrap { padding: 0 24px; }
+      nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+      .nav-cta { display: none; }
+      .nav-right { gap: 12px; }
+      #hero { grid-template-columns: 1fr; padding: 100px 24px 60px; min-height: auto; }
+      .hero-right, .scroll-hint { display: none; }
+      .hero-title { font-size: 38px; }
+      #intro .wrap, #why .wrap, #experience .wrap, #about .wrap { grid-template-columns: 1fr; gap: 40px; }
+      .data-grid { grid-template-columns: 1fr 1fr; }
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .why-footer { grid-column: 1; }
+      #process .steps { grid-template-columns: 1fr 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+      footer { padding: 24px; }
+      #cta { padding: 64px 24px; }
+    }
+    @media (max-width: 600px) {
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-line { animation: none; }
+      .glitch { text-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="/" class="nav-logo">rizal<span>.</span></a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <!-- Language Switcher -->
+    <div class="lang-switcher">
+      <a href="/" class="lang-btn active" title="English">EN</a>
+      <div class="lang-divider"></div>
+      <a href="/id/" class="lang-btn" title="Bahasa Indonesia">ID</a>
+    </div>
+    <a href="#cta" class="nav-cta">Let&#39;s Work Together</a>
+  </div>
+</nav>
+
+<!-- ─── HERO ──────────────────────────────────── -->
+<div style="position:relative">
+  <div id="hero">
+    <div class="hero-left">
+      <p class="eyebrow">Freelance Digital Marketer</p>
+      <h1 class="hero-title">
+        Helping Businesses Grow Through<br>
+        <span class="glitch">Smarter Digital Marketing</span>
+      </h1>
+      <p class="hero-sub">
+        I help businesses build their online presence, reach the right audience, and generate more
+        opportunities through <strong>SEO, content marketing, paid advertising, and website management.</strong>
+      </p>
+      <div class="hero-actions">
+        <a href="#cta" class="btn-pink">Let&#39;s Work Together</a>
+        <a href="#experience" class="btn-outline">View My Work</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="stat-card">
+        <div><div class="stat-num">SEO<span class="unit">+</span></div></div>
+        <div class="stat-label"><strong>Search &amp; AI Visibility</strong>Helping businesses rank on Google and get discovered through AI-powered search.</div>
+      </div>
+      <div class="stat-card">
+        <div><div class="stat-num">ADS<span class="unit">↗</span></div></div>
+        <div class="stat-label"><strong>Paid Advertising</strong>Google Ads and Meta Ads campaigns focused on reaching the right audience.</div>
+      </div>
+      <div class="stat-card">
+        <div><div class="stat-num">WEB<span class="unit">✓</span></div></div>
+        <div class="stat-label"><strong>Website Management</strong>WordPress management, content publishing, and ongoing website maintenance.</div>
+      </div>
+    </div>
+    <div class="scroll-hint"><span>Scroll</span><div class="scroll-line"></div></div>
+  </div>
+</div>
+
+<!-- ─── INTRO ─────────────────────────────────── -->
+<section id="intro">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Introduction</p>
+      <h2>Digital Marketing Support That Fits Your Business</h2>
+      <p>You don&#39;t always need a full agency to grow your business. Sometimes, having one dedicated person who understands your goals, gets the work done, and adapts to your needs is enough.</p>
+      <p>I provide flexible digital marketing support based on your business goals, budget, and priorities.</p>
+    </div>
+    <div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">I also work with a network of trusted professionals who can support me when projects get busy or require additional skills. This helps me manage workloads, stay flexible, and keep projects moving without compromising on quality.</p>
+      <a href="#cta" class="btn-pink">Let&#39;s Work Together</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── B2B DATA ───────────────────────────────── -->
+<section id="data">
+  <div class="wrap">
+    <p class="eyebrow">B2B Marketing Data</p>
+    <h2 class="section-title">What Does the Latest B2B Marketing Data Tell Us?</h2>
+    <p style="color:var(--muted);font-size:15px;margin:16px 0 0;max-width:600px">Getting more leads is not enough. Getting the right leads matters. Here are findings compiled by Martal in its 2026 report.</p>
+    <div class="data-grid">
+      <div class="data-card"><div class="data-pct">61%</div><p>Marketers say generating quality leads is one of their biggest challenges.</p></div>
+      <div class="data-card"><div class="data-pct">13×</div><p>Companies that actively blog can generate significantly more leads than those that don&#39;t.</p></div>
+      <div class="data-card"><div class="data-pct">3×</div><p>Content marketing can generate more leads at a lower cost than many traditional outbound methods.</p></div>
+      <div class="data-card"><div class="data-pct">80%</div><p>LinkedIn accounts for a large share of B2B social media leads.</p></div>
+    </div>
+    <p class="data-source">Source: <a href="https://martal.ca/lead-generation-statistics-lb/" target="_blank">Martal – 2026 Lead Generation Statistics</a>. Figures come from different third-party studies. Actual results vary.</p>
+    <p class="data-closing">Your business needs a marketing approach that connects search, content, websites, and social media to attract the right audience and create more opportunities.</p>
+  </div>
+</section>
+
+<!-- ─── SERVICES ──────────────────────────────── -->
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2 class="section-title">Digital Marketing Services</h2>
+    <p style="color:var(--muted);font-size:15px;margin-top:12px;max-width:560px">Practical digital marketing support to help your business build visibility, attract potential customers, and improve its online presence.</p>
+    <div class="services-grid">
+      <div class="service-card"><p class="svc-num">01</p><h3>SEO &amp; Local SEO</h3><p>Improve your website&#39;s visibility in search engines through keyword research, on-page optimization, content planning, and local search strategies.</p></div>
+      <div class="service-card"><p class="svc-num">02</p><h3>Paid Advertising</h3><p>Reach potential customers through Google Ads and Meta Ads. Campaign planning, ad copy, audience research, and performance monitoring.</p></div>
+      <div class="service-card"><p class="svc-num">03</p><h3>Website &amp; WordPress Management</h3><p>Keep your website updated, organized, and user-friendly. WordPress management, content publishing, maintenance, and improvements.</p></div>
+      <div class="service-card"><p class="svc-num">04</p><h3>Content &amp; Social Media Marketing</h3><p>Create useful content that connects with your audience. Content planning, SEO articles, social media content, and copywriting.</p></div>
+      <div class="service-card"><p class="svc-num">05</p><h3>GEO &amp; AEO</h3><p>Make your content easier to discover across AI-powered search. Improve content structure, topical relevance, and visibility in AI search.</p></div>
+      <div class="service-card"><p class="svc-num">06</p><h3>Marketing Analytics</h3><p>Understand how your marketing performs through Google Analytics 4, Looker Studio, and performance reporting. Use data to improve.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY FREELANCER ────────────────────────── -->
+<section id="why">
+  <div class="wrap">
+    <div class="why-left">
+      <p class="eyebrow">Why Work With a Freelancer?</p>
+      <h2>Digital Marketing Support That Fits Your Business</h2>
+      <p>You don&#39;t always need a full agency. Sometimes one dedicated person is enough.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span class="why-tag">01 — Cost</span><h3>Cost-Effective Solutions</h3><p>Project-based work or ongoing support based on your budget. You pay for the agreed scope without the additional costs of a full agency.</p></div>
+      <div class="why-card"><span class="why-tag">02 — Communication</span><h3>Direct Communication</h3><p>Work directly with the person handling your project. Discuss ideas, share feedback, and make decisions without unnecessary layers.</p></div>
+      <div class="why-card"><span class="why-tag">03 — Flexibility</span><h3>Flexible Working Arrangements</h3><p>One-time project, a specific campaign, or ongoing support — the working arrangement adapts to your needs.</p></div>
+      <div class="why-card"><span class="why-tag">04 — Attention</span><h3>Personal Attention</h3><p>Your project gets direct attention. I take time to understand your business, audience, and expectations.</p></div>
+      <div class="why-card"><span class="why-tag">05 — Efficiency</span><h3>AI-Powered Efficiency</h3><p>I use AI tools to support research and content development. AI supports the process, but human judgment remains essential.</p></div>
+      <div class="why-card"><span class="why-tag">06 — Network</span><h3>A Trusted Network</h3><p>I have a network of trusted professionals I can turn to when projects require additional skills, while keeping communication direct.</p></div>
+      <div class="why-footer"><h3>A Smarter and More Flexible Way to Get Your Marketing Done</h3><p>Get direct access to digital marketing support, practical skills, and AI-assisted workflows without needing to hire a full agency team.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EXPERIENCE ────────────────────────────── -->
+<section id="experience">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Experience &amp; Projects</p>
+      <h2>Work That Reflects My Experience</h2>
+      <p>I work on digital marketing projects involving websites, SEO, content, and online growth. My experience includes managing client accounts, coordinating marketing activities, and supporting businesses across different industries.</p>
+      <a href="#cta" class="btn-outline" style="margin-top:8px">Explore My Projects</a>
+    </div>
+    <div>
+      <p style="color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:1.5px;font-family:var(--font-mono);margin-bottom:16px">Areas of Experience</p>
+      <div class="exp-tags">
+        <span class="exp-tag">SEO &amp; Local SEO</span>
+        <span class="exp-tag">Website Management</span>
+        <span class="exp-tag">WordPress</span>
+        <span class="exp-tag">SEO Content Writing</span>
+        <span class="exp-tag">GEO &amp; AEO</span>
+        <span class="exp-tag">Social Media Content</span>
+        <span class="exp-tag">Project Coordination</span>
+        <span class="exp-tag">Marketing Analytics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── HOW I WORK ─────────────────────────────── -->
+<section id="process">
+  <div class="wrap">
+    <p class="eyebrow">How I Work</p>
+    <h2 class="section-title">A Simple Process From Planning to Execution</h2>
+    <div class="steps">
+      <div class="step"><div class="step-bg">01</div><div class="step-dot">1</div><h3>Understand Your Business</h3><p>We discuss your business, target audience, goals, and current marketing challenges.</p></div>
+      <div class="step"><div class="step-bg">02</div><div class="step-dot">2</div><h3>Plan the Right Approach</h3><p>I review your needs and suggest a practical plan based on your priorities, budget, and available resources.</p></div>
+      <div class="step"><div class="step-bg">03</div><div class="step-dot">3</div><h3>Get the Work Done</h3><p>I handle the agreed tasks, keep you updated, and involve trusted professionals when additional support is needed.</p></div>
+      <div class="step"><div class="step-bg">04</div><div class="step-dot">4</div><h3>Review and Improve</h3><p>We review the results, identify areas for improvement, and decide on the next steps together.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ──────────────────────────────────── -->
+<section id="about">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">About Me</p>
+      <h2>A Little About Me</h2>
+      <p>I&#39;m Rizal, a freelance digital marketer based in Indonesia, working with businesses locally and internationally.</p>
+      <p>I have a background in English Literature and experience in digital marketing project management. My work involves managing client accounts, coordinating marketing activities, and supporting projects across SEO, website management, content marketing, and digital strategy.</p>
+      <p>I enjoy combining content, technology, and data to help businesses improve their online presence and connect with the right audience.</p>
+      <a href="#cta" class="btn-outline" style="margin-top:8px">More About Me</a>
+    </div>
+    <div>
+      <div class="about-card">
+        <div class="about-name">Rizal</div>
+        <div class="about-role">Freelance Digital Marketer · Indonesia</div>
+        <ul class="about-facts">
+          <li>Background in English Literature</li>
+          <li>Digital marketing project management</li>
+          <li>Works with local and international clients</li>
+          <li>Available for project-based and ongoing work</li>
+          <li>Comfortable working in English</li>
+          <li>Always learning and exploring new tools</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ───────────────────────────────────── -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-grid">
+      <div class="faq-card"><h3>Do you work with international clients?</h3><p>Yes. I&#39;m based in Indonesia and available to work with clients worldwide. I&#39;m comfortable communicating in English and collaborating with remote teams.</p></div>
+      <div class="faq-card"><h3>What types of businesses do you work with?</h3><p>I can support startups, small and medium-sized businesses, B2B companies, and growing businesses that need help with their digital marketing.</p></div>
+      <div class="faq-card"><h3>Can I hire you for just one service?</h3><p>Yes. You can hire me for a specific project or service, such as SEO, website management, content writing, or social media support.</p></div>
+      <div class="faq-card"><h3>Do you offer ongoing monthly support?</h3><p>Yes. I can provide ongoing support based on your business needs and the agreed scope of work.</p></div>
+      <div class="faq-card"><h3>How much do your services cost?</h3><p>Pricing depends on the type of service, project scope, and expected workload. Get in touch to discuss your requirements and receive a suitable proposal.</p></div>
+      <div class="faq-card"><h3>How do we get started?</h3><p>Simply contact me and tell me about your business, goals, and what kind of support you need. We&#39;ll discuss the next steps together.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FINAL CTA ──────────────────────────────── -->
+<section id="cta" style="background:var(--surface)">
+  <p class="eyebrow" style="justify-content:center">Ready?</p>
+  <h2>Ready to Move Your<br><span class="glitch">Business Forward?</span></h2>
+  <p>Whether you need help improving your website, building your online presence, or managing your digital marketing activities, let&#39;s discuss how I can support your business.</p>
+  <div class="cta-actions">
+    <a href="mailto:hello@rizal.com" class="btn-pink">Let&#39;s Work Together</a>
+    <a href="mailto:hello@rizal.com" class="btn-outline">Contact Me</a>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────────── -->
+<footer>
+  <a href="/" class="nav-logo" style="font-size:16px">rizal<span style="color:var(--cyan)">.</span></a>
+  <p>© 2026 Rizal · Freelance Digital Marketer · Indonesia</p>
+  <div class="footer-links">
+    <a href="/privacy-policy.html">Privacy Policy</a>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     BAHASA INDONESIA VERSION (hidden by default,
+     shown when ?lang=id or hash #id is active)
+     In Astro this becomes /id/index.astro
+     ════════════════════════════════════════════ -->
+<div id="id-version" style="display:none">
+
+  <nav id="nav-id" style="position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid var(--border);background:rgba(1,1,1,0.88);backdrop-filter:blur(16px)">
+    <a href="/id/" class="nav-logo">rizal<span>.</span></a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="/id/">Beranda</a></li>
+        <li><a href="/id/about">Tentang</a></li>
+        <li><a href="/id/services">Layanan</a></li>
+        <li><a href="/id/portfolio">Portofolio</a></li>
+        <li><a href="/id/blog">Blog</a></li>
+        <li><a href="/id/contact">Kontak</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <a href="/" class="lang-btn" title="English">EN</a>
+        <div class="lang-divider"></div>
+        <a href="/id/" class="lang-btn active" title="Bahasa Indonesia">ID</a>
+      </div>
+      <a href="#id-cta" class="nav-cta">Ayo Kerja Sama</a>
+    </div>
+  </nav>
+
+  <div style="position:relative">
+    <div id="id-hero" style="min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:120px 48px 80px;gap:56px;position:relative;max-width:1200px;margin:0 auto">
+      <div style="position:relative;z-index:1">
+        <p class="eyebrow">Freelance Digital Marketer</p>
+        <h1 class="hero-title">
+          Membantu Bisnis Berkembang Lewat<br>
+          <span class="glitch">Digital Marketing yang Lebih Cerdas</span>
+        </h1>
+        <p class="hero-sub">
+          Saya membantu bisnis membangun kehadiran online, menjangkau audiens yang tepat, dan menciptakan lebih banyak peluang melalui <strong>SEO, content marketing, iklan berbayar, dan pengelolaan website.</strong>
+        </p>
+        <div class="hero-actions">
+          <a href="#id-cta" class="btn-pink">Ayo Kerja Sama</a>
+          <a href="#id-experience" class="btn-outline">Lihat Pekerjaan Saya</a>
+        </div>
+      </div>
+      <div style="position:relative;z-index:1;display:flex;flex-direction:column;gap:2px">
+        <div class="stat-card"><div><div class="stat-num">SEO<span class="unit">+</span></div></div><div class="stat-label"><strong>Visibilitas di Google &amp; AI</strong>Membantu bisnis muncul di Google dan ditemukan lewat pencarian berbasis AI.</div></div>
+        <div class="stat-card"><div><div class="stat-num">ADS<span class="unit">↗</span></div></div><div class="stat-label"><strong>Iklan Berbayar</strong>Kampanye Google Ads dan Meta Ads yang fokus menjangkau audiens yang tepat.</div></div>
+        <div class="stat-card"><div><div class="stat-num">WEB<span class="unit">✓</span></div></div><div class="stat-label"><strong>Pengelolaan Website</strong>Manajemen WordPress, penerbitan konten, dan pemeliharaan website secara rutin.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="id-intro" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start">
+      <div>
+        <p class="eyebrow">Perkenalan</p>
+        <h2 style="font-size:clamp(28px,3vw,42px);font-weight:700;letter-spacing:-1px;margin-bottom:20px">Dukungan Digital Marketing yang Sesuai Bisnis Kamu</h2>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">Tidak selalu butuh agensi besar untuk mengembangkan bisnis. Terkadang, satu orang yang benar-benar memahami tujuan kamu, menyelesaikan pekerjaan, dan bisa menyesuaikan diri sudah cukup.</p>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8">Saya memberikan dukungan digital marketing yang fleksibel sesuai tujuan bisnis, anggaran, dan prioritas kamu.</p>
+      </div>
+      <div>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">Saya juga bekerja dengan jaringan profesional terpercaya yang bisa membantu saat proyek sedang padat atau membutuhkan keahlian tambahan. Ini membantu saya tetap fleksibel dan menjaga kualitas tanpa kompromi.</p>
+        <a href="#id-cta" class="btn-pink">Ayo Kerja Sama</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-data" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap">
+      <p class="eyebrow">Data Pemasaran B2B</p>
+      <h2 class="section-title">Apa yang Dikatakan Data B2B Terbaru?</h2>
+      <p style="color:var(--muted);font-size:15px;margin:16px 0 0;max-width:600px">Mendapatkan lebih banyak prospek saja tidak cukup. Yang terpenting adalah mendapatkan prospek yang tepat. Berikut temuan dari laporan Martal 2026.</p>
+      <div class="data-grid">
+        <div class="data-card"><div class="data-pct">61%</div><p>Pemasar menyebut menghasilkan prospek berkualitas sebagai salah satu tantangan terbesar mereka.</p></div>
+        <div class="data-card"><div class="data-pct">13×</div><p>Perusahaan yang aktif ngeblog bisa menghasilkan jauh lebih banyak prospek dibanding yang tidak.</p></div>
+        <div class="data-card"><div class="data-pct">3×</div><p>Content marketing dapat menghasilkan lebih banyak prospek dengan biaya lebih rendah dari metode outbound tradisional.</p></div>
+        <div class="data-card"><div class="data-pct">80%</div><p>LinkedIn menyumbang porsi besar dari prospek media sosial B2B.</p></div>
+      </div>
+      <p class="data-source">Sumber: <a href="https://martal.ca/lead-generation-statistics-lb/" target="_blank">Martal – 2026 Lead Generation Statistics</a>. Angka berasal dari berbagai studi pihak ketiga. Hasil nyata dapat bervariasi.</p>
+      <p class="data-closing">Bisnis kamu membutuhkan pendekatan pemasaran yang menghubungkan pencarian, konten, website, dan media sosial untuk menarik audiens yang tepat dan menciptakan lebih banyak peluang.</p>
+    </div>
+  </section>
+
+  <section id="id-services" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap">
+      <p class="eyebrow">Layanan</p>
+      <h2 class="section-title">Layanan Digital Marketing</h2>
+      <p style="color:var(--muted);font-size:15px;margin-top:12px;max-width:560px">Dukungan digital marketing yang praktis untuk membantu bisnis kamu meningkatkan visibilitas, menarik calon pelanggan, dan memperkuat kehadiran online.</p>
+      <div class="services-grid">
+        <div class="service-card"><p class="svc-num">01</p><h3>SEO &amp; Local SEO</h3><p>Tingkatkan visibilitas website di mesin pencari melalui riset kata kunci, optimasi on-page, perencanaan konten, dan strategi pencarian lokal.</p></div>
+        <div class="service-card"><p class="svc-num">02</p><h3>Iklan Berbayar</h3><p>Jangkau calon pelanggan melalui Google Ads dan Meta Ads. Perencanaan kampanye, copywriting iklan, riset audiens, dan pemantauan performa.</p></div>
+        <div class="service-card"><p class="svc-num">03</p><h3>Pengelolaan Website &amp; WordPress</h3><p>Jaga website tetap terupdate, terorganisir, dan mudah digunakan. Manajemen WordPress, penerbitan konten, perawatan, dan perbaikan website.</p></div>
+        <div class="service-card"><p class="svc-num">04</p><h3>Konten &amp; Social Media Marketing</h3><p>Buat konten yang terhubung dengan audiens kamu. Perencanaan konten, artikel SEO, konten media sosial, dan copywriting.</p></div>
+        <div class="service-card"><p class="svc-num">05</p><h3>GEO &amp; AEO</h3><p>Buat konten lebih mudah ditemukan di pencarian berbasis AI. Perbaiki struktur konten, relevansi topik, dan visibilitas di AI search.</p></div>
+        <div class="service-card"><p class="svc-num">06</p><h3>Analitik Pemasaran</h3><p>Pahami performa marketing kamu melalui Google Analytics 4, Looker Studio, dan laporan performa. Gunakan data untuk terus berkembang.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-why" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap" style="display:grid;grid-template-columns:1fr 2fr;gap:80px;align-items:start">
+      <div>
+        <p class="eyebrow">Kenapa Pilih Freelancer?</p>
+        <h2 style="font-size:clamp(28px,3vw,42px);font-weight:700;letter-spacing:-1px;line-height:1.1">Dukungan Marketing yang Sesuai Bisnis Kamu</h2>
+        <p style="color:var(--muted);font-size:15px;margin-top:16px;line-height:1.7">Tidak selalu butuh agensi besar. Terkadang satu orang yang berdedikasi sudah cukup.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><span class="why-tag">01 — Biaya</span><h3>Solusi yang Hemat Biaya</h3><p>Pekerjaan berbasis proyek atau dukungan berkelanjutan sesuai anggaran kamu. Bayar hanya untuk lingkup kerja yang disepakati.</p></div>
+        <div class="why-card"><span class="why-tag">02 — Komunikasi</span><h3>Komunikasi Langsung</h3><p>Bekerja langsung dengan orang yang menangani proyek kamu. Diskusi ide, beri masukan, dan ambil keputusan tanpa lapisan komunikasi yang tidak perlu.</p></div>
+        <div class="why-card"><span class="why-tag">03 — Fleksibilitas</span><h3>Pengaturan Kerja Fleksibel</h3><p>Proyek sekali jalan, kampanye tertentu, atau dukungan berkelanjutan — pengaturan kerjanya bisa disesuaikan dengan kebutuhan kamu.</p></div>
+        <div class="why-card"><span class="why-tag">04 — Perhatian</span><h3>Perhatian Personal</h3><p>Proyek kamu mendapat perhatian langsung. Saya meluangkan waktu untuk memahami bisnis, audiens, dan ekspektasi kamu.</p></div>
+        <div class="why-card"><span class="why-tag">05 — Efisiensi</span><h3>Efisiensi Berbantuan AI</h3><p>Saya menggunakan alat AI untuk mendukung riset dan pengembangan konten. AI membantu prosesnya, tapi penilaian manusia tetap yang utama.</p></div>
+        <div class="why-card"><span class="why-tag">06 — Jaringan</span><h3>Jaringan Profesional Terpercaya</h3><p>Saya punya jaringan profesional terpercaya yang bisa dilibatkan saat proyek membutuhkan keahlian tambahan, sambil menjaga komunikasi tetap langsung.</p></div>
+        <div class="why-footer"><h3>Cara yang Lebih Cerdas dan Fleksibel untuk Mengelola Marketing Kamu</h3><p>Dapatkan akses langsung ke dukungan digital marketing, keahlian praktis, dan alur kerja berbantuan AI — tanpa perlu menyewa tim agensi penuh.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-experience" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start">
+      <div>
+        <p class="eyebrow">Pengalaman &amp; Proyek</p>
+        <h2 style="font-size:clamp(28px,3vw,42px);font-weight:700;letter-spacing:-1px;margin-bottom:16px">Pekerjaan yang Mencerminkan Pengalaman Saya</h2>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">Saya mengerjakan proyek digital marketing yang mencakup website, SEO, konten, dan pertumbuhan online. Pengalaman saya meliputi pengelolaan akun klien, koordinasi aktivitas pemasaran, dan mendukung bisnis dari berbagai industri.</p>
+        <a href="#id-cta" class="btn-outline" style="margin-top:8px">Jelajahi Proyek Saya</a>
+      </div>
+      <div>
+        <p style="color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:1.5px;font-family:var(--font-mono);margin-bottom:16px">Bidang Pengalaman</p>
+        <div class="exp-tags">
+          <span class="exp-tag">SEO &amp; Local SEO</span>
+          <span class="exp-tag">Pengelolaan Website</span>
+          <span class="exp-tag">WordPress</span>
+          <span class="exp-tag">Penulisan Konten SEO</span>
+          <span class="exp-tag">GEO &amp; AEO</span>
+          <span class="exp-tag">Konten Media Sosial</span>
+          <span class="exp-tag">Koordinasi Proyek</span>
+          <span class="exp-tag">Analitik Pemasaran</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-process" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap">
+      <p class="eyebrow">Cara Kerja Saya</p>
+      <h2 class="section-title">Proses Sederhana dari Perencanaan hingga Eksekusi</h2>
+      <div class="steps" style="margin-top:48px">
+        <div class="step"><div class="step-bg">01</div><div class="step-dot">1</div><h3>Pahami Bisnis Kamu</h3><p>Kita diskusikan bisnis, target audiens, tujuan, dan tantangan pemasaran yang sedang dihadapi.</p></div>
+        <div class="step"><div class="step-bg">02</div><div class="step-dot">2</div><h3>Rencanakan Pendekatan yang Tepat</h3><p>Saya menelaah kebutuhan kamu dan menyarankan rencana praktis berdasarkan prioritas, anggaran, dan sumber daya yang ada.</p></div>
+        <div class="step"><div class="step-bg">03</div><div class="step-dot">3</div><h3>Kerjakan Proyeknya</h3><p>Saya menangani tugas yang disepakati, memberi update secara berkala, dan melibatkan profesional lain bila diperlukan.</p></div>
+        <div class="step"><div class="step-bg">04</div><div class="step-dot">4</div><h3>Evaluasi dan Tingkatkan</h3><p>Kita tinjau hasilnya, identifikasi area yang bisa diperbaiki, dan tentukan langkah selanjutnya bersama.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-about" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
+      <div>
+        <p class="eyebrow">Tentang Saya</p>
+        <h2 style="font-size:clamp(28px,3vw,42px);font-weight:700;letter-spacing:-1px;margin-bottom:20px">Sedikit Tentang Saya</h2>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">Saya Rizal, freelance digital marketer yang berbasis di Indonesia dan bekerja dengan klien lokal maupun internasional.</p>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">Saya memiliki latar belakang Sastra Inggris dan pengalaman dalam manajemen proyek digital marketing. Pekerjaan saya mencakup pengelolaan akun klien, koordinasi aktivitas pemasaran, dan mendukung proyek di bidang SEO, pengelolaan website, content marketing, dan strategi digital.</p>
+        <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:16px">Saya senang memadukan konten, teknologi, dan data untuk membantu bisnis meningkatkan kehadiran online dan terhubung dengan audiens yang tepat.</p>
+        <a href="#id-cta" class="btn-outline" style="margin-top:8px">Lebih Lanjut Tentang Saya</a>
+      </div>
+      <div>
+        <div class="about-card">
+          <div class="about-name">Rizal</div>
+          <div class="about-role">Freelance Digital Marketer · Indonesia</div>
+          <ul class="about-facts">
+            <li>Latar belakang Sastra Inggris</li>
+            <li>Manajemen proyek digital marketing</li>
+            <li>Melayani klien lokal dan internasional</li>
+            <li>Tersedia untuk proyek sekali jalan maupun berkelanjutan</li>
+            <li>Nyaman berkomunikasi dalam Bahasa Inggris</li>
+            <li>Selalu belajar dan mengeksplorasi alat baru</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-faq" style="padding:96px 0;border-top:1px solid var(--border)">
+    <div class="wrap">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+      <div class="faq-grid">
+        <div class="faq-card"><h3>Apakah Anda melayani klien internasional?</h3><p>Ya. Saya berbasis di Indonesia dan tersedia untuk bekerja dengan klien dari seluruh dunia. Saya nyaman berkomunikasi dalam Bahasa Inggris dan berkolaborasi secara remote.</p></div>
+        <div class="faq-card"><h3>Jenis bisnis apa yang bisa Anda bantu?</h3><p>Saya bisa mendukung startup, usaha kecil dan menengah, perusahaan B2B, dan bisnis yang sedang berkembang dan membutuhkan bantuan digital marketing.</p></div>
+        <div class="faq-card"><h3>Bisakah saya menyewa untuk satu layanan saja?</h3><p>Bisa. Kamu bisa menyewa saya untuk proyek atau layanan tertentu, seperti SEO, pengelolaan website, penulisan konten, atau dukungan media sosial.</p></div>
+        <div class="faq-card"><h3>Apakah ada dukungan bulanan berkelanjutan?</h3><p>Ada. Saya bisa memberikan dukungan berkelanjutan sesuai kebutuhan bisnis dan lingkup kerja yang disepakati.</p></div>
+        <div class="faq-card"><h3>Berapa biaya layanannya?</h3><p>Harga tergantung jenis layanan, ruang lingkup proyek, dan beban kerja yang diperkirakan. Hubungi saya untuk mendiskusikan kebutuhan kamu dan mendapatkan proposal yang sesuai.</p></div>
+        <div class="faq-card"><h3>Bagaimana cara memulainya?</h3><p>Cukup hubungi saya dan ceritakan tentang bisnis, tujuan, dan jenis dukungan yang kamu butuhkan. Kita akan diskusikan langkah selanjutnya bersama.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="id-cta" style="text-align:center;padding:96px 48px;background:var(--surface);border-top:1px solid var(--border)">
+    <p class="eyebrow" style="justify-content:center">Siap?</p>
+    <h2 style="font-size:clamp(32px,4vw,56px);font-weight:700;letter-spacing:-1.5px;margin-bottom:16px">Siap Membawa Bisnis Kamu<br><span class="glitch">ke Level Berikutnya?</span></h2>
+    <p style="color:var(--muted);font-size:16px;max-width:480px;margin:0 auto 36px;line-height:1.7">Butuh bantuan meningkatkan website, membangun kehadiran online, atau mengelola aktivitas digital marketing kamu? Mari diskusikan bagaimana saya bisa membantu.</p>
+    <div class="cta-actions">
+      <a href="mailto:hello@rizal.com" class="btn-pink">Ayo Kerja Sama</a>
+      <a href="mailto:hello@rizal.com" class="btn-outline">Hubungi Saya</a>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid var(--border);padding:32px 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px">
+    <a href="/id/" class="nav-logo" style="font-size:16px">rizal<span style="color:var(--cyan)">.</span></a>
+    <p style="font-size:13px;color:var(--muted)">© 2026 Rizal · Freelance Digital Marketer · Indonesia</p>
+    <div class="footer-links">
+      <a href="/privacy-policy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+</div><!-- end #id-version -->
+
+<script>
+  // Detect language from URL hash or query param
+  // In Astro: this logic is replaced by /id/ routing
+  function getLang() {
+    if (window.location.search.includes('lang=id') || window.location.hash === '#id') return 'id';
+    return 'en';
+  }
+
+  function applyLang(lang) {
+    const enEl = document.querySelector('nav:first-of-type');
+    const idEl = document.getElementById('id-version');
+    const mainSections = document.querySelectorAll('body > div, body > section, body > footer');
+
+    if (lang === 'id') {
+      // Hide EN content, show ID content
+      mainSections.forEach(el => {
+        if (el.id !== 'id-version') el.style.display = 'none';
+      });
+      idEl.style.display = 'block';
+      document.documentElement.lang = 'id';
+      document.title = 'Rizal — Freelance Digital Marketer Indonesia';
+    } else {
+      mainSections.forEach(el => {
+        if (el.id !== 'id-version') el.style.display = '';
+      });
+      idEl.style.display = 'none';
+      document.documentElement.lang = 'en';
+      document.title = 'Rizal — Freelance Digital Marketer';
+    }
+  }
+
+  // Run on load
+  applyLang(getLang());
+
+  // Handle switcher clicks — simulate routing
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const isId = btn.getAttribute('href').includes('/id');
+      applyLang(isId ? 'id' : 'en');
+      window.scrollTo(0, 0);
+      // Update all switcher states
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll(isId ? 'a[href="/id/"]' : 'a[href="/"]').forEach(b => {
+        if (b.classList.contains('lang-btn')) b.classList.add('active');
+      });
+    });
+  });
+</script>
+
+
+
+</body></html>

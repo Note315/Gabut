@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Digital Marketing Services — Rizal</title>
+  <meta name="description" content="Practical digital marketing services including SEO, content marketing, paid advertising, website management, and analytics. Flexible support for your business.">
+  <link rel="canonical" href="https://rizal.com/services">
+  <link rel="alternate" hreflang="en" href="https://rizal.com/services">
+  <link rel="alternate" hreflang="id" href="https://rizal.com/id/services">
+  <link rel="alternate" hreflang="x-default" href="https://rizal.com/services">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:        #010101;
+      --surface:   #121212;
+      --surface2:  #1a1a1a;
+      --text:      #FFFFFF;
+      --muted:     #A7A7A7;
+      --cyan:      #25F4EE;
+      --pink:      #FE2C55;
+      --border:    rgba(255,255,255,0.08);
+      --font-sans: 'Space Grotesk', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); font-family: var(--font-sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+
+    /* ─── UTILS ──────────────────────────────── */
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 11px; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 20px; }
+    .eyebrow::before { content: ''; display: block; width: 20px; height: 1px; background: var(--cyan); }
+    .btn-pink { display: inline-flex; align-items: center; gap: 8px; background: var(--pink); color: #1E1E1E; padding: 14px 28px; font-family: var(--font-sans); font-size: 15px; font-weight: 700; text-decoration: none; transition: opacity .2s; }
+    .btn-pink:hover { opacity: .85; }
+    .btn-outline { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); color: var(--muted); padding: 13px 28px; font-size: 15px; font-weight: 500; text-decoration: none; transition: border-color .2s, color .2s; }
+    .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+    section { padding: 80px 0; border-top: 1px solid var(--border); }
+
+    /* ─── NAVBAR ─────────────────────────────── */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 18px 48px; border-bottom: 1px solid var(--border); background: rgba(1,1,1,0.88); backdrop-filter: blur(16px); }
+    .nav-logo { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--text); text-decoration: none; }
+    .nav-logo span { color: var(--cyan); }
+    .nav-right { display: flex; align-items: center; gap: 32px; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .nav-links a.active { color: var(--cyan); }
+    .lang-switcher { display: flex; align-items: center; border: 1px solid var(--border); overflow: hidden; flex-shrink: 0; }
+    .lang-btn { background: none; border: none; padding: 6px 12px; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 1px; color: var(--muted); cursor: pointer; transition: background .15s, color .15s; text-decoration: none; }
+    .lang-btn:hover { color: var(--text); }
+    .lang-btn.active { background: var(--cyan); color: #000; }
+    .lang-divider { width: 1px; height: 20px; background: var(--border); }
+    .nav-cta { background: var(--pink); color: #1E1E1E; padding: 10px 22px; font-size: 14px; font-weight: 700; text-decoration: none; transition: opacity .2s; white-space: nowrap; }
+    .nav-cta:hover { opacity: .85; }
+
+    /* ─── PAGE HERO ──────────────────────────── */
+    .page-hero { padding: 140px 48px 80px; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; border-bottom: 1px solid var(--border); }
+    .page-hero h1 { font-size: clamp(40px, 5vw, 64px); font-weight: 700; letter-spacing: -2px; line-height: 1.05; margin-bottom: 20px; }
+    .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+    .page-hero-desc { font-size: 16px; color: var(--muted); line-height: 1.75; margin-bottom: 32px; max-width: 480px; }
+    .page-hero-desc strong { color: var(--text); font-weight: 500; }
+    .page-hero-right { display: flex; flex-direction: column; gap: 2px; }
+
+    /* service quick-nav pills */
+    .service-nav { display: flex; flex-direction: column; gap: 2px; }
+    .service-nav-item { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: var(--muted); font-size: 13.5px; font-weight: 500; transition: border-color .2s, color .2s; }
+    .service-nav-item:hover { border-color: rgba(37,244,238,0.3); color: var(--text); }
+    .service-nav-item span:last-child { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); }
+
+    /* ─── SERVICE SECTION ────────────────────── */
+    .svc-section { scroll-margin-top: 80px; }
+    .svc-layout { display: grid; grid-template-columns: 280px 1fr; gap: 64px; align-items: start; }
+    .svc-meta { position: sticky; top: 100px; }
+    .svc-num { font-family: var(--font-mono); font-size: 11px; color: var(--muted); letter-spacing: 1.5px; margin-bottom: 12px; }
+    .svc-title { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 16px; line-height: 1.1; }
+    .svc-desc { font-size: 14px; color: var(--muted); line-height: 1.75; }
+    .svc-note { margin-top: 16px; font-size: 12.5px; color: var(--muted); border-left: 2px solid var(--border); padding-left: 12px; line-height: 1.6; font-style: italic; }
+
+    .svc-items { display: flex; flex-direction: column; gap: 2px; }
+    .svc-item { background: var(--surface); border: 1px solid var(--border); padding: 20px 24px; display: flex; align-items: center; gap: 16px; transition: border-color .2s; }
+    .svc-item:hover { border-color: rgba(37,244,238,0.2); }
+    .svc-item-icon { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--font-mono); font-size: 11px; color: var(--cyan); }
+    .svc-item-text { font-size: 14px; color: var(--muted); line-height: 1.4; }
+    .svc-item-text strong { display: block; color: var(--text); font-weight: 500; font-size: 14.5px; margin-bottom: 2px; }
+
+    /* accent colors per service */
+    .accent-cyan .svc-title { color: var(--cyan); }
+    .accent-pink .svc-title { color: var(--pink); }
+
+    /* ─── FLEXIBLE SUPPORT ───────────────────── */
+    #flexible { background: var(--surface); }
+    #flexible .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    #flexible h2 { font-size: clamp(28px,3vw,40px); font-weight: 700; letter-spacing: -1px; margin-bottom: 16px; }
+    #flexible p { color: var(--muted); font-size: 15px; line-height: 1.8; margin-bottom: 12px; }
+
+    /* process steps */
+    .process-steps { display: flex; flex-direction: column; gap: 2px; }
+    .process-step { background: var(--bg); border: 1px solid var(--border); padding: 20px 24px; display: flex; gap: 20px; align-items: flex-start; transition: border-color .2s; }
+    .process-step:hover { border-color: rgba(37,244,238,0.2); }
+    .process-num { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); flex-shrink: 0; margin-top: 2px; width: 32px; }
+    .process-step h3 { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+    .process-step p { font-size: 13.5px; color: var(--muted); line-height: 1.6; margin: 0; }
+
+    /* ─── FAQ ────────────────────────────────── */
+    .faq-list { display: flex; flex-direction: column; gap: 2px; margin-top: 48px; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); padding: 24px 28px; }
+    .faq-item h3 { font-size: 14.5px; font-weight: 700; margin-bottom: 10px; color: var(--text); }
+    .faq-item p { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+
+    /* ─── CTA ────────────────────────────────── */
+    #cta { text-align: center; padding: 96px 48px; }
+    #cta h2 { font-size: clamp(32px,4vw,52px); font-weight: 700; letter-spacing: -1.5px; margin-bottom: 16px; }
+    #cta p { color: var(--muted); font-size: 16px; max-width: 440px; margin: 0 auto 36px; line-height: 1.7; }
+    .cta-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+
+    /* ─── PACKAGES & PRICING ─────────────────── */
+    .section-head { margin-bottom: 40px; max-width: 640px; }
+    .section-head h2 { font-size: clamp(28px,3vw,40px); font-weight: 700; letter-spacing: -1px; line-height: 1.1; margin-bottom: 12px; }
+    .section-head p { color: var(--muted); font-size: 15px; line-height: 1.7; }
+    .pkg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+    .pkg-card { background: var(--surface); border: 1px solid var(--border); padding: 32px 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .pkg-card.featured { border-top: 3px solid var(--cyan); }
+    .pkg-card.plus { border-top: 3px solid var(--pink); }
+    .pkg-num { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+    .pkg-card.plus .pkg-num { color: var(--pink); }
+    .pkg-card h3 { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
+    .pkg-price { font-family: var(--font-mono); font-size: 18px; font-weight: 700; color: var(--cyan); margin-bottom: 12px; }
+    .pkg-card.plus .pkg-price { color: var(--pink); }
+    .pkg-desc { font-size: 13.5px; color: var(--muted); line-height: 1.65; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .pkg-label { font-family: var(--font-mono); font-size: 11px; color: var(--text); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+    .pkg-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .pkg-list li { font-size: 13.5px; color: var(--muted); display: flex; gap: 10px; line-height: 1.5; }
+    .pkg-list li::before { content: '—'; color: var(--cyan); flex-shrink: 0; font-family: var(--font-mono); }
+    .pkg-card.plus .pkg-list li::before { color: var(--pink); }
+    .pkg-note { margin-top: 24px; font-size: 12.5px; color: var(--muted); border-left: 2px solid var(--border); padding-left: 14px; line-height: 1.6; max-width: 760px; }
+
+    /* ─── ONE-TIME TABLE ─────────────────────── */
+    .price-table { width: 100%; border-collapse: collapse; border: 1px solid var(--border); background: var(--surface); }
+    .price-table th, .price-table td { text-align: left; padding: 18px 24px; border-bottom: 1px solid var(--border); }
+    .price-table th { font-family: var(--font-mono); font-size: 11px; color: var(--cyan); letter-spacing: 1.5px; text-transform: uppercase; background: var(--surface2); }
+    .price-table td { font-size: 14.5px; color: var(--text); font-weight: 500; }
+    .price-table td:last-child, .price-table th:last-child { text-align: right; font-family: var(--font-mono); }
+    .price-table td:last-child { color: var(--cyan); font-size: 14px; font-weight: 700; }
+    .price-table tr:last-child td { border-bottom: none; }
+    .price-table tr:hover td { background: var(--surface2); }
+
+    /* ─── ADD-ONS & STEPS ────────────────────── */
+    .addons-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
+    .addon-card { background: var(--surface); border: 1px solid var(--border); padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; transition: border-color .2s; }
+    .addon-card:hover { border-color: rgba(37,244,238,0.25); }
+    .addon-name { font-size: 14.5px; font-weight: 500; color: var(--text); }
+    .addon-price { font-family: var(--font-mono); font-size: 13px; font-weight: 700; color: var(--cyan); white-space: nowrap; }
+    .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+    .step-card { background: var(--surface); border: 1px solid var(--border); padding: 28px 24px; }
+    .step-dot { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 12px; color: var(--cyan); margin-bottom: 18px; }
+    .step-card h3 { font-size: 14px; font-weight: 700; letter-spacing: -0.2px; margin-bottom: 8px; }
+    .step-card p { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ─── FOOTER ─────────────────────────────── */
+    footer { border-top: 1px solid var(--border); padding: 32px 48px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+    footer p { font-size: 13px; color: var(--muted); }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { color: var(--muted); text-decoration: none; font-size: 13px; }
+    .footer-links a:hover { color: var(--cyan); }
+
+    /* ─── RESPONSIVE ─────────────────────────── */
+    @media (max-width: 900px) {
+      .wrap { padding: 0 24px; }
+      nav { padding: 16px 24px; }
+      .nav-links, .nav-cta { display: none; }
+      .page-hero { grid-template-columns: 1fr; padding: 110px 24px 60px; gap: 40px; }
+      .page-hero-right { display: none; }
+      .page-hero h1 { font-size: 38px; }
+      .pkg-grid { grid-template-columns: 1fr; }
+      .addons-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr 1fr; }
+      .svc-layout { grid-template-columns: 1fr; gap: 32px; }
+      .svc-meta { position: static; }
+      #flexible .wrap { grid-template-columns: 1fr; gap: 48px; }
+      #cta { padding: 64px 24px; }
+      footer { padding: 24px; }
+    }
+    @media (max-width: 600px) {
+      .steps-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) { .glitch { text-shadow: none; } }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="/" class="nav-logo">rizal<span>.</span></a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/services" class="active">Services</a></li>
+      <li><a href="/portfolio">Portfolio</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="lang-switcher">
+      <a href="/services" class="lang-btn active" title="English">EN</a>
+      <div class="lang-divider"></div>
+      <a href="/id/services" class="lang-btn" title="Bahasa Indonesia">ID</a>
+    </div>
+    <a href="/contact" class="nav-cta">Let's Work Together</a>
+  </div>
+</nav>
+
+<!-- ─── PAGE HERO ─────────────────────────────── -->
+<div class="page-hero">
+  <div>
+    <p class="eyebrow">Digital Marketing Services</p>
+    <h1>Practical Digital Marketing to Help Your<br><span class="glitch">Business Grow</span></h1>
+    <p class="page-hero-desc">Build a stronger online presence with digital marketing support tailored to your business goals. From SEO and website management to content marketing and social media, choose the services that fit your needs and budget.</p>
+    <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <a href="/contact" class="btn-pink">Get in Touch</a>
+      <a href="#packages" class="btn-outline">View Packages</a>
+    </div>
+  </div>
+  <div class="page-hero-right">
+    <div class="service-nav">
+      <a href="#packages" class="service-nav-item"><span>Monthly Digital Marketing Packages</span><span>01 →</span></a>
+      <a href="#onetime" class="service-nav-item"><span>One-Time Digital Marketing Projects</span><span>02 →</span></a>
+      <a href="#additional" class="service-nav-item"><span>Additional Services</span><span>03 →</span></a>
+      <a href="#custom" class="service-nav-item"><span>Custom Digital Marketing Solutions</span><span>04 →</span></a>
+      <a href="#process" class="service-nav-item"><span>How It Works</span><span>05 →</span></a>
+      <a href="#faq" class="service-nav-item"><span>Frequently Asked Questions</span><span>06 →</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- ─── 01 MONTHLY PACKAGES ───────────────────── -->
+<section id="packages" class="svc-section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">01 / Packages</p>
+      <h2>Monthly Digital Marketing Packages</h2>
+      <p>Choose a package based on your current business needs. All packages are billed monthly, with no minimum contract period.</p>
+    </div>
+
+    <div class="pkg-grid">
+      <!-- 1. Digital Foundation -->
+      <article class="pkg-card">
+        <div>
+          <p class="pkg-num">01 / Package</p>
+          <h3>1. Digital Foundation</h3>
+          <p class="pkg-price">Starting from Rp1,500,000 / month</p>
+          <p class="pkg-desc">For small businesses looking to establish a stronger online foundation.</p>
+          <p class="pkg-label">What's included:</p>
+          <ul class="pkg-list">
+            <li>Basic website SEO audit</li>
+            <li>Keyword research for up to 10 keywords</li>
+            <li>On-page optimization for up to 5 website pages</li>
+            <li>1 SEO article per month</li>
+            <li>Basic WordPress maintenance</li>
+            <li>Google Analytics and Search Console monitoring</li>
+            <li>Monthly performance report</li>
+          </ul>
+        </div>
+        <a href="/contact" class="btn-outline" style="justify-content:center">Choose Foundation</a>
+      </article>
+
+      <!-- 2. Digital Growth -->
+      <article class="pkg-card featured">
+        <div>
+          <p class="pkg-num">02 / Package</p>
+          <h3>2. Digital Growth</h3>
+          <p class="pkg-price">Starting from Rp3,000,000 / month</p>
+          <p class="pkg-desc">For businesses looking to improve organic visibility and attract more relevant website traffic.</p>
+          <p class="pkg-label">What's included:</p>
+          <ul class="pkg-list">
+            <li>SEO strategy and keyword research</li>
+            <li>On-page optimization for up to 10 website pages</li>
+            <li>2 SEO articles per month</li>
+            <li>Basic technical SEO monitoring</li>
+            <li>WordPress website management</li>
+            <li>Google Business Profile optimization</li>
+            <li>Basic GEO and AEO content optimization</li>
+            <li>Monthly analytics and performance report</li>
+          </ul>
+        </div>
+        <a href="/contact" class="btn-pink" style="justify-content:center">Choose Growth</a>
+      </article>
+
+      <!-- 3. Digital Growth Plus -->
+      <article class="pkg-card plus">
+        <div>
+          <p class="pkg-num">03 / Package</p>
+          <h3>3. Digital Growth Plus</h3>
+          <p class="pkg-price">Starting from Rp5,500,000 / month</p>
+          <p class="pkg-desc">For businesses that need support across multiple digital marketing channels.</p>
+          <p class="pkg-label">What's included:</p>
+          <ul class="pkg-list">
+            <li>SEO and Local SEO management</li>
+            <li>3 SEO articles per month</li>
+            <li>WordPress website management</li>
+            <li>Content strategy and planning</li>
+            <li>8 social media content pieces per month</li>
+            <li>Basic GEO and AEO optimization</li>
+            <li>Website and marketing analytics monitoring</li>
+            <li>Monthly performance report</li>
+            <li>1 monthly strategy meeting</li>
+          </ul>
+        </div>
+        <a href="/contact" class="btn-outline" style="justify-content:center">Choose Growth Plus</a>
+      </article>
+    </div>
+
+    <p class="pkg-note">Social media deliverables cover content planning and agreed content formats. Complex video production, advertising budgets, influencer fees, and extensive graphic design are not included unless agreed separately.</p>
+  </div>
+</section>
+
+<!-- ─── 02 ONE-TIME PROJECTS ──────────────────── -->
+<section id="onetime" class="svc-section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">02 / One-Time Projects</p>
+      <h2>One-Time Digital Marketing Projects</h2>
+      <p>Need help with a specific task rather than ongoing support? You can also choose individual services.</p>
+    </div>
+
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Starting price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>SEO Audit</td><td>Rp750,000</td></tr>
+        <tr><td>Keyword Research</td><td>Rp500,000</td></tr>
+        <tr><td>On-Page SEO Setup</td><td>Rp1,000,000</td></tr>
+        <tr><td>Local SEO Setup</td><td>Rp750,000</td></tr>
+        <tr><td>GEO &amp; AEO Audit</td><td>Rp750,000</td></tr>
+        <tr><td>WordPress Website Setup</td><td>Rp3,000,000</td></tr>
+        <tr><td>Website SEO Optimization</td><td>Rp1,500,000</td></tr>
+        <tr><td>Google or Meta Ads Campaign Setup</td><td>Rp1,000,000</td></tr>
+      </tbody>
+    </table>
+
+    <p class="pkg-note">Final pricing depends on project scope, website complexity, number of pages, and required deliverables.</p>
+  </div>
+</section>
+
+<!-- ─── 03 ADDITIONAL SERVICES ────────────────── -->
+<section id="additional" class="svc-section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">03 / Add-Ons</p>
+      <h2>Additional Services</h2>
+      <p>You can expand your package with additional support whenever needed.</p>
+    </div>
+
+    <div class="addons-grid">
+      <div class="addon-card"><span class="addon-name">Additional SEO article</span><span class="addon-price">from Rp250,000</span></div>
+      <div class="addon-card"><span class="addon-name">Additional social media content</span><span class="addon-price">from Rp75,000</span></div>
+      <div class="addon-card"><span class="addon-name">Landing page development</span><span class="addon-price">from Rp750,000</span></div>
+      <div class="addon-card"><span class="addon-name">Google Business Profile management</span><span class="addon-price">from Rp500,000/month</span></div>
+      <div class="addon-card"><span class="addon-name">Google or Meta Ads management</span><span class="addon-price">from Rp750,000/month</span></div>
+      <div class="addon-card"><span class="addon-name">Looker Studio dashboard setup</span><span class="addon-price">from Rp500,000</span></div>
+    </div>
+
+    <p class="pkg-note">Advertising budget is paid separately by the client directly to the advertising platform.</p>
+  </div>
+</section>
+
+<!-- ─── 04 CUSTOM SOLUTIONS ───────────────────── -->
+<section id="custom" class="svc-section" style="background:var(--surface)">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
+    <div>
+      <p class="eyebrow">04 / Custom</p>
+      <h2 style="font-size:clamp(28px,3vw,40px);font-weight:700;letter-spacing:-1px;line-height:1.1">Custom Digital Marketing Solutions</h2>
+    </div>
+    <div>
+      <p style="color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:24px">Every business has different goals and challenges. If the packages above don't match your requirements, I can create a custom solution based on your priorities, workload, and budget.</p>
+      <a href="/contact" class="btn-pink">Request Custom Package</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 05 HOW IT WORKS ───────────────────────── -->
+<section id="process" class="svc-section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">05 / Process</p>
+      <h2>How It Works</h2>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-dot">01</div>
+        <h3>1. Tell Me About Your Business</h3>
+        <p>Share your business goals, challenges, and what you want to achieve.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-dot">02</div>
+        <h3>2. Choose the Right Approach</h3>
+        <p>I'll review your needs and recommend the most suitable services or package.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-dot">03</div>
+        <h3>3. Start the Project</h3>
+        <p>We'll agree on the scope, deliverables, timeline, and pricing before work begins.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-dot">04</div>
+        <h3>4. Review and Improve</h3>
+        <p>Track progress through regular updates and performance reports.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── 06 FAQ ────────────────────────────────── -->
+<section id="faq" class="svc-section">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2 style="font-size:clamp(28px,3vw,40px);font-weight:700;letter-spacing:-1px">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Do I need to sign a long-term contract?</h3><p>No. Monthly packages are billed one month at a time, with no minimum contract period.</p></div>
+      <div class="faq-item"><h3>Can I request a custom package?</h3><p>Yes. You can combine services or request a custom scope based on your business needs.</p></div>
+      <div class="faq-item"><h3>Are advertising costs included?</h3><p>No. Google Ads and Meta Ads budgets are paid separately by the client. Management fees are quoted separately unless included in a custom agreement.</p></div>
+      <div class="faq-item"><h3>Are the listed prices final?</h3><p>The listed prices are starting rates. Final pricing depends on the scope, complexity, and deliverables required.</p></div>
+      <div class="faq-item"><h3>Do you work with international clients?</h3><p>Yes. I work with businesses in Indonesia and internationally. Pricing is based on the same rate card, with quotations available in your preferred currency.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ───────────────────────────────────── -->
+<section id="cta" style="background:var(--surface)">
+  <p class="eyebrow" style="justify-content:center">Ready?</p>
+  <h2>Let's Find the Right<br><span class="glitch">Package for Your Business</span></h2>
+  <p>Not sure which service fits your goals? Let's discuss your project and find a practical solution for your business.</p>
+  <div class="cta-actions">
+    <a href="/contact" class="btn-pink">Get in Touch</a>
+    <a href="/" class="btn-outline">Back to Home</a>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────────── -->
+<footer>
+  <a href="/" class="nav-logo" style="font-size:16px">rizal<span style="color:var(--cyan)">.</span></a>
+  <p style="font-size:13px;color:var(--muted)">© 2026 Rizal · Freelance Digital Marketer · Indonesia</p>
+  <div class="footer-links">
+    <a href="/privacy-policy.html">Privacy Policy</a>
+  </div>
+</footer>
+
+</body>
+</html>

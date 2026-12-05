@@ -1,0 +1,111 @@
+---
+---
+
+<section id="why">
+  <div class="wrap">
+    <div class="why-left">
+      <p class="eyebrow">Why Work With a Freelancer?</p>
+      <h2>Digital Marketing Support That Fits Your Business</h2>
+      <p>You don't always need a full agency. Sometimes one dedicated person is enough.</p>
+    </div>
+
+    <div class="why-grid">
+      <article class="why-card"><span class="why-tag">01 — Cost</span><h3>Cost-Effective Solutions</h3><p>Project-based work or ongoing support based on your budget. You pay for the agreed scope without the additional costs of a full agency.</p></article>
+      <article class="why-card"><span class="why-tag">02 — Communication</span><h3>Direct Communication</h3><p>Work directly with the person handling your project. Discuss ideas, share feedback, and make decisions without unnecessary layers.</p></article>
+      <article class="why-card"><span class="why-tag">03 — Flexibility</span><h3>Flexible Working Arrangements</h3><p>One-time project, a specific campaign, or ongoing support — the working arrangement adapts to your needs.</p></article>
+      <article class="why-card"><span class="why-tag">04 — Attention</span><h3>Personal Attention</h3><p>Your project gets direct attention. I take time to understand your business, audience, and expectations.</p></article>
+      <article class="why-card"><span class="why-tag">05 — Efficiency</span><h3>AI-Powered Efficiency</h3><p>I use AI tools to support research and content development. AI supports the process, but human judgment remains essential.</p></article>
+      <article class="why-card"><span class="why-tag">06 — Network</span><h3>A Trusted Network</h3><p>I have a network of trusted professionals I can turn to when projects require additional skills, while keeping communication direct.</p></article>
+      <article class="why-footer"><h3>A Smarter and More Flexible Way to Get Your Marketing Done</h3><p>Get direct access to digital marketing support, practical skills, and AI-assisted workflows without needing to hire a full agency team.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: 96px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .wrap {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .why-left h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+
+  .why-left p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-top: 16px;
+    line-height: 1.7;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+  }
+
+  .why-card {
+    background: var(--surface);
+    padding: 28px 24px;
+    border-left: 2px solid transparent;
+    transition: border-color .2s, background .2s;
+  }
+
+  .why-card:hover {
+    border-left-color: var(--cyan);
+    background: var(--surface2);
+  }
+
+  .why-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--cyan);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+
+  .why-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .why-card p,
+  .why-footer p {
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .why-footer {
+    background: var(--surface);
+    padding: 28px 24px;
+    grid-column: span 2;
+    border-left: 2px solid var(--pink);
+  }
+
+  .why-footer h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .why-footer p { font-size: 14px; line-height: 1.7; }
+
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .why-grid { grid-template-columns: 1fr; }
+    .why-footer { grid-column: 1; }
+  }
+</style>

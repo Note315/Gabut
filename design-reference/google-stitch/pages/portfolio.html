@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio — Rizal</title>
+  <meta name="description" content="Selected digital marketing projects by Rizal: SEO &amp; content marketing, website management &amp; optimization, local SEO, and social media marketing.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#010101',
+        'on-background': '#FFFFFF',
+        'surface': '#121212',
+        'on-surface': '#FFFFFF',
+        'surface-elevated': '#1A1A1A',
+        'on-surface-muted': '#A7A7A7',
+        'cyan': '#25F4EE',
+        'on-cyan': '#000000',
+        'cyan-tint': '#003735',
+        'pink': '#FE2C55',
+        'on-pink': '#1E1E1E',
+        'pink-tint': '#680019',
+        'border': '#1F1F1F',
+        'border-strong': '#313030',
+        'error': '#FF5449',
+        'on-error': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'grid-gap': '2px',
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin-mobile': '24px',
+        'page-margin': '48px',
+        'section-sm': '80px',
+        'section-lg': '96px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['42px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-stat': ['34px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-stat-mobile': ['28px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-eyebrow': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'mono-label': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'border-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'border-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'border-hover': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .glitch {
+      text-shadow: -2px -2px 0 #25F4EE, 2px 2px 0 #FE2C55;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glitch { text-shadow: none; }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body text-body-lg antialiased overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-page-margin py-4 border-b border-border bg-background/90 backdrop-blur-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <div class="flex items-center gap-gutter-xl">
+      <ul class="hidden md:flex items-center gap-gutter-lg list-none">
+        <li><a href="/" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Home" data-id="Beranda">Home</a></li>
+        <li><a href="/about" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="About" data-id="Tentang">About</a></li>
+        <li><a href="/services" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Services" data-id="Layanan">Services</a></li>
+        <li><a href="/portfolio" aria-current="page" class="font-body text-body-md font-medium text-cyan no-underline" data-en="Portfolio" data-id="Portofolio">Portfolio</a></li>
+        <li><a href="/blog" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Blog" data-id="Blog">Blog</a></li>
+        <li><a href="/contact" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Contact" data-id="Kontak">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center border border-border shrink-0" role="group" aria-label="Language switcher">
+        <button type="button" data-lang-btn="en" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-cyan text-on-cyan cursor-pointer transition-colors duration-state-change ease-state-change">EN</button>
+        <div class="w-px h-5 bg-border" aria-hidden="true"></div>
+        <button type="button" data-lang-btn="id" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-transparent text-on-surface-muted cursor-pointer transition-colors duration-state-change ease-state-change hover:text-on-background">ID</button>
+      </div>
+
+      <a href="/contact" data-component-id="nav-cta" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center bg-pink text-on-pink px-5 py-2.5 rounded-none font-label text-body-md font-bold no-underline whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Let&#39;s Work Together" data-id="Ayo Kerja Sama">Let&#39;s Work Together</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="pt-36 pb-20 px-page-margin max-w-[1200px] mx-auto border-b border-border">
+    <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+      <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+      <span data-en="My Portfolio" data-id="Portofolio Saya">My Portfolio</span>
+    </p>
+    <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-background mb-6 max-w-4xl">
+      <span data-en="A Closer Look at the" data-id="Melihat Lebih Dekat">A Closer Look at the</span><br>
+      <span class="glitch" data-en="Businesses I&#39;ve Worked With" data-id="Bisnis yang Pernah Saya Bantu">Businesses I&#39;ve Worked With</span>
+    </h1>
+    <p class="font-body text-body-lg text-on-surface-muted max-w-2xl mb-8" data-en="Every business has different goals, challenges, and marketing needs. Here&#39;s a selection of clients and projects I&#39;ve been involved in, showcasing the work I&#39;ve done across SEO, website management, content marketing, and other digital marketing activities." data-id="Setiap bisnis memiliki tujuan, tantangan, dan kebutuhan pemasaran yang berbeda. Berikut adalah pilihan klien dan proyek yang pernah saya tangani, menampilkan pekerjaan di bidang SEO, pengelolaan website, content marketing, dan aktivitas digital marketing lainnya.">
+      Every business has different goals, challenges, and marketing needs. Here&#39;s a selection of clients and projects I&#39;ve been involved in, showcasing the work I&#39;ve done across SEO, website management, content marketing, and other digital marketing activities.
+    </p>
+    <a href="#clients" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pink text-on-pink px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Explore Clients &amp; Projects" data-id="Lihat Klien &amp; Proyek">Explore Clients &amp; Projects</a>
+  </header>
+
+  <main>
+    <!-- SELECTED CLIENTS & PROJECTS -->
+    <section id="clients" class="py-20 max-w-[1200px] mx-auto px-page-margin scroll-mt-20">
+      <div class="mb-12 max-w-2xl">
+        <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-4">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Selected Clients &amp; Projects" data-id="Klien &amp; Proyek Pilihan">Selected Clients &amp; Projects</span>
+        </p>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background mb-3" data-en="Selected Clients &amp; Projects" data-id="Klien &amp; Proyek Pilihan">Selected Clients &amp; Projects</h2>
+        <p class="font-body text-body-lg text-on-surface-muted" data-en="Explore the businesses I&#39;ve supported and the work behind each project." data-id="Jelajahi bisnis yang pernah saya dukung dan pekerjaan di balik setiap proyeknya.">
+          Explore the businesses I&#39;ve supported and the work behind each project.
+        </p>
+      </div>
+
+      <!-- CLIENT CARDS GRID (2x2) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-grid-gap">
+
+        <!-- CLIENT CARD 01 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border border-t-2 border-t-cyan p-8 flex flex-col justify-between gap-gutter-lg transition-colors duration-border-hover ease-border-hover hover:bg-surface-elevated">
+          <div>
+            <div class="flex items-center justify-between gap-gutter-sm mb-4">
+              <span class="font-mono text-mono-label text-cyan uppercase">01 / CLIENT</span>
+              <span class="font-mono text-mono-label text-on-surface-muted" data-en="Location: [Country / City]" data-id="Lokasi: [Negara / Kota]">Location: [Country / City]</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-surface mb-2">[Client Name]</h3>
+            <p class="font-mono text-mono-label text-on-surface-muted uppercase mb-4" data-en="Industry: [Business Industry]" data-id="Industri: [Industri Bisnis]">Industry: [Business Industry]</p>
+            <p class="font-body text-body-md text-on-surface-muted mb-6" data-en="A brief introduction to the business and the digital marketing work I&#39;ve handled." data-id="Pengantar singkat mengenai bisnis dan pekerjaan digital marketing yang saya tangani.">
+              A brief introduction to the business and the digital marketing work I&#39;ve handled.
+            </p>
+            <p class="font-mono text-mono-label text-cyan" data-en="Services: SEO · Website Management · Content Marketing" data-id="Layanan: SEO · Pengelolaan Website · Content Marketing">
+              Services: SEO · Website Management · Content Marketing
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-border">
+            <a href="/contact" class="inline-flex items-center justify-center border border-border text-on-surface-muted px-6 py-2.5 rounded-none font-label text-body-md font-bold no-underline transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-cyan" data-en="View Project" data-id="Lihat Proyek">View Project</a>
+          </footer>
+        </article>
+
+        <!-- CLIENT CARD 02 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border border-t-2 border-t-pink p-8 flex flex-col justify-between gap-gutter-lg transition-colors duration-border-hover ease-border-hover hover:bg-surface-elevated">
+          <div>
+            <div class="flex items-center justify-between gap-gutter-sm mb-4">
+              <span class="font-mono text-mono-label text-pink uppercase">02 / CLIENT</span>
+              <span class="font-mono text-mono-label text-on-surface-muted" data-en="Location: [Country / City]" data-id="Lokasi: [Negara / Kota]">Location: [Country / City]</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-surface mb-2">[Client Name]</h3>
+            <p class="font-mono text-mono-label text-on-surface-muted uppercase mb-4" data-en="Industry: [Business Industry]" data-id="Industri: [Industri Bisnis]">Industry: [Business Industry]</p>
+            <p class="font-body text-body-md text-on-surface-muted mb-6" data-en="A brief introduction to the business and the digital marketing work I&#39;ve handled." data-id="Pengantar singkat mengenai bisnis dan pekerjaan digital marketing yang saya tangani.">
+              A brief introduction to the business and the digital marketing work I&#39;ve handled.
+            </p>
+            <p class="font-mono text-mono-label text-pink" data-en="Services: SEO · Website Management · Content Marketing" data-id="Layanan: SEO · Pengelolaan Website · Content Marketing">
+              Services: SEO · Website Management · Content Marketing
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-border">
+            <a href="/contact" class="inline-flex items-center justify-center border border-border text-on-surface-muted px-6 py-2.5 rounded-none font-label text-body-md font-bold no-underline transition-colors duration-border-hover ease-border-hover hover:border-pink hover:text-pink" data-en="View Project" data-id="Lihat Proyek">View Project</a>
+          </footer>
+        </article>
+
+        <!-- CLIENT CARD 03 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border border-t-2 border-t-pink p-8 flex flex-col justify-between gap-gutter-lg transition-colors duration-border-hover ease-border-hover hover:bg-surface-elevated">
+          <div>
+            <div class="flex items-center justify-between gap-gutter-sm mb-4">
+              <span class="font-mono text-mono-label text-pink uppercase">03 / CLIENT</span>
+              <span class="font-mono text-mono-label text-on-surface-muted" data-en="Location: [Country / City]" data-id="Lokasi: [Negara / Kota]">Location: [Country / City]</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-surface mb-2">[Client Name]</h3>
+            <p class="font-mono text-mono-label text-on-surface-muted uppercase mb-4" data-en="Industry: [Business Industry]" data-id="Industri: [Industri Bisnis]">Industry: [Business Industry]</p>
+            <p class="font-body text-body-md text-on-surface-muted mb-6" data-en="A brief introduction to the business and the digital marketing work I&#39;ve handled." data-id="Pengantar singkat mengenai bisnis dan pekerjaan digital marketing yang saya tangani.">
+              A brief introduction to the business and the digital marketing work I&#39;ve handled.
+            </p>
+            <p class="font-mono text-mono-label text-pink" data-en="Services: SEO · Website Management · Content Marketing" data-id="Layanan: SEO · Pengelolaan Website · Content Marketing">
+              Services: SEO · Website Management · Content Marketing
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-border">
+            <a href="/contact" class="inline-flex items-center justify-center border border-border text-on-surface-muted px-6 py-2.5 rounded-none font-label text-body-md font-bold no-underline transition-colors duration-border-hover ease-border-hover hover:border-pink hover:text-pink" data-en="View Project" data-id="Lihat Proyek">View Project</a>
+          </footer>
+        </article>
+
+        <!-- CLIENT CARD 04 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-border border-t-2 border-t-cyan p-8 flex flex-col justify-between gap-gutter-lg transition-colors duration-border-hover ease-border-hover hover:bg-surface-elevated">
+          <div>
+            <div class="flex items-center justify-between gap-gutter-sm mb-4">
+              <span class="font-mono text-mono-label text-cyan uppercase">04 / CLIENT</span>
+              <span class="font-mono text-mono-label text-on-surface-muted" data-en="Location: [Country / City]" data-id="Lokasi: [Negara / Kota]">Location: [Country / City]</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-on-surface mb-2">[Client Name]</h3>
+            <p class="font-mono text-mono-label text-on-surface-muted uppercase mb-4" data-en="Industry: [Business Industry]" data-id="Industri: [Industri Bisnis]">Industry: [Business Industry]</p>
+            <p class="font-body text-body-md text-on-surface-muted mb-6" data-en="A brief introduction to the business and the digital marketing work I&#39;ve handled." data-id="Pengantar singkat mengenai bisnis dan pekerjaan digital marketing yang saya tangani.">
+              A brief introduction to the business and the digital marketing work I&#39;ve handled.
+            </p>
+            <p class="font-mono text-mono-label text-cyan" data-en="Services: SEO · Website Management · Content Marketing" data-id="Layanan: SEO · Pengelolaan Website · Content Marketing">
+              Services: SEO · Website Management · Content Marketing
+            </p>
+          </div>
+          <footer class="pt-4 border-t border-border">
+            <a href="/contact" class="inline-flex items-center justify-center border border-border text-on-surface-muted px-6 py-2.5 rounded-none font-label text-body-md font-bold no-underline transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-cyan" data-en="View Project" data-id="Lihat Proyek">View Project</a>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- BEHIND EVERY PROJECT -->
+    <section class="py-20 border-t border-border bg-background">
+      <div class="max-w-[1200px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-12 lg:gap-16 items-start">
+        <div>
+          <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-4">
+            <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+            <span data-en="Case Study Scope" data-id="Struktur Proyek">Case Study Scope</span>
+          </p>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background mb-4" data-en="Behind Every Project" data-id="Di Balik Setiap Proyek">Behind Every Project</h2>
+          <p class="font-body text-body-lg text-on-surface-muted mb-4" data-en="I believe good digital marketing starts with understanding the business. That&#39;s why each project focuses on its specific needs, the work involved, and the opportunities for improvement." data-id="Saya percaya digital marketing yang baik dimulai dari memahami bisnisnya. Karena itu, setiap proyek berfokus pada kebutuhan spesifiknya, pekerjaan yang dilakukan, dan peluang peningkatannya.">
+            I believe good digital marketing starts with understanding the business. That&#39;s why each project focuses on its specific needs, the work involved, and the opportunities for improvement.
+          </p>
+          <p class="font-body text-body-md text-on-surface-muted" data-en="Depending on the project, you can explore:" data-id="Bergantung pada proyeknya, Anda dapat melihat:">
+            Depending on the project, you can explore:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-grid-gap">
+          <div class="bg-surface border border-border p-6 flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full border border-border flex items-center justify-center shrink-0 font-mono text-mono-label text-cyan">01</span>
+            <p class="font-body text-body-md font-medium text-on-surface" data-en="Project overview and business background" data-id="Ringkasan proyek dan latar belakang bisnis">Project overview and business background</p>
+          </div>
+          <div class="bg-surface border border-border p-6 flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full border border-border flex items-center justify-center shrink-0 font-mono text-mono-label text-cyan">02</span>
+            <p class="font-body text-body-md font-medium text-on-surface" data-en="Goals and challenges" data-id="Tujuan dan tantangan">Goals and challenges</p>
+          </div>
+          <div class="bg-surface border border-border p-6 flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full border border-border flex items-center justify-center shrink-0 font-mono text-mono-label text-cyan">03</span>
+            <p class="font-body text-body-md font-medium text-on-surface" data-en="Marketing strategy and execution" data-id="Strategi pemasaran dan eksekusi">Marketing strategy and execution</p>
+          </div>
+          <div class="bg-surface border border-border p-6 flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full border border-border flex items-center justify-center shrink-0 font-mono text-mono-label text-cyan">04</span>
+            <p class="font-body text-body-md font-medium text-on-surface" data-en="My responsibilities and contributions" data-id="Tanggung jawab dan kontribusi saya">My responsibilities and contributions</p>
+          </div>
+          <div class="bg-surface border border-border p-6 flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full border border-border flex items-center justify-center shrink-0 font-mono text-mono-label text-cyan">05</span>
+            <p class="font-body text-body-md font-medium text-on-surface" data-en="Tools and platforms used" data-id="Alat dan platform yang digunakan">Tools and platforms used</p>
+          </div>
+          <div class="bg-surface border border-border p-6 flex items-start gap-gutter-md">
+            <span class="w-8 h-8 rounded-full border border-border flex items-center justify-center shrink-0 font-mono text-mono-label text-cyan">06</span>
+            <p class="font-body text-body-md font-medium text-on-surface" data-en="Project results and deliverables" data-id="Hasil proyek dan deliverable">Project results and deliverables</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="py-24 px-page-margin bg-surface border-t border-border text-center">
+      <div class="max-w-xl mx-auto">
+        <p class="inline-flex items-center justify-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Ready?" data-id="Siap?">Ready?</span>
+        </p>
+        <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">
+          <span data-en="Have a Project in" data-id="Punya Proyek yang">Have a Project in</span><br>
+          <span class="glitch" data-en="Mind?" data-id="Ingin Dikerjakan?">Mind?</span>
+        </h2>
+        <p class="font-body text-body-lg text-on-surface-muted mb-9" data-en="Every business has different needs. Let&#39;s discuss yours and find the right digital marketing support." data-id="Setiap bisnis memiliki kebutuhan yang berbeda. Mari diskusikan kebutuhan Anda dan temukan dukungan digital marketing yang paling tepat.">
+          Every business has different needs. Let&#39;s discuss yours and find the right digital marketing support.
+        </p>
+        <div class="flex items-center justify-center gap-gutter-md flex-wrap">
+          <a href="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pink text-on-pink px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Let&#39;s Work Together" data-id="Ayo Kerja Sama">Let&#39;s Work Together</a>
+          <a href="/services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent border border-border text-on-surface-muted px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-cyan" data-en="Explore Services" data-id="Lihat Layanan">Explore Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="w-full bg-background border-t border-border px-page-margin py-gutter-xl flex items-center justify-between flex-wrap gap-gutter-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <p class="font-body text-body-sm text-on-surface-muted">
+      © 2026 Rizal · Freelance Digital Marketer · Indonesia
+    </p>
+    <div class="flex items-center gap-gutter-lg">
+      <a href="/privacy-policy.html" class="font-body text-body-sm text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-cyan">
+        Privacy Policy
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('[data-lang-btn]');
+      const translatable = document.querySelectorAll('[data-en][data-id]');
+
+      function setLanguage(lang) {
+        document.documentElement.lang = lang;
+        document.title = lang === 'id' ? 'Portofolio — Rizal' : 'Portfolio — Rizal';
+        translatable.forEach(function (el) {
+          el.textContent = el.getAttribute(lang === 'id' ? 'data-id' : 'data-en');
+        });
+        buttons.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('bg-cyan', isActive);
+          btn.classList.toggle('text-on-cyan', isActive);
+          btn.classList.toggle('bg-transparent', !isActive);
+          btn.classList.toggle('text-on-surface-muted', !isActive);
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang-btn'));
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

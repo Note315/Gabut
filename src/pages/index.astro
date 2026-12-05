@@ -1,23 +1,33 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Navbar from '../components/Navbar.astro';
-import Hero from '../components/Hero.astro';
-import WhyChooseUs from "../components/WhyChooseUs.astro";
-import Services from "../components/Services.astro";
-import Pricing from "../components/Pricing.astro";
-import HowToOrder from "../components/HowToOrder.astro";
-import FinalCTA from "../components/FinalCTA.astro";
-import Footer from "../components/Footer.astro";
-const WA = "6285730186747"; // ganti dengan nomor WA kamu
+import HomepageNavbar from '../components/homepage/HomepageNavbar.astro';
+import HomepageHero from '../components/homepage/HomepageHero.astro';
+import Introduction from '../components/homepage/Introduction.astro';
+import MarketingData from '../components/homepage/MarketingData.astro';
+import HomepageServices from '../components/homepage/HomepageServices.astro';
+import HomepageWhy from '../components/homepage/HomepageWhy.astro';
+import Experience from '../components/homepage/Experience.astro';
+import HomepageProcess from '../components/homepage/HomepageProcess.astro';
+import AboutSummary from '../components/homepage/AboutSummary.astro';
+import FAQ from '../components/homepage/FAQ.astro';
+import HomepageCTA from '../components/homepage/HomepageCTA.astro';
+import SiteFooter from '../components/shared/SiteFooter.astro';
 ---
 
-<BaseLayout>
-  <Navbar waNumber={WA} />
-  <Hero waNumber={WA} />
-  <WhyChooseUs />
-  <Services />
-  <Pricing />
-  <HowToOrder />
-  <FinalCTA />
-    <Footer />
+<BaseLayout
+  title="Rizal — Freelance Digital Marketer"
+  description="I help businesses build their online presence, reach the right audience, and generate more opportunities through SEO, content marketing, paid advertising, and website management."
+>
+  <HomepageNavbar />
+  <HomepageHero />
+  <Introduction />
+  <MarketingData />
+  <HomepageServices />
+  <HomepageWhy />
+  <Experience />
+  <HomepageProcess />
+  <AboutSummary />
+  <FAQ />
+  <HomepageCTA />
+  <SiteFooter />
 </BaseLayout>

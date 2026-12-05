@@ -1,0 +1,146 @@
+---
+---
+
+<section class="portfolio-scope">
+  <div class="scope-layout">
+    <div>
+      <p class="eyebrow">
+        <span aria-hidden="true"></span>
+        <span data-en="Case Study Scope" data-id="Struktur Proyek">Case Study Scope</span>
+      </p>
+      <h2 data-en="Behind Every Project" data-id="Di Balik Setiap Proyek">Behind Every Project</h2>
+      <p class="scope-intro" data-en="I believe good digital marketing starts with understanding the business. That's why each project focuses on its specific needs, the work involved, and the opportunities for improvement." data-id="Saya percaya digital marketing yang baik dimulai dari memahami bisnisnya. Karena itu, setiap proyek berfokus pada kebutuhan spesifiknya, pekerjaan yang dilakukan, dan peluang peningkatannya.">
+        I believe good digital marketing starts with understanding the business. That's why each project focuses on its specific needs, the work involved, and the opportunities for improvement.
+      </p>
+      <p class="scope-caption" data-en="Depending on the project, you can explore:" data-id="Bergantung pada proyeknya, Anda dapat melihat:">
+        Depending on the project, you can explore:
+      </p>
+    </div>
+
+    <div class="scope-grid">
+      <div class="scope-card">
+        <span>01</span>
+        <p data-en="Project overview and business background" data-id="Ringkasan proyek dan latar belakang bisnis">Project overview and business background</p>
+      </div>
+      <div class="scope-card">
+        <span>02</span>
+        <p data-en="Goals and challenges" data-id="Tujuan dan tantangan">Goals and challenges</p>
+      </div>
+      <div class="scope-card">
+        <span>03</span>
+        <p data-en="Marketing strategy and execution" data-id="Strategi pemasaran dan eksekusi">Marketing strategy and execution</p>
+      </div>
+      <div class="scope-card">
+        <span>04</span>
+        <p data-en="My responsibilities and contributions" data-id="Tanggung jawab dan kontribusi saya">My responsibilities and contributions</p>
+      </div>
+      <div class="scope-card">
+        <span>05</span>
+        <p data-en="Tools and platforms used" data-id="Alat dan platform yang digunakan">Tools and platforms used</p>
+      </div>
+      <div class="scope-card">
+        <span>06</span>
+        <p data-en="Project results and deliverables" data-id="Hasil proyek dan deliverable">Project results and deliverables</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .portfolio-scope {
+    padding: 80px 48px;
+    border-top: 1px solid #1f1f1f;
+    background: #010101;
+  }
+
+  .scope-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: start;
+    gap: 64px;
+    max-width: 1104px;
+    margin-inline: auto;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .eyebrow > span:first-child { width: 20px; height: 1px; background: var(--cyan); }
+
+  h2 {
+    margin-bottom: 16px;
+    color: var(--text);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+    line-height: 32px;
+  }
+
+  .scope-intro { margin-bottom: 16px; color: var(--muted); font-size: 16px; line-height: 28px; }
+  .scope-caption { color: var(--muted); font-size: 14px; line-height: 24px; }
+
+  .scope-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .scope-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px;
+    border: 1px solid #1f1f1f;
+    background: #121212;
+  }
+
+  .scope-card > span {
+    display: flex;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #1f1f1f;
+    border-radius: 50%;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+  }
+
+  .scope-card p { color: var(--text); font-size: 14px; font-weight: 500; line-height: 24px; }
+
+  @media (min-width: 640px) {
+    .scope-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (min-width: 768px) {
+    h2 { font-size: 42px; line-height: 46px; letter-spacing: -1px; }
+  }
+
+  @media (max-width: 1023px) {
+    .scope-layout { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  }
+
+  @media (max-width: 900px) {
+    .portfolio-scope { padding-inline: 24px; }
+  }
+
+  @media (max-width: 480px) {
+    .scope-grid { grid-template-columns: minmax(0, 1fr); }
+    .scope-card { padding: 20px; }
+  }
+</style>

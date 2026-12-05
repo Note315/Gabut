@@ -1,0 +1,73 @@
+---
+---
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">Services</p>
+    <h2 class="section-title">Digital Marketing Services</h2>
+    <p class="section-description">Practical digital marketing support to help your business build visibility, attract potential customers, and improve its online presence.</p>
+
+    <div class="services-grid">
+      <article class="service-card"><p class="svc-num">01</p><h3>SEO &amp; Local SEO</h3><p>Improve your website's visibility in search engines through keyword research, on-page optimization, content planning, and local search strategies.</p></article>
+      <article class="service-card"><p class="svc-num">02</p><h3>Paid Advertising</h3><p>Reach potential customers through Google Ads and Meta Ads. Campaign planning, ad copy, audience research, and performance monitoring.</p></article>
+      <article class="service-card"><p class="svc-num">03</p><h3>Website &amp; WordPress Management</h3><p>Keep your website updated, organized, and user-friendly. WordPress management, content publishing, maintenance, and improvements.</p></article>
+      <article class="service-card"><p class="svc-num">04</p><h3>Content &amp; Social Media Marketing</h3><p>Create useful content that connects with your audience. Content planning, SEO articles, social media content, and copywriting.</p></article>
+      <article class="service-card"><p class="svc-num">05</p><h3>GEO &amp; AEO</h3><p>Make your content easier to discover across AI-powered search. Improve content structure, topical relevance, and visibility in AI search.</p></article>
+      <article class="service-card"><p class="svc-num">06</p><h3>Marketing Analytics</h3><p>Understand how your marketing performs through Google Analytics 4, Looker Studio, and performance reporting. Use data to improve.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: 96px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .section-description {
+    color: var(--muted);
+    font-size: 15px;
+    margin-top: 12px;
+    max-width: 560px;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 48px;
+  }
+
+  .service-card {
+    background: var(--surface);
+    padding: 32px 28px;
+    border-top: 2px solid transparent;
+    transition: border-color .2s;
+  }
+
+  .service-card:hover { border-top-color: var(--cyan); }
+
+  .service-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .service-card p {
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .svc-num {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 900px) {
+    .services-grid { grid-template-columns: 1fr; }
+  }
+</style>

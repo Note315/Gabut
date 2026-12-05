@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServicesNavbar from '../components/services/ServicesNavbar.astro';
+import ServicesHero from '../components/services/ServicesHero.astro';
+import ServicePackages from '../components/services/ServicePackages.astro';
+import ServicesProcess from '../components/services/ServicesProcess.astro';
+import ServicesCTA from '../components/services/ServicesCTA.astro';
+import SiteFooter from '../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Digital Marketing Services — Rizal"
+  description="Practical digital marketing services including SEO, content marketing, paid advertising, website management, and analytics. Flexible support for your business."
+>
+  <ServicesNavbar />
+  <ServicesHero />
+  <main>
+    <ServicePackages />
+    <ServicesProcess />
+    <ServicesCTA />
+  </main>
+  <SiteFooter />
+</BaseLayout>

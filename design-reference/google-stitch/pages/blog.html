@@ -1,0 +1,411 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blog — Rizal</title>
+  <meta name="description" content="Explore practical articles about SEO, digital marketing, content strategy, website optimization, and the latest developments in online marketing.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#010101',
+        'on-background': '#FFFFFF',
+        'surface': '#121212',
+        'on-surface': '#FFFFFF',
+        'surface-elevated': '#1A1A1A',
+        'on-surface-muted': '#A7A7A7',
+        'cyan': '#25F4EE',
+        'on-cyan': '#000000',
+        'cyan-tint': '#003735',
+        'pink': '#FE2C55',
+        'on-pink': '#1E1E1E',
+        'pink-tint': '#680019',
+        'border': '#1F1F1F',
+        'border-strong': '#313030',
+        'error': '#FF5449',
+        'on-error': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'grid-gap': '2px',
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'page-margin-mobile': '24px',
+        'page-margin': '48px',
+        'section-sm': '80px',
+        'section-lg': '96px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['42px', { lineHeight: '46px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-stat': ['34px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-stat-mobile': ['28px', { lineHeight: '28px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-eyebrow': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'mono-label': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'border-hover': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'border-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'border-hover': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .glitch {
+      text-shadow: -2px -2px 0 #25F4EE, 2px 2px 0 #FE2C55;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .glitch { text-shadow: none; }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body text-body-lg antialiased overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-page-margin py-4 border-b border-border bg-background/90 backdrop-blur-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <div class="flex items-center gap-gutter-xl">
+      <ul class="hidden md:flex items-center gap-gutter-lg list-none">
+        <li><a href="/" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Home" data-id="Beranda">Home</a></li>
+        <li><a href="/about" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="About" data-id="Tentang">About</a></li>
+        <li><a href="/services" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Services" data-id="Layanan">Services</a></li>
+        <li><a href="/portfolio" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Portfolio" data-id="Portofolio">Portfolio</a></li>
+        <li><a href="/blog" aria-current="page" class="font-body text-body-md font-medium text-cyan no-underline" data-en="Blog" data-id="Blog">Blog</a></li>
+        <li><a href="/contact" class="font-body text-body-md font-medium text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-on-background" data-en="Contact" data-id="Kontak">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center border border-border shrink-0" role="group" aria-label="Language switcher">
+        <button type="button" data-lang-btn="en" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-cyan text-on-cyan cursor-pointer transition-colors duration-state-change ease-state-change">EN</button>
+        <div class="w-px h-5 bg-border" aria-hidden="true"></div>
+        <button type="button" data-lang-btn="id" class="px-3 py-1.5 font-mono text-mono-label uppercase bg-transparent text-on-surface-muted cursor-pointer transition-colors duration-state-change ease-state-change hover:text-on-background">ID</button>
+      </div>
+
+      <a href="/contact" data-component-id="nav-cta" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center bg-pink text-on-pink px-5 py-2.5 rounded-none font-label text-body-md font-bold no-underline whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Let&#39;s Work Together" data-id="Ayo Kerja Sama">Let&#39;s Work Together</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="pt-36 pb-20 px-page-margin max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-16 items-end border-b border-border">
+    <div>
+      <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+        <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+        <span data-en="Digital Marketing Insights" data-id="Wawasan Digital Marketing">Digital Marketing Insights</span>
+      </p>
+      <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-background mb-6">
+        <span data-en="Ideas, Strategies, and Insights to Help Your" data-id="Ide, Strategi, dan Wawasan untuk Membantu">Ideas, Strategies, and Insights to Help Your</span><br>
+        <span class="glitch" data-en="Business Grow" data-id="Bisnis Anda Berkembang">Business Grow</span>
+      </h1>
+      <p class="font-body text-body-lg text-on-surface-muted max-w-lg mb-4" data-en="Explore practical articles about SEO, digital marketing, content strategy, website optimization, and the latest developments in online marketing." data-id="Jelajahi artikel praktis seputar SEO, digital marketing, strategi konten, optimasi website, dan perkembangan terbaru pemasaran online.">
+        Explore practical articles about SEO, digital marketing, content strategy, website optimization, and the latest developments in online marketing.
+      </p>
+      <p class="font-body text-body-md text-on-surface-muted max-w-lg" data-en="I share insights, useful tips, and practical approaches to help businesses improve their online presence and make better marketing decisions." data-id="Saya berbagi wawasan, tips praktis, dan pendekatan nyata untuk membantu bisnis memperkuat kehadiran online dan mengambil keputusan pemasaran yang lebih tepat.">
+        I share insights, useful tips, and practical approaches to help businesses improve their online presence and make better marketing decisions.
+      </p>
+    </div>
+
+    <!-- EXPLORE TOPICS -->
+    <div class="bg-surface border border-border p-gutter-xl">
+      <p class="font-mono text-mono-eyebrow text-cyan uppercase mb-4" data-en="Explore Topics" data-id="Jelajahi Topik">Explore Topics</p>
+      <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Filter articles by topic">
+        <button type="button" data-topic-filter="all" class="px-3.5 py-2 border border-cyan bg-cyan text-on-cyan font-mono text-mono-label cursor-pointer transition-colors duration-state-change ease-state-change" data-en="All Topics" data-id="Semua Topik">All Topics</button>
+        <button type="button" data-topic-filter="seo" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">SEO &amp; Local SEO</button>
+        <button type="button" data-topic-filter="content" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">Content Marketing</button>
+        <button type="button" data-topic-filter="social" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">Social Media Marketing</button>
+        <button type="button" data-topic-filter="ads" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">Paid Advertising</button>
+        <button type="button" data-topic-filter="geo" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">GEO &amp; AEO</button>
+        <button type="button" data-topic-filter="website" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">Website &amp; WordPress</button>
+        <button type="button" data-topic-filter="strategy" class="px-3.5 py-2 border border-border bg-background text-on-surface-muted font-mono text-mono-label cursor-pointer transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-on-background">Digital Marketing Strategy</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- LATEST ARTICLES -->
+    <section class="py-20 max-w-[1200px] mx-auto px-page-margin">
+      <div class="mb-12 max-w-2xl">
+        <p class="inline-flex items-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-4">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Latest Articles" data-id="Artikel Terbaru">Latest Articles</span>
+        </p>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-background mb-4" data-en="Latest Articles" data-id="Artikel Terbaru">Latest Articles</h2>
+        <p class="font-body text-body-lg text-on-surface-muted mb-2" data-en="Discover practical guides, industry insights, and ideas you can apply to your business." data-id="Temukan panduan praktis, wawasan industri, dan ide yang dapat langsung Anda terapkan untuk bisnis Anda.">
+          Discover practical guides, industry insights, and ideas you can apply to your business.
+        </p>
+        <p class="font-body text-body-md text-on-surface-muted" data-en="Each article is designed to explain concepts clearly, address common marketing challenges, and provide actionable takeaways." data-id="Setiap artikel dirancang untuk menjelaskan konsep secara jelas, menjawab tantangan pemasaran yang umum terjadi, dan memberikan langkah praktis yang bisa langsung dijalankan.">
+          Each article is designed to explain concepts clearly, address common marketing challenges, and provide actionable takeaways.
+        </p>
+      </div>
+
+      <!-- ARTICLE GRID -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-grid-gap">
+
+        <!-- ARTICLE 01 -->
+        <article data-topic="seo" class="bg-surface border border-border flex flex-col justify-between transition-colors duration-border-hover ease-border-hover hover:border-cyan">
+          <div>
+            <div class="w-full aspect-video bg-background border-b border-border flex items-center justify-center"><span class="font-mono text-mono-label text-on-surface-muted uppercase" data-en="Featured Image" data-id="Gambar Unggulan">Featured Image</span></div>
+            <div class="p-gutter-xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-3">
+                <span class="font-mono text-mono-label text-cyan uppercase">SEO &amp; Local SEO</span>
+                <span class="font-mono text-mono-label text-on-surface-muted" data-en="Nov 28, 2026 · 6 min read" data-id="28 Nov 2026 · 6 mnt baca">Nov 28, 2026 · 6 min read</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mb-3" data-en="How to Structure Local Service Pages That Actually Rank" data-id="Cara Menyusun Halaman Layanan Lokal agar Mudah Ditemukan">
+                How to Structure Local Service Pages That Actually Rank
+              </h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-en="A practical breakdown of search intent, Google Business Profile alignment, and internal linking for regional service businesses." data-id="Panduan praktis menyelaraskan intensi pencarian, Google Business Profile, dan tautan internal untuk bisnis layanan lokal.">
+                A practical breakdown of search intent, Google Business Profile alignment, and internal linking for regional service businesses.
+              </p>
+            </div>
+          </div>
+          <div class="px-gutter-xl pb-gutter-xl pt-2">
+            <a href="/blog/local-service-pages" class="inline-flex items-center gap-gutter-sm font-mono text-mono-label text-cyan no-underline hover:underline" data-en="Read Article →" data-id="Baca Artikel →">Read Article →</a>
+          </div>
+        </article>
+
+        <!-- ARTICLE 02 -->
+        <article data-topic="geo" class="bg-surface border border-border flex flex-col justify-between transition-colors duration-border-hover ease-border-hover hover:border-pink">
+          <div>
+            <div class="w-full aspect-video bg-background border-b border-border flex items-center justify-center"><span class="font-mono text-mono-label text-on-surface-muted uppercase" data-en="Featured Image" data-id="Gambar Unggulan">Featured Image</span></div>
+            <div class="p-gutter-xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-3">
+                <span class="font-mono text-mono-label text-pink uppercase">GEO &amp; AEO</span>
+                <span class="font-mono text-mono-label text-on-surface-muted" data-en="Nov 19, 2026 · 5 min read" data-id="19 Nov 2026 · 5 mnt baca">Nov 19, 2026 · 5 min read</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Preparing Your Website Content for AI Search &amp; Answer Engines" data-id="Menyiapkan Konten Website untuk Pencarian AI &amp; Answer Engine">
+                Preparing Your Website Content for AI Search &amp; Answer Engines
+              </h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-en="How clear entity framing, structured FAQ blocks, and direct answers help AI tools cite your brand accurately." data-id="Bagaimana struktur topik yang jelas, FAQ terstruktur, dan jawaban lugas membantu AI mengutip brand Anda secara akurat.">
+                How clear entity framing, structured FAQ blocks, and direct answers help AI tools cite your brand accurately.
+              </p>
+            </div>
+          </div>
+          <div class="px-gutter-xl pb-gutter-xl pt-2">
+            <a href="/blog/geo-aeo-guide" class="inline-flex items-center gap-gutter-sm font-mono text-mono-label text-pink no-underline hover:underline" data-en="Read Article →" data-id="Baca Artikel →">Read Article →</a>
+          </div>
+        </article>
+
+        <!-- ARTICLE 03 -->
+        <article data-topic="content" class="bg-surface border border-border flex flex-col justify-between transition-colors duration-border-hover ease-border-hover hover:border-cyan">
+          <div>
+            <div class="w-full aspect-video bg-background border-b border-border flex items-center justify-center"><span class="font-mono text-mono-label text-on-surface-muted uppercase" data-en="Featured Image" data-id="Gambar Unggulan">Featured Image</span></div>
+            <div class="p-gutter-xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-3">
+                <span class="font-mono text-mono-label text-cyan uppercase">Content Marketing</span>
+                <span class="font-mono text-mono-label text-on-surface-muted" data-en="Nov 11, 2026 · 7 min read" data-id="11 Nov 2026 · 7 mnt baca">Nov 11, 2026 · 7 min read</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Building a Lean Editorial Calendar Without Agency Overhead" data-id="Membangun Kalender Editorial yang Efektif Tanpa Tim Besar">
+                Building a Lean Editorial Calendar Without Agency Overhead
+              </h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-en="A repeatable workflow for turning customer questions into high-intent blog posts and repurposable social updates." data-id="Alur kerja praktis untuk mengubah pertanyaan pelanggan menjadi artikel SEO dan konten media sosial yang konsisten.">
+                A repeatable workflow for turning customer questions into high-intent blog posts and repurposable social updates.
+              </p>
+            </div>
+          </div>
+          <div class="px-gutter-xl pb-gutter-xl pt-2">
+            <a href="/blog/lean-editorial-calendar" class="inline-flex items-center gap-gutter-sm font-mono text-mono-label text-cyan no-underline hover:underline" data-en="Read Article →" data-id="Baca Artikel →">Read Article →</a>
+          </div>
+        </article>
+
+        <!-- ARTICLE 04 -->
+        <article data-topic="website" class="bg-surface border border-border flex flex-col justify-between transition-colors duration-border-hover ease-border-hover hover:border-pink">
+          <div>
+            <div class="w-full aspect-video bg-background border-b border-border flex items-center justify-center"><span class="font-mono text-mono-label text-on-surface-muted uppercase" data-en="Featured Image" data-id="Gambar Unggulan">Featured Image</span></div>
+            <div class="p-gutter-xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-3">
+                <span class="font-mono text-mono-label text-pink uppercase">Website &amp; WordPress</span>
+                <span class="font-mono text-mono-label text-on-surface-muted" data-en="Nov 02, 2026 · 5 min read" data-id="2 Nov 2026 · 5 mnt baca">Nov 02, 2026 · 5 min read</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mb-3" data-en="5 WordPress Maintenance Habits That Prevent Traffic Drops" data-id="5 Kebiasaan Perawatan WordPress untuk Mencegah Penurunan Trafik">
+                5 WordPress Maintenance Habits That Prevent Traffic Drops
+              </h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-en="From plugin hygiene and broken redirects to Core Web Vitals checks that keep your landing pages fast and reliable." data-id="Mulai dari audit plugin dan perbaikan redirect hingga pengecekan Core Web Vitals agar landing page tetap cepat.">
+                From plugin hygiene and broken redirects to Core Web Vitals checks that keep your landing pages fast and reliable.
+              </p>
+            </div>
+          </div>
+          <div class="px-gutter-xl pb-gutter-xl pt-2">
+            <a href="/blog/wordpress-maintenance-habits" class="inline-flex items-center gap-gutter-sm font-mono text-mono-label text-pink no-underline hover:underline" data-en="Read Article →" data-id="Baca Artikel →">Read Article →</a>
+          </div>
+        </article>
+
+        <!-- ARTICLE 05 -->
+        <article data-topic="ads" class="bg-surface border border-border flex flex-col justify-between transition-colors duration-border-hover ease-border-hover hover:border-cyan">
+          <div>
+            <div class="w-full aspect-video bg-background border-b border-border flex items-center justify-center"><span class="font-mono text-mono-label text-on-surface-muted uppercase" data-en="Featured Image" data-id="Gambar Unggulan">Featured Image</span></div>
+            <div class="p-gutter-xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-3">
+                <span class="font-mono text-mono-label text-cyan uppercase">Paid Advertising</span>
+                <span class="font-mono text-mono-label text-on-surface-muted" data-en="Oct 24, 2026 · 6 min read" data-id="24 Okt 2026 · 6 mnt baca">Oct 24, 2026 · 6 min read</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Why Most Small Business Ad Campaigns Waste Budget Early" data-id="Kenapa Banyak Kampanye Iklan Bisnis Kecil Boros di Awal">
+                Why Most Small Business Ad Campaigns Waste Budget Early
+              </h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-en="How to align ad copy, negative keywords, and landing page clarity before scaling your Google or Meta Ads spend." data-id="Cara menyelaraskan copy iklan, negative keyword, dan kejelasan landing page sebelum menaikkan anggaran Google atau Meta Ads.">
+                How to align ad copy, negative keywords, and landing page clarity before scaling your Google or Meta Ads spend.
+              </p>
+            </div>
+          </div>
+          <div class="px-gutter-xl pb-gutter-xl pt-2">
+            <a href="/blog/paid-ads-budget-alignment" class="inline-flex items-center gap-gutter-sm font-mono text-mono-label text-cyan no-underline hover:underline" data-en="Read Article →" data-id="Baca Artikel →">Read Article →</a>
+          </div>
+        </article>
+
+        <!-- ARTICLE 06 -->
+        <article data-topic="social" class="bg-surface border border-border flex flex-col justify-between transition-colors duration-border-hover ease-border-hover hover:border-pink">
+          <div>
+            <div class="w-full aspect-video bg-background border-b border-border flex items-center justify-center"><span class="font-mono text-mono-label text-on-surface-muted uppercase" data-en="Featured Image" data-id="Gambar Unggulan">Featured Image</span></div>
+            <div class="p-gutter-xl">
+              <div class="flex items-center justify-between gap-gutter-sm mb-3">
+                <span class="font-mono text-mono-label text-pink uppercase">Social Media Marketing</span>
+                <span class="font-mono text-mono-label text-on-surface-muted" data-en="Oct 15, 2026 · 4 min read" data-id="15 Okt 2026 · 4 mnt baca">Oct 15, 2026 · 4 min read</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface mb-3" data-en="Writing Short-Form Video Hooks &amp; Captions That Hold Attention" data-id="Menulis Hook Video Pendek &amp; Caption yang Menarik Perhatian">
+                Writing Short-Form Video Hooks &amp; Captions That Hold Attention
+              </h3>
+              <p class="font-body text-body-sm text-on-surface-muted" data-en="Practical copywriting frameworks for turning complex B2B and service topics into clear, engaging social posts." data-id="Kerangka copywriting praktis untuk mengubah topik bisnis yang kompleks menjadi konten media sosial yang ringkas dan relevan.">
+                Practical copywriting frameworks for turning complex B2B and service topics into clear, engaging social posts.
+              </p>
+            </div>
+          </div>
+          <div class="px-gutter-xl pb-gutter-xl pt-2">
+            <a href="/blog/short-form-video-hooks" class="inline-flex items-center gap-gutter-sm font-mono text-mono-label text-pink no-underline hover:underline" data-en="Read Article →" data-id="Baca Artikel →">Read Article →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="py-24 px-page-margin bg-surface border-t border-border text-center">
+      <div class="max-w-xl mx-auto">
+        <p class="inline-flex items-center justify-center gap-gutter-sm font-mono text-mono-eyebrow text-cyan uppercase mb-5">
+          <span class="block w-5 h-px bg-cyan" aria-hidden="true"></span>
+          <span data-en="Let&#39;s Talk" data-id="Mari Diskusi">Let&#39;s Talk</span>
+        </p>
+        <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">
+          <span data-en="Have a Topic in" data-id="Punya Topik yang">Have a Topic in</span><br>
+          <span class="glitch" data-en="Mind?" data-id="Ingin Dibahas?">Mind?</span>
+        </h2>
+        <p class="font-body text-body-lg text-on-surface-muted mb-9" data-en="Looking for advice on a specific digital marketing challenge? Let&#39;s discuss how to improve your business&#39;s online presence." data-id="Sedang mencari masukan untuk tantangan digital marketing tertentu? Mari diskusikan cara memperkuat kehadiran online bisnis Anda.">
+          Looking for advice on a specific digital marketing challenge? Let&#39;s discuss how to improve your business&#39;s online presence.
+        </p>
+        <div class="flex items-center justify-center gap-gutter-md flex-wrap">
+          <a href="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pink text-on-pink px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-opacity duration-state-change ease-state-change hover:opacity-85" data-en="Get in Touch" data-id="Hubungi Saya">Get in Touch</a>
+          <a href="/services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent border border-border text-on-surface-muted px-7 py-3.5 rounded-none font-label text-label-lg no-underline transition-colors duration-border-hover ease-border-hover hover:border-cyan hover:text-cyan" data-en="Explore Services" data-id="Lihat Layanan">Explore Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer data-component-id="footer-default" data-component-type="footer" data-component-variant="default" class="w-full bg-background border-t border-border px-page-margin py-gutter-xl flex items-center justify-between flex-wrap gap-gutter-md">
+    <a href="/" class="font-mono text-body-lg font-bold text-on-background no-underline">
+      rizal<span class="text-cyan">.</span>
+    </a>
+    <p class="font-body text-body-sm text-on-surface-muted">
+      © 2026 Rizal · Freelance Digital Marketer · Indonesia
+    </p>
+    <div class="flex items-center gap-gutter-lg">
+      <a href="/privacy-policy.html" class="font-body text-body-sm text-on-surface-muted no-underline transition-colors duration-border-hover ease-border-hover hover:text-cyan">
+        Privacy Policy
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const langButtons = document.querySelectorAll('[data-lang-btn]');
+      const translatable = document.querySelectorAll('[data-en][data-id]');
+      const topicButtons = document.querySelectorAll('[data-topic-filter]');
+      const articles = document.querySelectorAll('article[data-topic]');
+
+      function setLanguage(lang) {
+        document.documentElement.lang = lang;
+        document.title = lang === 'id' ? 'Blog — Rizal' : 'Blog — Rizal';
+        translatable.forEach(function (el) {
+          el.textContent = el.getAttribute(lang === 'id' ? 'data-id' : 'data-en');
+        });
+        langButtons.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.classList.toggle('bg-cyan', isActive);
+          btn.classList.toggle('text-on-cyan', isActive);
+          btn.classList.toggle('bg-transparent', !isActive);
+          btn.classList.toggle('text-on-surface-muted', !isActive);
+        });
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang-btn'));
+        });
+      });
+
+      topicButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const topic = btn.getAttribute('data-topic-filter');
+          topicButtons.forEach(function (b) {
+            const active = b.getAttribute('data-topic-filter') === topic;
+            b.classList.toggle('border-cyan', active);
+            b.classList.toggle('bg-cyan', active);
+            b.classList.toggle('text-on-cyan', active);
+            b.classList.toggle('border-border', !active);
+            b.classList.toggle('bg-background', !active);
+            b.classList.toggle('text-on-surface-muted', !active);
+          });
+          articles.forEach(function (card) {
+            if (topic === 'all' || topic === 'strategy' || card.getAttribute('data-topic') === topic) {
+              card.style.display = '';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

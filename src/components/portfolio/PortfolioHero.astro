@@ -1,0 +1,93 @@
+---
+---
+
+<header class="portfolio-hero">
+  <p class="eyebrow">
+    <span aria-hidden="true"></span>
+    <span data-en="My Portfolio" data-id="Portofolio Saya">My Portfolio</span>
+  </p>
+  <h1>
+    <span data-en="A Closer Look at the" data-id="Melihat Lebih Dekat">A Closer Look at the</span><br />
+    <span class="glitch" data-en="Businesses I've Worked With" data-id="Bisnis yang Pernah Saya Bantu">Businesses I've Worked With</span>
+  </h1>
+  <p class="portfolio-intro" data-en="Every business has different goals, challenges, and marketing needs. Here's a selection of clients and projects I've been involved in, showcasing the work I've done across SEO, website management, content marketing, and other digital marketing activities." data-id="Setiap bisnis memiliki tujuan, tantangan, dan kebutuhan pemasaran yang berbeda. Berikut adalah pilihan klien dan proyek yang pernah saya tangani, menampilkan pekerjaan di bidang SEO, pengelolaan website, content marketing, dan aktivitas digital marketing lainnya.">
+    Every business has different goals, challenges, and marketing needs. Here's a selection of clients and projects I've been involved in, showcasing the work I've done across SEO, website management, content marketing, and other digital marketing activities.
+  </p>
+  <a href="#clients" class="portfolio-button portfolio-button-primary" data-en="Explore Clients & Projects" data-id="Lihat Klien & Proyek">Explore Clients & Projects</a>
+</header>
+
+<style>
+  .portfolio-hero {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: 144px 48px 80px;
+    border-bottom: 1px solid #1f1f1f;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .eyebrow > span:first-child { width: 20px; height: 1px; background: var(--cyan); }
+
+  h1 {
+    max-width: 900px;
+    margin-bottom: 24px;
+    color: var(--text);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 36px;
+  }
+
+  .glitch { text-shadow: -2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55; }
+
+  .portfolio-intro {
+    max-width: 672px;
+    margin-bottom: 32px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .portfolio-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    transition: opacity 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+  }
+
+  .portfolio-button-primary { background: var(--pink); color: #1e1e1e; }
+  .portfolio-button-primary:hover { opacity: .85; }
+
+  @media (min-width: 768px) {
+    h1 { font-size: 64px; line-height: 68px; letter-spacing: -2px; }
+  }
+
+  @media (max-width: 900px) {
+    .portfolio-hero { padding-inline: 24px; }
+  }
+
+  @media (max-width: 767px) {
+    .portfolio-hero { padding-top: 120px; padding-bottom: 64px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch { text-shadow: none; }
+  }
+</style>

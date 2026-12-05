@@ -1,0 +1,74 @@
+---
+---
+
+<header class="contact-hero">
+  <p class="eyebrow">
+    <span aria-hidden="true"></span>
+    <span data-en="Get in Touch" data-id="Hubungi Saya">Get in Touch</span>
+  </p>
+  <h1>
+    <span data-en="Let's Talk About" data-id="Mari Diskusikan">Let's Talk About</span><br />
+    <span class="glitch" data-en="Your Next Project" data-id="Proyek Anda Berikutnya">Your Next Project</span>
+  </h1>
+  <p class="hero-lead" data-en="Have a project in mind or need help with your digital marketing? I'd be happy to hear about your business, understand your goals, and explore how I can help." data-id="Punya proyek yang sedang direncanakan atau butuh bantuan digital marketing? Saya senang mendengar tentang bisnis Anda, memahami tujuan Anda, dan mengeksplorasi bagaimana saya bisa membantu.">
+    Have a project in mind or need help with your digital marketing? I'd be happy to hear about your business, understand your goals, and explore how I can help.
+  </p>
+  <p class="hero-support" data-en="Whether you need support with SEO, website management, content marketing, or a broader digital marketing strategy, let's start with a conversation." data-id="Baik Anda membutuhkan dukungan SEO, pengelolaan website, content marketing, maupun strategi digital marketing yang lebih luas, mari mulai dari sebuah obrolan.">
+    Whether you need support with SEO, website management, content marketing, or a broader digital marketing strategy, let's start with a conversation.
+  </p>
+</header>
+
+<style>
+  .contact-hero {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding: 144px 48px 80px;
+    border-bottom: 1px solid #1f1f1f;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .eyebrow > span:first-child { width: 20px; height: 1px; background: var(--cyan); }
+
+  h1 {
+    max-width: 768px;
+    margin-bottom: 24px;
+    color: var(--text);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 36px;
+  }
+
+  .glitch { text-shadow: -2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55; }
+  .hero-lead { max-width: 672px; margin-bottom: 16px; color: var(--muted); font-size: 16px; line-height: 28px; }
+  .hero-support { max-width: 672px; color: var(--muted); font-size: 14px; line-height: 24px; }
+
+  @media (min-width: 768px) {
+    h1 { font-size: 64px; line-height: 68px; letter-spacing: -2px; }
+  }
+
+  @media (max-width: 900px) {
+    .contact-hero { padding-inline: 24px; }
+  }
+
+  @media (max-width: 767px) {
+    .contact-hero { padding-top: 120px; padding-bottom: 64px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch { text-shadow: none; }
+  }
+</style>
